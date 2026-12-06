@@ -1,0 +1,33 @@
+---
+// النكات البلاغية: الأسلوب ونطاقه في الآية وشرحه بصياغة فسر، ثم نصوص المفسرين.
+import Naql from './Naql.astro';
+import { balaghaTypes, wordById, workVisible, ar, type BalaghaNote } from '../lib/data';
+const { notes } = Astro.props as { notes: BalaghaNote[] };
+const spanText = (b: BalaghaNote) => {
+  const [s, a, from] = b.span[0].split(':').map(Number);
+  const to = Number(b.span[1].split(':')[2]);
+  const ws = [];
+  for (let i = from; i <= to; i++) ws.push(wordById.get(`${s}:${a}:${i}`)?.t);
+  return ws.filter(Boolean).join(' ');
+};
+---
+{notes.map((b) => {
+  const t = balaghaTypes.get(b.type);
+  const quotes = (b.quotes ?? []).filter((q) => workVisible(q.work));
+  return (
+    <div class="naql">
+      <div class="naql-head">
+        <b>{t?.name ?? b.type}</b>
+        {t?.ilm && <span class="tag muted">علم {t.ilm}</span>}
+        <span class="ayah" style="font-size:20px;line-height:1.6">﴿{spanText(b)}﴾</span>
+      </div>
+      <p style="margin:var(--space-1) 0">{b.note}</p>
+      {quotes.length > 0 && (
+        <details>
+          <summary class="meta" style="cursor:pointer">نصوص المفسرين ({ar(quotes.length)})</summary>
+          {quotes.map((q) => <Naql naql={{ book: q.work, loc: [q.vol, q.page && `ص${q.page}`].filter(Boolean).join('/'), text: q.text, verified: !!q.verified }} />)}
+        </details>
+      )}
+    </div>
+  );
+})}

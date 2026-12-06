@@ -84,22 +84,39 @@ export type IrabAyah = {
   id: string; words: IrabWord[];
   sentences?: { fn: string; text: string }[];
   readings?: { label: string; preferred?: boolean; text: string; by?: string[] }[];
-  sarf?: [string, string][]; balagha?: [string, string][];
+  sarf?: [string, string][]; balagha?: BalaghaNote[];
   refs?: Record<string, string>;
   quotes?: { work: string; vol?: string; page?: string; text: string; stance?: string; speaker?: string; verified?: string }[];
+};
+export type BalaghaNote = {
+  type: string; span: [string, string]; note: string;
+  quotes?: { work: string; vol?: string; page?: string; text: string; verified?: string }[];
 };
 export type IrabWork = { title: string; author: string; death?: number; layer: number; rights?: string; visible?: boolean };
 export const irabWorks: Record<string, IrabWork> = {};
 export const irabFunctions = new Map<string, string>();
+export const balaghaTypes = new Map<string, { name: string; ilm: string }>();
 export const irabByAyah = new Map<string, IrabAyah>();
 export const irabByWord = new Map<string, IrabWord>();
 for (const f of Object.values(irabFiles) as any[]) {
   Object.assign(irabWorks, f.works ?? {});
   for (const fn of f.functions ?? []) irabFunctions.set(fn.code, fn.name);
+  for (const b of f.balagha_types ?? []) balaghaTypes.set(b.code, { name: b.name, ilm: b.ilm });
   for (const a of f.ayat ?? []) {
     irabByAyah.set(a.id, a);
     for (const w of a.words ?? []) irabByWord.set(w.id, w);
   }
+}
+/** النكات البلاغية التي يشمل نطاقها الكلمة. */
+export function balaghaForWord(id: string): BalaghaNote[] {
+  const [s, a, w] = id.split(':').map(Number);
+  const list = irabByAyah.get(`${s}:${a}`)?.balagha;
+  if (!Array.isArray(list)) return [];
+  return list.filter((b) => {
+    if (!b?.span) return false;
+    const from = Number(b.span[0].split(':')[2]), to = Number(b.span[1].split(':')[2]);
+    return w >= from && w <= to;
+  });
 }
 /** المصادر التي قرر صاحب الموقع إخفاءها (visible: false) لا تُعرض. */
 export const workVisible = (id: string) => irabWorks[id]?.visible !== false;

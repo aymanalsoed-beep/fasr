@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import AyahText from '../../../components/AyahText.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import Naql from '../../../components/Naql.astro';
+import Balagha from '../../../components/Balagha.astro';
 import { ayat, ayahById, surahByNum, wordById, irabByAyah, irabByWord, irabFunctions, workVisible, bookLabel, gharibByWord, url, ar, rootDisplay } from '../../../lib/data';
 export function getStaticPaths() {
   return ayat.map((a) => ({ params: { s: String(a.s), a: String(a.a) } }));
@@ -59,6 +60,11 @@ const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
             ))}</> : null}
           </>
         ) : <p class="card-empty">يُبنى الإعراب على ثلاث طبقات: البيانات الصرفية، ثم الإعراب المعتمد بصياغة فسر، ثم أقوال المعربين بنصوصها.</p>}
+      </details>
+
+      <details class="card" open={!!irab?.balagha?.length}>
+        <summary><h3>البلاغة</h3><span class="meta">{irab?.balagha?.length ? `${ar(irab.balagha.length)} نكات` : 'لم تُدخل لهذه الآية بعد'}</span></summary>
+        {irab?.balagha?.length ? <Balagha notes={irab.balagha} /> : <p class="card-empty">الأساليب البلاغية في الآية، كل أسلوب بنطاقه وشرحه ونصوص المفسرين فيه.</p>}
       </details>
 
       {quotes.length > 0 && (

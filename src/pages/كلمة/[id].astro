@@ -3,9 +3,10 @@ import Base from '../../layouts/Base.astro';
 import AyahText from '../../components/AyahText.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Naql from '../../components/Naql.astro';
+import Balagha from '../../components/Balagha.astro';
 import {
   words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByWord, irabFunctions,
-  familyLink, deathOf, url, ar, rootDisplay, counted, TIMES,
+  familyLink, deathOf, balaghaForWord, url, ar, rootDisplay, counted, TIMES,
 } from '../../lib/data';
 export function getStaticPaths() {
   return words.map((w) => ({ params: { id: w.id } }));
@@ -21,6 +22,7 @@ const shawahid = nuqul.flatMap((n) => (n.shahid ?? []).map((sh) => ({ ...sh, boo
 const rootWords = w.root ? wordsByRoot.get(w.root) ?? [] : [];
 const lex = w.root ? lexiconByRoot.get(w.root) : undefined;
 const irab = irabByWord.get(id)?.i3rab ?? [];
+const balagha = balaghaForWord(id);
 const idx = ayah.words.indexOf(id);
 const prevId = ayah.words[idx - 1], nextId = ayah.words[idx + 1];
 const marqum = familyLink('marqum', { word: id });
@@ -102,9 +104,9 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
         <p class="card-empty">تُعرض هنا القراءات المتواترة والشاذة وأثرها في المعنى، مع إحالة إلى موقع القراءات حين يُطلق.</p>
       </details>
 
-      <details class="card">
-        <summary><h3>البلاغة والفروق</h3><span class="meta">لم يُدخل بعد</span></summary>
-        <p class="card-empty">النكتة البلاغية في الموضع إن وُجدت، والفرق بين الكلمة وما يقاربها.</p>
+      <details class="card" open={balagha.length > 0}>
+        <summary><h3>البلاغة</h3>{!balagha.length && <span class="meta">لم تُدخل بعد</span>}</summary>
+        {balagha.length ? <Balagha notes={balagha} /> : <p class="card-empty">النكتة البلاغية في الموضع إن وُجدت.</p>}
       </details>
     </div>
 
