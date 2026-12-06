@@ -94,5 +94,30 @@
   "kind": "lexicon",
   "arrangement": "root",
   "core": false
+ },
+ "makhluf_kalimat": {
+  "title": "كلمات القرآن: تفسير وبيان",
+  "author": "حسنين محمد مخلوف",
+  "death": 1410,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": false,
+  "edition": "ط مرزا (مصورة الجامع، كتاب 18455)"
+ },
+ "khudayri_siraj": {
+  "title": "السراج في بيان غريب القرآن",
+  "author": "محمد بن عبد العزيز الخضيري",
+  "death": null,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": false
+ },
+ "majma_muyassar_gharib": {
+  "title": "الميسر في غريب القرآن الكريم",
+  "author": "مركز الدراسات القرآنية بمجمع الملك فهد",
+  "death": null,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": false
  }
 }
