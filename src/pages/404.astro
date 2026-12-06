@@ -1,0 +1,73 @@
+---
+// صفحة «غير موجود»، وهي أيضًا صفحة الكلمة لكلمات المصحف التي لا صفحة ثابتة لها:
+// إن كان الرابط /كلمة/س:آ:ك قرأت كلمات السورة من /data/s/<س>.json وعرضت الكلمة.
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/data';
+---
+<Base title="الصفحة">
+  <div id="nf">
+    <h1>الصفحة غير موجودة</h1>
+    <p>لعل الرابط تغيّر. <a href={url.home()}>العودة إلى المصحف</a> أو <a href={url.page('بحث')}>البحث</a>.</p>
+  </div>
+  <div id="word" hidden>
+    <nav class="crumbs" aria-label="مسار الصفحة" id="crumbs"></nav>
+    <header class="card word-head" style="padding-block:var(--space-6)">
+      <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-2) var(--space-6)">
+        <h1 id="w-t"></h1>
+        <div class="meta" id="w-meta"></div>
+      </div>
+      <p class="ayah ayah-block" id="w-ayah"></p>
+      <p class="meta" style="margin:0" id="w-loc"></p>
+    </header>
+    <div class="two">
+      <div>
+        <details class="card" open>
+          <summary><h3>الصرف</h3><span class="meta">من المدونة القرآنية، قبل المراجعة</span></summary>
+          <dl class="kv" id="w-sarf"></dl>
+        </details>
+        <details class="card">
+          <summary><h3>المعنى في كتب الغريب</h3><span class="meta">لم يُدخل لهذه الكلمة بعد</span></summary>
+          <p class="card-empty">تُدخل المادة العلمية على مراحل، أولها جزء عمّ.</p>
+        </details>
+        <details class="card">
+          <summary><h3>الإعراب</h3><span class="meta">في صفحة الآية</span></summary>
+          <p><a id="w-irab">إعراب الآية ونص التفصيل</a></p>
+        </details>
+      </div>
+      <aside class="side">
+        <div class="card" id="w-nav"></div>
+      </aside>
+    </div>
+  </div>
+  <script define:vars={{ base: url.home(), wordBase: url.word('').slice(0, -1), rootBase: url.root('').slice(0, -1), ayahBase: url.ayah(0, 0).replace(/0\/0\/$/, ''), surahBase: url.surah(0).replace(/0\/$/, '') }}>
+    const AR = '٠١٢٣٤٥٦٧٨٩';
+    const ar = (s) => String(s).replace(/\d/g, (d) => AR[d]);
+    const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const POS = { N: 'اسم', V: 'فعل', P: 'حرف' };
+    const m = decodeURIComponent(location.pathname).match(/\/كلمة\/(\d+):(\d+):(\d+)\/?$/);
+    if (m) show(+m[1], +m[2], +m[3]);
+    async function show(s, a, k) {
+      const res = await fetch(`${base}data/s/${s}.json`);
+      if (!res.ok) return;
+      const d = await res.json();
+      const id = `${s}:${a}:${k}`;
+      const w = d.words[id];
+      const ids = d.ayat[a - 1];
+      if (!w || !ids) return;
+      document.getElementById('nf').hidden = true;
+      document.getElementById('word').hidden = false;
+      document.title = `${w.plain} (${d.name} ${ar(a)}) · فسر`;
+      document.getElementById('crumbs').innerHTML = `<a href="${base}">المصحف</a><span aria-hidden="true">‹</span><a href="${surahBase}${s}/">سورة ${esc(d.name)}</a><span aria-hidden="true">‹</span><a href="${ayahBase}${s}/${a}/">الآية ${ar(a)}</a><span aria-hidden="true">‹</span><span aria-current="page">${esc(w.plain)}</span>`;
+      document.getElementById('w-t').textContent = w.t;
+      const rootLink = w.root ? ` · الجذر <a href="${rootBase}${w.root}/">${esc(w.root.replaceAll('-', ' '))}</a>` : '';
+      document.getElementById('w-meta').innerHTML = `${POS[w.pos] ?? ''}${rootLink}${w.lemma ? ` · اللفظ <span class="alt-q" style="font-size:18px">${esc(w.lemma)}</span>` : ''}`;
+      document.getElementById('w-ayah').innerHTML = ids.map((x) => `<a class="w${x === id ? ' on' : ''}" href="${wordBase}${x}/">${esc(d.words[x].t)}</a>`).join(' ') + ` <span class="end">۝${ar(a)}</span>`;
+      document.getElementById('w-loc').innerHTML = `سورة ${esc(d.name)} · الآية ${ar(a)} · الكلمة ${ar(k)} · المعرّف <code>${id}</code>`;
+      const kv = [['النوع', w.sarf], ['الباب', w.wazn], ['اللفظ المجرد', w.lemma, 1], ['السابقة', w.prefix, 1], ['اللاحقة', w.suffix, 1]];
+      document.getElementById('w-sarf').innerHTML = kv.filter((x) => x[1]).map((x) => `<dt>${x[0]}</dt><dd${x[2] ? ' class="alt-q" style="font-size:20px;line-height:1.7"' : ''}>${esc(x[1])}</dd>`).join('');
+      document.getElementById('w-irab').href = `${ayahBase}${s}/${a}/`;
+      const prev = k > 1 ? `${s}:${a}:${k - 1}` : null, next = k < ids.length ? `${s}:${a}:${k + 1}` : null;
+      document.getElementById('w-nav').innerHTML = `<p style="margin:0">${prev ? `<a href="${wordBase}${prev}/">→ الكلمة السابقة</a>` : `<a href="${ayahBase}${s}/${a}/">→ صفحة الآية</a>`}</p><p style="margin:0">${next ? `<a href="${wordBase}${next}/">الكلمة التالية ←</a>` : `<a href="${ayahBase}${s}/${a}/">صفحة الآية ←</a>`}</p>`;
+    }
+  </script>
+</Base>

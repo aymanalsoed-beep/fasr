@@ -11,6 +11,7 @@ export function getStaticPaths() {
 const s = Number(Astro.params.s), n = Number(Astro.params.a);
 const ayah = ayahById.get(`${s}:${n}`)!;
 const surah = surahByNum.get(s)!;
+const wordIrab = ayah.words.some((id) => irabByWord.get(id)?.i3rab?.length);
 const irab = irabByAyah.get(ayah.id);
 const prev = ayahById.get(`${s}:${n - 1}`) ?? null;
 const next = ayahById.get(`${s}:${n + 1}`) ?? null;
@@ -29,10 +30,10 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
 
   <div class="two">
     <div>
-      <details class="card" open>
+      <details class="card" open={ayah.words.length <= 15}>
         <summary><h3>كلمات الآية</h3><span class="meta">{ar(ayah.words.length)} كلمات</span></summary>
         <table class="t">
-          <thead><tr><th>الكلمة</th><th>الجذر</th><th>الصرف</th><th>الإعراب</th></tr></thead>
+          <thead><tr><th>الكلمة</th><th>الجذر</th><th>الصرف</th>{wordIrab && <th>الإعراب</th>}</tr></thead>
           <tbody>
             {ayah.words.map((id) => {
               const w = wordById.get(id)!;
@@ -42,7 +43,7 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
                   <td><a class="ayah" style="font-size:22px;line-height:1.6;text-decoration:none" href={url.word(id)}>{w.t}</a></td>
                   <td style="white-space:nowrap">{w.root ? <a href={url.root(w.root)}>{rootDisplay(w.root)}</a> : <span class="meta">—</span>}</td>
                   <td class="meta">{w.sarf}</td>
-                  <td>{ir ? ir.text : <span class="meta">لم يُدخل بعد</span>}</td>
+                  {wordIrab && <td>{ir ? ir.text : <span class="meta">لم يُدخل بعد</span>}</td>}
                 </tr>
               );
             })}

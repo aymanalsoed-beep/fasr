@@ -22,7 +22,7 @@ const entries = lex ? [...lex.entries].sort((a, b) => (a.book === 'ibn_faris_maq
   <Crumbs items={[['الجذور', url.page('الجذور')], [rootDisplay(root)]]} />
   <header style="margin-bottom:var(--space-6)">
     <h1>{rootDisplay(root)}</h1>
-    <p class="meta">ورد في جزء عمّ {counted(list.length, TIMES)} في {counted(forms.size, FORMS)} · المعرّف <code>{root}</code>{lex?.lexicon_count && ` · له مادة في ${ar(lex.lexicon_count)} معجمًا`}</p>
+    <p class="meta">ورد في القرآن {counted(list.length, TIMES)} في {counted(forms.size, FORMS)} · المعرّف <code>{root}</code>{lex?.lexicon_count && ` · له مادة في ${ar(lex.lexicon_count)} معجمًا`}</p>
     {lex?.asl && <p style="font-size:21px;font-weight:700">{lex.asl}</p>}
   </header>
 

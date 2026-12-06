@@ -25,11 +25,13 @@ import { url } from '../lib/data';
       if (!n) { sum.textContent = ''; res.innerHTML = ''; rs.innerHTML = ''; return; }
       const roots = data.r.filter((r) => norm(r[2]) === n || (n.length >= 3 && norm(r[2]).startsWith(n)));
       const rootSet = new Set(roots.map((r) => r[0]));
-      const hits = data.w.filter((w) => w[2].includes(n) || rootSet.has(w[3]));
-      hits.sort((a, b) => (b[2] === n) - (a[2] === n) || b[5] - a[5]);
+      // w = [صيغة، نص، أول موضع، عدد المواضع، جذر، غريب، اسم الموضع]
+      const hits = data.w.filter((w) => w[0].includes(n) || rootSet.has(w[4]));
+      hits.sort((a, b) => (b[0] === n) - (a[0] === n) || b[5] - a[5] || b[3] - a[3]);
       rs.innerHTML = roots.map((r) => `<a class="tag" href="${rootBase}${r[0]}/">الجذر ${esc(r[1])}</a>`).join('');
-      sum.textContent = hits.length ? `${ar(hits.length)} موضعًا` : 'لا نتائج في جزء عمّ.';
-      res.innerHTML = hits.slice(0, 120).map((w) => `<a class="tile" href="${wordBase}${w[0]}/"><div class="q">${esc(w[1])}</div><div class="meta">${esc(ar(w[4]))}${w[5] ? ' · غريب' : ''}</div></a>`).join('');
+      const total = hits.reduce((t, w) => t + w[3], 0);
+      sum.textContent = hits.length ? `${ar(hits.length)} صيغة في ${ar(total)} موضعًا` : 'لا نتائج.';
+      res.innerHTML = hits.slice(0, 150).map((w) => `<a class="tile" href="${wordBase}${w[2]}/"><div class="q">${esc(w[1])}</div><div class="meta">${esc(ar(w[6]))}${w[3] > 1 ? ' · ' + ar(w[3]) + ' مواضع' : ''}${w[5] ? ' · غريب' : ''}</div></a>`).join('');
     }
     const q = new URLSearchParams(location.search).get('q') ?? '';
     const input = document.getElementById('q');

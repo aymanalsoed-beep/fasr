@@ -6,10 +6,10 @@ import Naql from '../../components/Naql.astro';
 import Balagha from '../../components/Balagha.astro';
 import {
   words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByWord, irabFunctions,
-  deathOf, balaghaForWord, books, url, ar, rootDisplay, counted, TIMES,
+  deathOf, balaghaForWord, books, hasStaticPage, url, ar, rootDisplay, counted, TIMES,
 } from '../../lib/data';
 export function getStaticPaths() {
-  return words.map((w) => ({ params: { id: w.id } }));
+  return words.filter((w) => hasStaticPage(w.id)).map((w) => ({ params: { id: w.id } }));
 }
 const id = Astro.params.id!;
 const w = wordById.get(id)!;
@@ -74,7 +74,7 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
       </details>
 
       <details class="card" open={!!w.root}>
-        <summary><h3>الجذر والاشتقاق</h3>{w.root && <span class="meta">ورد في الجزء {counted(rootWords.length, TIMES)}</span>}</summary>
+        <summary><h3>الجذر والاشتقاق</h3>{w.root && <span class="meta">ورد في القرآن {counted(rootWords.length, TIMES)}</span>}</summary>
         {w.root ? (
           <>
             <p style="margin-top:0"><a href={url.root(w.root)} style="font-size:24px;font-weight:800">{rootDisplay(w.root)}</a></p>

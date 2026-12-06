@@ -9,7 +9,7 @@ const errors = [];
 const warn = [];
 const readDir = (d) => fs.existsSync(path.join(root, d)) ? fs.readdirSync(path.join(root, d)).filter((f) => f.endsWith('.json')).map((f) => [path.join(d, f), JSON.parse(fs.readFileSync(path.join(root, d, f), 'utf8'))]) : [];
 const ROOT_RE = /^[ء-ي](-[ء-ي]){1,4}$/;
-const inJuz = (id) => Number(id.split(':')[0]) >= 78;
+const inJuz = () => true;
 
 for (const [f, list] of readDir('content/gharib')) {
   for (const g of list) {

@@ -12,12 +12,12 @@ const top = [...gharib].sort((a, b) => b.degree - a.degree).slice(0, 8);
       <input id="q-big" name="q" type="search" placeholder="اكتب كلمة بلا تشكيل، مثل: سباتا أو ثجاجا" autocomplete="off" />
       <button class="btn btn-primary" type="submit">ابحث</button>
     </form>
-    <p class="meta">المرحلة الأولى: جزء عمّ · {ar(surahs.length)} سورة · {ar(words.length.toLocaleString('en').replace(',', '٬'))} كلمة · {ar(roots.length)} جذرًا</p>
+    <p class="meta">المصحف كاملًا بنص مجمع الملك فهد: {ar(surahs.length)} سورة · {ar(words.length.toLocaleString('en').replace(',', '٬'))} كلمة · {ar(roots.length)} جذرًا. والمادة العلمية تُدخل على مراحل، أولها جزء عمّ.</p>
   </section>
 
   <section class="sect">
-    <div class="sect-h"><h2>سور جزء عمّ</h2><span class="meta">انقر سورة ثم أي كلمة فيها</span></div>
-    <div class="grid" style="--min:150px">
+    <div class="sect-h"><h2>سور القرآن</h2><span class="meta">انقر سورة ثم أي كلمة فيها</span></div>
+    <div class="grid" style="--min:160px">
       {surahs.map((s) => (
         <a class="tile" href={url.surah(s.n)}>
           <div class="big">{s.name}</div>

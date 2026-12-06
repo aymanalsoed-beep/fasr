@@ -1,9 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
 // طبقة البيانات: تقرأ نص القرآن (src/data/quran.json) والمحتوى العلمي (content/)
 // وتبني منها الفهارس التي تحتاجها الصفحات وقت البناء.
 // حين تنتقل البيانات إلى Supabase تُستبدل هذه الدوال باستعلامات، وتبقى الصفحات كما هي.
 
-import quran from '../data/quran.json';
-import booksJson from '../../content/books.json';
+
 
 export type Word = {
   id: string; t: string; plain: string; pos: string;
@@ -33,7 +35,7 @@ export type LexiconEntry = {
   entries: { book: string; loc: string; texts: string[]; note?: string | null; verified?: boolean }[];
 };
 
-const Q = quran as unknown as {
+const Q = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'src/data/quran.json'), 'utf8')) as {
   surahs: Surah[];
   ayat: Record<string, Omit<Ayah, 'id'>>;
   words: Record<string, Omit<Word, 'id'>>;
@@ -45,12 +47,23 @@ export const ayat: Ayah[] = Object.entries(Q.ayat).map(([id, a]) => ({ id, ...a 
 export const ayahById = new Map(ayat.map((a) => [a.id, a]));
 export const words: Word[] = Object.entries(Q.words).map(([id, w]) => ({ id, ...w }));
 export const wordById = new Map(words.map((w) => [w.id, w]));
-export const books = booksJson as Record<string, Book>;
+
 
 // ── المحتوى العلمي: كل ملف JSON في مجلده يُقرأ تلقائيًا ──
-const gharibFiles = import.meta.glob('../../content/gharib/*.json', { eager: true, import: 'default' });
-const lexiconFiles = import.meta.glob('../../content/lexicon/*.json', { eager: true, import: 'default' });
-const irabFiles = import.meta.glob('../../content/irab/*.json', { eager: true, import: 'default' });
+// تُقرأ بـ fs وقت البناء لا بـ import، لأن ملفات الإعراب كبيرة (التفصيل للمصحف كله)، ولا يصل منها شيء إلى المتصفح.
+const CONTENT = path.resolve(process.cwd(), 'content');
+const readDir = (d: string): Record<string, unknown> => {
+  const dir = path.join(CONTENT, d);
+  if (!fs.existsSync(dir)) return {};
+  return Object.fromEntries(
+    fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
+      .map((f) => [f, JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))]),
+  );
+};
+export const books = JSON.parse(fs.readFileSync(path.join(CONTENT, 'books.json'), 'utf8')) as Record<string, Book>;
+const gharibFiles = readDir('gharib');
+const lexiconFiles = readDir('lexicon');
+const irabFiles = readDir('irab');
 
 /** يوحّد صيغة الجذر: «ثجج» أو «ث ج ج» أو «ث-ج-ج» ← «ث-ج-ج». */
 export function normRoot(r: string | null | undefined): string | undefined {
@@ -120,6 +133,13 @@ export function balaghaForWord(id: string): BalaghaNote[] {
 }
 /** المصادر التي قرر صاحب الموقع إخفاءها (visible: false) لا تُعرض. */
 export const workVisible = (id: string) => irabWorks[id]?.visible !== false;
+
+// ── صفحات الكلمات الثابتة ──
+// تُولَّد صفحة ثابتة لكل كلمة في سور المرحلة الأولى (جزء عمّ) ولكل كلمة لها مادة،
+// وتُعرض بقية كلمات المصحف في المتصفح من ملف السورة (src/pages/404.astro)، حتى لا يتجاوز الموقع حجم الاستضافة.
+export const PHASE_FROM_SURAH = 78;
+export const hasStaticPage = (id: string) =>
+  Number(id.split(':')[0]) >= PHASE_FROM_SURAH || gharibByWord.has(id) || !!irabByWord.get(id)?.i3rab?.length;
 
 // ── الجذور ──
 export const wordsByRoot = new Map<string, Word[]>();
