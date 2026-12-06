@@ -1,11 +1,10 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import FamilyBar from '../components/FamilyBar.astro';
-import { url, type FamilyRef } from '../lib/data';
+import { url } from '../lib/data';
 
-interface Props { title?: string; description?: string; section?: string; family?: FamilyRef }
-const { title, description = 'فسر: موسوعة وقفية في لغة القرآن وتفسيره، تبدأ من الكلمة وتصلها بجذرها وشاهدها وإعرابها وأقوال أهل اللغة والتفسير فيها.', section, family = {} } = Astro.props;
+interface Props { title?: string; description?: string; section?: string }
+const { title, description = 'فسر: موسوعة وقفية في لغة القرآن وتفسيره، تبدأ من الكلمة وتصلها بجذرها وشاهدها وإعرابها وأقوال أهل اللغة والتفسير فيها.', section } = Astro.props;
 const fullTitle = title ? `${title} · فسر` : 'فسر · لغة القرآن وتفسيره';
 const nav = [
   ['mushaf', 'المصحف', url.home()],
@@ -38,7 +37,6 @@ const nav = [
   </script>
 </head>
 <body>
-  <FamilyBar ref={family} />
   <header class="hdr">
     <div class="hdr-in">
       <a class="brand" href={url.home()} aria-label="فسر: الصفحة الرئيسة"><Logo size={40} /></a>

@@ -18,7 +18,7 @@ for (const w of list) {
 // المقاييس أولًا دائمًا، ثم بقية المعاجم بوفيات أصحابها
 const entries = lex ? [...lex.entries].sort((a, b) => (a.book === 'ibn_faris_maqayis' ? -1 : b.book === 'ibn_faris_maqayis' ? 1 : deathOf(a.book) - deathOf(b.book))) : [];
 ---
-<Base title={`جذر ${rootDisplay(root)}`} section="roots" family={{ root }}>
+<Base title={`جذر ${rootDisplay(root)}`} section="roots">
   <Crumbs items={[['الجذور', url.page('الجذور')], [rootDisplay(root)]]} />
   <header style="margin-bottom:var(--space-6)">
     <h1>{rootDisplay(root)}</h1>

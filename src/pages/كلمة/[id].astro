@@ -6,7 +6,7 @@ import Naql from '../../components/Naql.astro';
 import Balagha from '../../components/Balagha.astro';
 import {
   words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByWord, irabFunctions,
-  familyLink, deathOf, balaghaForWord, books, url, ar, rootDisplay, counted, TIMES,
+  deathOf, balaghaForWord, books, url, ar, rootDisplay, counted, TIMES,
 } from '../../lib/data';
 export function getStaticPaths() {
   return words.map((w) => ({ params: { id: w.id } }));
@@ -30,13 +30,12 @@ const irab = irabByWord.get(id)?.i3rab ?? [];
 const balagha = balaghaForWord(id);
 const idx = ayah.words.indexOf(id);
 const prevId = ayah.words[idx - 1], nextId = ayah.words[idx + 1];
-const marqum = familyLink('marqum', { word: id });
 const permalink = decodeURI(new URL(url.word(id), Astro.site).href);
 const cite = `«${w.plain}» (${surah.name} ${ar(a)}، الكلمة ${ar(k)})، موقع فسر، ${permalink}`;
 const meaning = gh.find((g) => g.meaning)?.meaning;
 const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
 ---
-<Base title={`${w.plain} (${surah.name} ${ar(a)})`} section="mushaf" family={{ word: id, ayah: ayah.id, root: w.root }}
+<Base title={`${w.plain} (${surah.name} ${ar(a)})`} section="mushaf"
   description={`كلمة «${w.plain}» في سورة ${surah.name} الآية ${a}: معناها وجذرها وصرفها وإعرابها وأقوال أهل الغريب فيها.`}>
   <Crumbs items={[['المصحف', url.home()], [`سورة ${surah.name}`, url.surah(s)], [`الآية ${ar(a)}`, url.ayah(s, a)], [w.plain]]} />
 
@@ -113,8 +112,8 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
       </details>
 
       <details class="card">
-        <summary><h3>القراءات</h3><span class="meta">قريبًا في موقع القراءات</span></summary>
-        <p class="card-empty">تُعرض هنا القراءات المتواترة والشاذة وأثرها في المعنى، مع إحالة إلى موقع القراءات حين يُطلق.</p>
+        <summary><h3>القراءات</h3><span class="meta">لم تُدخل بعد</span></summary>
+        <p class="card-empty">تُعرض هنا القراءات المتواترة والشاذة وأثرها في المعنى.</p>
       </details>
 
       <details class="card" open={balagha.length > 0}>
@@ -124,11 +123,6 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
     </div>
 
     <aside class="side">
-      <div class="card">
-        <h3 style="margin-bottom:var(--space-2)">في أسرة المواقع</h3>
-        {marqum && <p style="margin:0"><a href={marqum}>رسم هذه الكلمة وضبطها في مرقوم</a></p>}
-        <p class="meta" style="margin:0">القراءات: قريبًا</p>
-      </div>
       {rootWords.length > 1 && (
         <div class="card">
           <h3 style="margin-bottom:var(--space-2)">من الجذر نفسه</h3>

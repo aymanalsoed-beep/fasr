@@ -20,7 +20,7 @@ const hasFasr = !!(irab?.sentences?.length || irab?.readings?.length);
 const tafseel = irab?.tafseel && workVisible('tafseel') ? irab.tafseel : null;
 const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[0])}–${ar(p[1])}`;
 ---
-<Base title={`${surah.name} ${ar(n)}`} section="mushaf" family={{ ayah: ayah.id, surah: s }}>
+<Base title={`${surah.name} ${ar(n)}`} section="mushaf">
   <Crumbs items={[['المصحف', url.home()], [`سورة ${surah.name}`, url.surah(s)], [`الآية ${ar(n)}`]]} />
   <div class="card">
     <AyahText ayah={ayah} size={30} />

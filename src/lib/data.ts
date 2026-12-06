@@ -3,7 +3,6 @@
 // حين تنتقل البيانات إلى Supabase تُستبدل هذه الدوال باستعلامات، وتبقى الصفحات كما هي.
 
 import quran from '../data/quran.json';
-import family from '../../family/manifest.json';
 import booksJson from '../../content/books.json';
 
 export type Word = {
@@ -161,7 +160,7 @@ export function normalize(s: string): string {
 }
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
-/** رابط داخلي مع مسار الموقع. الأنماط مشتركة مع أسرة المواقع (family/manifest.json). */
+/** رابط داخلي مع مسار الموقع. */
 export const url = {
   home: () => `${BASE}/`,
   surah: (s: number) => `${BASE}/سورة/${s}/`,
@@ -172,30 +171,6 @@ export const url = {
   page: (p: string) => `${BASE}/${p}/`,
   asset: (p: string) => `${BASE}/${p}`,
 };
-
-export type FamilyRef = { ayah?: string; word?: string; root?: string; surah?: number };
-/** رابط الموضع نفسه في موقع آخر من الأسرة، أو صفحته الرئيسة إن لم يعتمد نمط الروابط بعد. */
-export function familyLink(siteId: string, ref: FamilyRef): string | null {
-  const site = (family as any).sites.find((x: any) => x.id === siteId);
-  if (!site?.home) return null;
-  const p = site.patterns ?? {};
-  const fill = (tpl: string, vals: Record<string, string | number>) =>
-    tpl.replace(/\{(\w+)\}/g, (_, k) => String(vals[k]));
-  if (ref.word && p.word) {
-    const [s, a, w] = ref.word.split(':');
-    return site.home + fill(p.word, { s, a, w });
-  }
-  if (ref.ayah && p.ayah) {
-    const [s, a] = ref.ayah.split(':');
-    return site.home + fill(p.ayah, { s, a });
-  }
-  if (ref.root && p.root) return site.home + fill(p.root, { root: ref.root });
-  if (ref.surah && p.surah) return site.home + fill(p.surah, { s: ref.surah });
-  return site.home;
-}
-export const familySites = (family as any).sites as {
-  id: string; name: string; domain: string; home: string | null; color: string; status?: string;
-}[];
 
 export function ayahText(a: Ayah) {
   return a.words.map((id) => wordById.get(id)!.t).join(' ');

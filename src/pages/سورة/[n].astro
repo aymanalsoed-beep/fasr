@@ -11,7 +11,7 @@ const s = surahByNum.get(n)!;
 const list = ayat.filter((a) => a.s === n);
 const prev = surahByNum.get(n - 1), next = surahByNum.get(n + 1);
 ---
-<Base title={`سورة ${s.name}`} section="mushaf" family={{ surah: n, ayah: `${n}:1` }}>
+<Base title={`سورة ${s.name}`} section="mushaf">
   <Crumbs items={[['المصحف', url.home()], [`سورة ${s.name}`]]} />
   <header style="margin-bottom:var(--space-6)">
     <h1>سورة {s.name}</h1>
