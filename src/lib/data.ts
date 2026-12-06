@@ -87,6 +87,7 @@ export type IrabAyah = {
   sarf?: [string, string][]; balagha?: BalaghaNote[];
   refs?: Record<string, string>;
   quotes?: { work: string; vol?: string; page?: string; text: string; stance?: string; speaker?: string; verified?: string }[];
+  tafseel?: { pages: [number, number]; text: string; footnotes?: { n: number; text: string }[] };
 };
 export type BalaghaNote = {
   type: string; span: [string, string]; note: string;

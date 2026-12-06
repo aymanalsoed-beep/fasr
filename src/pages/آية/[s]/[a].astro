@@ -16,6 +16,9 @@ const prev = ayahById.get(`${s}:${n - 1}`) ?? null;
 const next = ayahById.get(`${s}:${n + 1}`) ?? null;
 const gharibHere = ayah.words.flatMap((id) => (gharibByWord.get(id) ?? []).map((g) => ({ id, g })));
 const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
+const hasFasr = !!(irab?.sentences?.length || irab?.readings?.length);
+const tafseel = irab?.tafseel && workVisible('tafseel') ? irab.tafseel : null;
+const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[0])}–${ar(p[1])}`;
 ---
 <Base title={`${surah.name} ${ar(n)}`} section="mushaf" family={{ ayah: ayah.id, surah: s }}>
   <Crumbs items={[['المصحف', url.home()], [`سورة ${surah.name}`, url.surah(s)], [`الآية ${ar(n)}`]]} />
@@ -48,8 +51,8 @@ const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
       </details>
 
       <details class="card" open>
-        <summary><h3>الإعراب</h3>{!irab && <span class="meta">لم يُدخل لهذه الآية بعد</span>}</summary>
-        {irab ? (
+        <summary><h3>الإعراب</h3>{!hasFasr && <span class="meta">{tafseel ? 'إعراب فسر لم يُدخل بعد، وينظر نص التفصيل أدناه' : 'لم يُدخل لهذه الآية بعد'}</span>}</summary>
+        {irab && hasFasr ? (
           <>
             {irab.sentences?.length ? <><p class="meta" style="margin-top:0">الجمل</p><ul>{irab.sentences.map((x) => <li>{x.text} <span class="tag muted">{irabFunctions.get(x.fn) ?? x.fn}</span></li>)}</ul></> : null}
             {irab.readings?.length ? <><p class="meta">الأوجه</p>{irab.readings.map((r) => (
@@ -66,6 +69,15 @@ const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
         <summary><h3>البلاغة</h3><span class="meta">{irab?.balagha?.length ? `${ar(irab.balagha.length)} نكات` : 'لم تُدخل لهذه الآية بعد'}</span></summary>
         {irab?.balagha?.length ? <Balagha notes={irab.balagha} /> : <p class="card-empty">الأساليب البلاغية في الآية، كل أسلوب بنطاقه وشرحه ونصوص المفسرين فيه.</p>}
       </details>
+
+      {tafseel && (
+        <details class="card" open={!hasFasr}>
+          <summary><h3>التفصيل في إعراب آيات التنزيل</h3><span class="meta">{bookLabel('tafseel').author} · {pg(tafseel.pages)}</span></summary>
+          <div style="white-space:pre-wrap;line-height:2">{tafseel.text}</div>
+          {tafseel.footnotes?.length ? <div class="meta" style="margin-top:var(--space-2)"><p style="margin:0">الحواشي:</p>{tafseel.footnotes.map((f) => <p style="margin:0">[{ar(f.n)}] {f.text}</p>)}</div> : null}
+          <p class="meta" style="margin-bottom:0">النص منقول من تفريغ آلي للطبعة المطبوعة (الكويت ٢٠١٥)، ويُدقَّق تباعًا.</p>
+        </details>
+      )}
 
       {quotes.length > 0 && (
         <details class="card">
