@@ -19,7 +19,7 @@ const sorted = [...bySurah].sort((a, b) => a[0] - b[0]);
         {list.map((g) => (
           <a class="tile" href={url.word(g.locations[0])}>
             <div class="q">{g.lafz}</div>
-            <div class="meta"><span class="deg">{Array.from({ length: 7 }, (_, i) => <i class={i < g.degree ? 'on' : ''}></i>)}</span> {ar(g.degree)} من ٧</div>
+            <div class="meta">{g.implicit && 'ضمنًا · '}<span class="deg">{Array.from({ length: 7 }, (_, i) => <i class={i < g.degree ? 'on' : ''}></i>)}</span> {ar(g.degree)} من ٧</div>
           </a>
         ))}
       </div>

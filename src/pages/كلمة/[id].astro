@@ -6,7 +6,7 @@ import Naql from '../../components/Naql.astro';
 import Balagha from '../../components/Balagha.astro';
 import {
   words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByWord, irabFunctions,
-  familyLink, deathOf, balaghaForWord, url, ar, rootDisplay, counted, TIMES,
+  familyLink, deathOf, balaghaForWord, books, url, ar, rootDisplay, counted, TIMES,
 } from '../../lib/data';
 export function getStaticPaths() {
   return words.map((w) => ({ params: { id: w.id } }));
@@ -17,8 +17,13 @@ const [s, a, k] = id.split(':').map(Number);
 const ayah = ayahById.get(`${s}:${a}`)!;
 const surah = surahByNum.get(s)!;
 const gh = gharibByWord.get(id) ?? [];
-const nuqul = gh.flatMap((g) => g.nuqul).sort((x, y) => deathOf(x.book) - deathOf(y.book));
-const shawahid = nuqul.flatMap((n) => (n.shahid ?? []).map((sh) => ({ ...sh, book: n.book })));
+const byDeath = (x: { book: string }, y: { book: string }) => deathOf(x.book) - deathOf(y.book);
+const allNuqul = gh.flatMap((g) => g.nuqul);
+// كتب الغريب التراثية أولًا، ثم المعاصرة (core: false) في قسم مستقل؛ ومن لا وفاة له يأتي آخرًا
+const nuqul = allNuqul.filter((n) => books[n.book]?.core !== false).sort(byDeath);
+const modern = allNuqul.filter((n) => books[n.book]?.core === false).sort(byDeath);
+const ishtiqaq = gh.flatMap((g) => g.ishtiqaq ?? []).sort(byDeath);
+const shawahid = allNuqul.flatMap((n) => (n.shahid ?? []).map((sh) => ({ ...sh, book: n.book })));
 const rootWords = w.root ? wordsByRoot.get(w.root) ?? [] : [];
 const lex = w.root ? lexiconByRoot.get(w.root) : undefined;
 const irab = irabByWord.get(id)?.i3rab ?? [];
@@ -52,21 +57,29 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
   <div class="two">
     <div>
       <details class="card" open={gh.length > 0}>
-        <summary><h3>المعنى في كتب الغريب</h3><span class="meta">{gh.length ? `${ar(nuqul.length)} نقول، مرتبة بوفيات أصحابها` : 'لم يُدخل لهذه الكلمة بعد'}</span></summary>
+        <summary><h3>المعنى في كتب الغريب</h3><span class="meta">{gh.length ? `${ar(allNuqul.length)} نقول، مرتبة بوفيات أصحابها` : 'لم يُدخل لهذه الكلمة بعد'}</span></summary>
         {gh.length ? (
           <>
             {gh.map((g) => g.status !== 'published' && <p class="notice">مسودة: النقول مطابقة للمطبوع، ولم تمر بعد على المراجعة العلمية.</p>)}
+            {gh.some((g) => g.implicit) && <p class="naql-note">فسّرته الكتب ضمن تفسير لفظ آخر، فلا يُعد غريبًا مستقلًا.</p>}
             {nuqul.map((n) => <Naql naql={n} />)}
+            {modern.length > 0 && (
+              <>
+                <h4 style="margin:var(--space-4) 0 var(--space-1);font-size:19px">من كتب الغريب المعاصرة</h4>
+                {modern.map((n) => <Naql naql={n} />)}
+              </>
+            )}
             {gh.map((g) => (g.note || g.occurrences_note) && <p class="naql-note">{g.note} {g.occurrences_note}</p>)}
           </>
         ) : <p class="card-empty">تُجمع هنا أقوال أصحاب الغريب والمعاني (أبو عبيدة، اليزيدي، ابن قتيبة، السجستاني، الراغب، السمين، ابن الهائم) بنصوصها.</p>}
       </details>
 
       <details class="card" open={!!w.root}>
-        <summary><h3>الجذر</h3>{w.root && <span class="meta">ورد في الجزء {counted(rootWords.length, TIMES)}</span>}</summary>
+        <summary><h3>الجذر والاشتقاق</h3>{w.root && <span class="meta">ورد في الجزء {counted(rootWords.length, TIMES)}</span>}</summary>
         {w.root ? (
           <>
             <p style="margin-top:0"><a href={url.root(w.root)} style="font-size:24px;font-weight:800">{rootDisplay(w.root)}</a></p>
+            {ishtiqaq.map((n) => <Naql naql={n} />)}
             {lex ? (
               <>
                 <Naql naql={{ book: lex.entries[0].book, loc: lex.entries[0].loc, text: lex.entries[0].texts[0], verified: lex.entries[0].verified }} />

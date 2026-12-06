@@ -12,7 +12,9 @@ const hasPage = !!books[naql.book];
     {hasPage ? <a href={url.book(naql.book)}><b>{b.title}</b></a> : <b>{b.title}</b>}
     <span class="meta">{b.author}{b.death ? ` (ت ${ar(b.death)}هـ)` : ''}{naql.loc ? ` · ${ar(naql.loc)}` : ''}</span>
     {naql.voice === 'reported' && <span class="tag muted">حكاية{naql.speaker ? ` عن ${naql.speaker}` : ''}</span>}
-    {naql.verified && <span class="tag muted" title="طوبق النص آليًا مع المطبوع">مطابق للمطبوع</span>}
+    {naql.verified === false
+      ? <span class="tag" title="لم يُطابَق النص بالمطبوع بعد">لم يطابَق بعد</span>
+      : naql.verified && <span class="tag muted" title="طوبق النص آليًا مع المطبوع">مطابق للمطبوع</span>}
   </div>
   {naql.text ? <p class="naql-text">{naql.text}</p> : <p class="card-empty">النص قيد التحقق.</p>}
   {naql.shahid?.map((s) => <div class="bayt"><span>{s.v}</span>{s.n && <span class="meta">{s.n}</span>}</div>)}

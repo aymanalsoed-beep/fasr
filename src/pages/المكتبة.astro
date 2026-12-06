@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import { books, url, ar } from '../lib/data';
-const KIND: Record<string, string> = { gharib: 'كتب الغريب', lexicon: 'المعاجم', irab: 'كتب الإعراب', tafsir: 'التفاسير اللغوية', maani: 'معاني القرآن' };
+const KIND: Record<string, string> = { gharib: 'كتب الغريب', gharib_modern: 'كتب الغريب المعاصرة', lexicon: 'المعاجم', irab: 'كتب الإعراب', tafsir: 'التفاسير اللغوية', maani: 'معاني القرآن' };
 const groups = new Map<string, [string, (typeof books)[string]][]>();
 for (const [id, b] of Object.entries(books).sort((a, b) => (a[1].death ?? 9999) - (b[1].death ?? 9999))) {
-  groups.set(b.kind, [...(groups.get(b.kind) ?? []), [id, b]]);
+  const k = b.kind === 'gharib' && b.core === false ? 'gharib_modern' : b.kind;
+  groups.set(k, [...(groups.get(k) ?? []), [id, b]]);
 }
 ---
 <Base title="المكتبة" section="library">

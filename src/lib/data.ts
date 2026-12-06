@@ -25,7 +25,7 @@ export type Naql = {
 export type GharibEntry = {
   id: string; lafz: string; root: string; locations: string[]; degree: number;
   meaning?: string; status: string; nuqul: Naql[]; note?: string | null;
-  occurrences_note?: string; by_usage?: boolean;
+  occurrences_note?: string; by_usage?: boolean; implicit?: boolean; ishtiqaq?: Naql[];
 };
 export type LexiconEntry = {
   root: string; display: string; word?: string | null; asl?: string;
