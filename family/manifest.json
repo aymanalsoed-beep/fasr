@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "about": "ملف تعريف مشترك لأسرة المواقع القرآنية. كل موقع يقرؤه ليبني شريط الأسرة والإحالات. المعرّفات: الآية «سورة:آية» (2:15)، والكلمة «سورة:آية:ترتيب» (2:15:4)، والجذر حروف بينها شَرطة (ع-م-ه).",
+  "sites": [
+    {
+      "id": "fasr",
+      "name": "فسر",
+      "domain": "التفسير اللغوي",
+      "home": "https://aymanalsoed-beep.github.io/fasr/",
+      "color": "#E85D3A",
+      "patterns": { "ayah": "آية/{s}/{a}", "word": "كلمة/{s}:{a}:{w}", "root": "جذر/{root}", "surah": "سورة/{s}" }
+    },
+    {
+      "id": "marqum",
+      "name": "مرقوم",
+      "domain": "الرسم والضبط والعدّ",
+      "home": "https://aymanalsoed-beep.github.io/marqum/",
+      "color": "#2F5D5A",
+      "patterns": {},
+      "note": "لم يعتمد بعد نمط الروابط المشترك؛ يفتح الشريط صفحته الرئيسة حتى يُضاف."
+    },
+    {
+      "id": "laqt",
+      "name": "لقط",
+      "domain": "النتف العلمية",
+      "home": "https://aymanalsoed-beep.github.io/laqt/",
+      "color": "#7A2E2E",
+      "patterns": {}
+    },
+    {
+      "id": "qiraat",
+      "name": "القراءات",
+      "domain": "القراءات وتوجيهها",
+      "home": null,
+      "color": "#4F5A2E",
+      "patterns": {},
+      "status": "قريبًا"
+    }
+  ]
+}

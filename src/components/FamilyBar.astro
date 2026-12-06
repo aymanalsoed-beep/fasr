@@ -1,0 +1,17 @@
+---
+// شريط الأسرة: يفتح الموضع نفسه (الآية أو الكلمة أو الجذر) في الموقع الآخر، لا صفحته الرئيسة.
+// يُبنى من family/manifest.json، فإضافة موقع جديد لا تحتاج تعديل هذا الملف.
+import { familySites, familyLink, type FamilyRef } from '../lib/data';
+const { ref = {} } = Astro.props as { ref?: FamilyRef };
+---
+<nav class="family" aria-label="أسرة المواقع القرآنية">
+  <div class="family-in">
+    <span class="family-label">أسرة المواقع:</span>
+    {familySites.map((s) => {
+      const href = familyLink(s.id, ref);
+      if (s.id === 'fasr') return <a href={href ?? '#'} aria-current="true" style={`--c:${s.color}`}><span class="dot"></span>{s.name}<span class="sr"> (أنت هنا)</span></a>;
+      if (!href) return <span class="soon" style={`--c:${s.color}`} title={s.domain}><span class="dot"></span>{s.name} ({s.status ?? 'قريبًا'})</span>;
+      return <a href={href} title={s.domain} style={`--c:${s.color}`}><span class="dot"></span>{s.name}</a>;
+    })}
+  </div>
+</nav>

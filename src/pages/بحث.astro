@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/data';
+---
+<Base title="البحث">
+  <h1>البحث</h1>
+  <form class="search-big" role="search" id="f">
+    <label class="sr" for="q">ابحث</label>
+    <input id="q" name="q" type="search" placeholder="كلمة بلا تشكيل، أو جذر مثل: سبت" autocomplete="off" autofocus />
+    <button class="btn btn-primary" type="submit">ابحث</button>
+  </form>
+  <p class="meta" id="sum" role="status"></p>
+  <div id="roots" class="tags" style="margin-bottom:var(--space-4)"></div>
+  <div id="res" class="grid" style="--min:200px"></div>
+  <script define:vars={{ idx: url.asset('search.json'), wordBase: url.word('').slice(0, -1), rootBase: url.root('').slice(0, -1) }}>
+    const AR = '٠١٢٣٤٥٦٧٨٩';
+    const ar = (s) => String(s).replace(/\d/g, (d) => AR[d]);
+    const norm = (s) => s.replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/\s+/g, '').trim();
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    let data;
+    async function run(q) {
+      data ??= await (await fetch(idx)).json();
+      const n = norm(q);
+      const sum = document.getElementById('sum'), res = document.getElementById('res'), rs = document.getElementById('roots');
+      if (!n) { sum.textContent = ''; res.innerHTML = ''; rs.innerHTML = ''; return; }
+      const roots = data.r.filter((r) => norm(r[2]) === n || (n.length >= 3 && norm(r[2]).startsWith(n)));
+      const rootSet = new Set(roots.map((r) => r[0]));
+      const hits = data.w.filter((w) => w[2].includes(n) || rootSet.has(w[3]));
+      hits.sort((a, b) => (b[2] === n) - (a[2] === n) || b[5] - a[5]);
+      rs.innerHTML = roots.map((r) => `<a class="tag" href="${rootBase}${r[0]}/">الجذر ${esc(r[1])}</a>`).join('');
+      sum.textContent = hits.length ? `${ar(hits.length)} موضعًا` : 'لا نتائج في جزء عمّ.';
+      res.innerHTML = hits.slice(0, 120).map((w) => `<a class="tile" href="${wordBase}${w[0]}/"><div class="q">${esc(w[1])}</div><div class="meta">${esc(ar(w[4]))}${w[5] ? ' · غريب' : ''}</div></a>`).join('');
+    }
+    const q = new URLSearchParams(location.search).get('q') ?? '';
+    const input = document.getElementById('q');
+    input.value = q; run(q);
+    document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); history.replaceState(null, '', '?q=' + encodeURIComponent(input.value)); run(input.value); });
+    input.addEventListener('input', () => run(input.value));
+  </script>
+</Base>

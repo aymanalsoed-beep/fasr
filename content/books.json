@@ -1,0 +1,98 @@
+{
+ "abu_ubayda_majaz": {
+  "title": "مجاز القرآن",
+  "author": "أبو عبيدة معمر بن المثنى",
+  "death": 209,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": true
+ },
+ "yazidi_gharib": {
+  "title": "غريب القرآن وتفسيره",
+  "author": "اليزيدي",
+  "death": 237,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": true
+ },
+ "ibn_qutayba_gharib": {
+  "title": "تفسير غريب القرآن",
+  "author": "ابن قتيبة",
+  "death": 276,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": true
+ },
+ "sijistani_nuzha": {
+  "title": "غريب القرآن (نزهة القلوب)",
+  "author": "ابن عزير السجستاني",
+  "death": 330,
+  "kind": "gharib",
+  "arrangement": "alpha",
+  "core": true
+ },
+ "raghib_mufradat": {
+  "title": "المفردات في غريب القرآن",
+  "author": "الراغب الأصفهاني",
+  "death": 502,
+  "kind": "gharib",
+  "arrangement": "root",
+  "core": true
+ },
+ "samin_umda": {
+  "title": "عمدة الحفاظ",
+  "author": "السمين الحلبي",
+  "death": 756,
+  "kind": "gharib",
+  "arrangement": "root",
+  "core": true
+ },
+ "ibn_haim_tibyan": {
+  "title": "التبيان في تفسير غريب القرآن",
+  "author": "ابن الهائم",
+  "death": 815,
+  "kind": "gharib",
+  "arrangement": "surah",
+  "core": true
+ },
+ "ibn_faris_maqayis": {
+  "title": "معجم مقاييس اللغة",
+  "author": "ابن فارس",
+  "death": 395,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "khalil_ayn": {
+  "title": "العين",
+  "author": "الخليل بن أحمد الفراهيدي",
+  "death": 170,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "ibn_durayd_jamhara": {
+  "title": "جمهرة اللغة",
+  "author": "ابن دريد",
+  "death": 321,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "jawhari_sihah": {
+  "title": "الصحاح",
+  "author": "أبو نصر الجوهري",
+  "death": 393,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "ibn_manzur_lisan": {
+  "title": "لسان العرب",
+  "author": "ابن منظور",
+  "death": 711,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ }
+}

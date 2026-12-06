@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { books, url, ar } from '../lib/data';
+const KIND: Record<string, string> = { gharib: 'كتب الغريب', lexicon: 'المعاجم', irab: 'كتب الإعراب', tafsir: 'التفاسير اللغوية', maani: 'معاني القرآن' };
+const groups = new Map<string, [string, (typeof books)[string]][]>();
+for (const [id, b] of Object.entries(books).sort((a, b) => (a[1].death ?? 9999) - (b[1].death ?? 9999))) {
+  groups.set(b.kind, [...(groups.get(b.kind) ?? []), [id, b]]);
+}
+---
+<Base title="المكتبة" section="library">
+  <h1>المكتبة</h1>
+  <p class="meta">الكتب التي يُنقل عنها في فسر، مرتبة بوفيات مؤلفيها. يُنقل متن المؤلف فقط، دون حواشي المحقق.</p>
+  {[...groups].map(([kind, list]) => (
+    <section class="sect" style="margin-top:var(--space-6)">
+      <h2>{KIND[kind] ?? kind}</h2>
+      <div class="grid" style="--min:240px">
+        {list.map(([id, b]) => (
+          <a class="tile" href={url.book(id)}>
+            <div style="font-weight:800;font-size:20px;line-height:1.5">{b.title}</div>
+            <div class="meta">{b.author}{b.death ? ` (ت ${ar(b.death)}هـ)` : ''}</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

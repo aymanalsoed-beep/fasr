@@ -1,0 +1,92 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AyahText from '../../../components/AyahText.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Naql from '../../../components/Naql.astro';
+import { ayat, ayahById, surahByNum, wordById, irabByAyah, irabByWord, irabFunctions, workVisible, bookLabel, gharibByWord, url, ar, rootDisplay } from '../../../lib/data';
+export function getStaticPaths() {
+  return ayat.map((a) => ({ params: { s: String(a.s), a: String(a.a) } }));
+}
+const s = Number(Astro.params.s), n = Number(Astro.params.a);
+const ayah = ayahById.get(`${s}:${n}`)!;
+const surah = surahByNum.get(s)!;
+const irab = irabByAyah.get(ayah.id);
+const prev = ayahById.get(`${s}:${n - 1}`) ?? null;
+const next = ayahById.get(`${s}:${n + 1}`) ?? null;
+const gharibHere = ayah.words.flatMap((id) => (gharibByWord.get(id) ?? []).map((g) => ({ id, g })));
+const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
+---
+<Base title={`${surah.name} ${ar(n)}`} section="mushaf" family={{ ayah: ayah.id, surah: s }}>
+  <Crumbs items={[['المصحف', url.home()], [`سورة ${surah.name}`, url.surah(s)], [`الآية ${ar(n)}`]]} />
+  <div class="card">
+    <AyahText ayah={ayah} size={30} />
+    <p class="meta" style="margin:0">سورة {surah.name} · الآية {ar(n)} · المعرّف <code>{ayah.id}</code> · انقر أي كلمة لصفحتها</p>
+  </div>
+
+  <div class="two">
+    <div>
+      <details class="card" open>
+        <summary><h3>كلمات الآية</h3><span class="meta">{ar(ayah.words.length)} كلمات</span></summary>
+        <table class="t">
+          <thead><tr><th>الكلمة</th><th>الجذر</th><th>الصرف</th><th>الإعراب</th></tr></thead>
+          <tbody>
+            {ayah.words.map((id) => {
+              const w = wordById.get(id)!;
+              const ir = irabByWord.get(id)?.i3rab?.[0];
+              return (
+                <tr>
+                  <td><a class="ayah" style="font-size:22px;line-height:1.6;text-decoration:none" href={url.word(id)}>{w.t}</a></td>
+                  <td style="white-space:nowrap">{w.root ? <a href={url.root(w.root)}>{rootDisplay(w.root)}</a> : <span class="meta">—</span>}</td>
+                  <td class="meta">{w.sarf}</td>
+                  <td>{ir ? ir.text : <span class="meta">لم يُدخل بعد</span>}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </details>
+
+      <details class="card" open>
+        <summary><h3>الإعراب</h3>{!irab && <span class="meta">لم يُدخل لهذه الآية بعد</span>}</summary>
+        {irab ? (
+          <>
+            {irab.sentences?.length ? <><p class="meta" style="margin-top:0">الجمل</p><ul>{irab.sentences.map((x) => <li>{x.text} <span class="tag muted">{irabFunctions.get(x.fn) ?? x.fn}</span></li>)}</ul></> : null}
+            {irab.readings?.length ? <><p class="meta">الأوجه</p>{irab.readings.map((r) => (
+              <div class="naql">
+                <div class="naql-head"><b>{r.label}</b>{r.preferred && <span class="tag">المختار</span>}{r.by && <span class="meta">قال به: {r.by.filter(workVisible).map((b) => bookLabel(b).author).join('، ')}</span>}</div>
+                <p style="margin:var(--space-1) 0">{r.text}</p>
+              </div>
+            ))}</> : null}
+          </>
+        ) : <p class="card-empty">يُبنى الإعراب على ثلاث طبقات: البيانات الصرفية، ثم الإعراب المعتمد بصياغة فسر، ثم أقوال المعربين بنصوصها.</p>}
+      </details>
+
+      {quotes.length > 0 && (
+        <details class="card">
+          <summary><h3>أقوال المعربين بنصوصها</h3><span class="meta">{ar(quotes.length)} نقول</span></summary>
+          {quotes.map((q) => <Naql naql={{ book: q.work, loc: [q.vol, q.page && `ص${q.page}`].filter(Boolean).join('/'), text: q.text, voice: q.stance === 'reported' ? 'reported' : 'own', speaker: q.speaker, verified: !!q.verified }} />)}
+        </details>
+      )}
+
+      {irab?.refs && (
+        <p class="meta">وينظر: {Object.entries(irab.refs).filter(([k]) => workVisible(k)).map(([k, v]) => `${bookLabel(k).title} (${ar(v)})`).join('؛ ')}.</p>
+      )}
+    </div>
+
+    <aside class="side">
+      <div class="card">
+        <h3 style="margin-bottom:var(--space-2)">الغريب في الآية</h3>
+        {gharibHere.length ? (
+          <ul style="margin:0;padding-inline-start:1.2em">
+            {gharibHere.map(({ id, g }) => <li><a class="ayah" style="font-size:20px;line-height:1.8" href={url.word(id)}>{g.lafz}</a> <span class="meta">({ar(g.degree)} كتب)</span></li>)}
+          </ul>
+        ) : <p class="card-empty" style="margin:0">لا غريب مُدخل في هذه الآية بعد.</p>}
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:var(--space-2)">التنقل</h3>
+        <p style="margin:0">{prev ? <a href={url.ayah(s, n - 1)}>→ الآية {ar(n - 1)}</a> : <span class="meta">أول السورة</span>}</p>
+        <p style="margin:0">{next ? <a href={url.ayah(s, n + 1)}>الآية {ar(n + 1)} ←</a> : <span class="meta">آخر السورة</span>}</p>
+      </div>
+    </aside>
+  </div>
+</Base>

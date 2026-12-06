@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import { surahs, words, roots, gharib, url, ar } from '../lib/data';
+const top = [...gharib].sort((a, b) => b.degree - a.degree).slice(0, 8);
+---
+<Base section="mushaf">
+  <section class="hero">
+    <h1>لغة القرآن وتفسيره</h1>
+    <p>كل كلمة في القرآن، وما قاله أهل اللغة والتفسير فيها، في صفحة واحدة مرتبة وموثقة: معناها في كتب الغريب، وجذرها في المعاجم، وشاهدها من الشعر، وإعرابها وصرفها.</p>
+    <form class="search-big" action={url.page('بحث')} role="search">
+      <label class="sr" for="q-big">ابحث</label>
+      <input id="q-big" name="q" type="search" placeholder="اكتب كلمة بلا تشكيل، مثل: سباتا أو ثجاجا" autocomplete="off" />
+      <button class="btn btn-primary" type="submit">ابحث</button>
+    </form>
+    <p class="meta">المرحلة الأولى: جزء عمّ · {ar(surahs.length)} سورة · {ar(words.length.toLocaleString('en').replace(',', '٬'))} كلمة · {ar(roots.length)} جذرًا</p>
+  </section>
+
+  <section class="sect">
+    <div class="sect-h"><h2>سور جزء عمّ</h2><span class="meta">انقر سورة ثم أي كلمة فيها</span></div>
+    <div class="grid" style="--min:150px">
+      {surahs.map((s) => (
+        <a class="tile" href={url.surah(s.n)}>
+          <div class="big">{s.name}</div>
+          <div class="meta">{ar(s.n)} · {s.type} · {ar(s.ayat)} آية</div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {top.length > 0 && (
+    <section class="sect">
+      <div class="sect-h"><h2>من غريب الجزء</h2><a href={url.page('غريب')}>كل الغريب</a></div>
+      <div class="grid" style="--min:180px">
+        {top.map((g) => (
+          <a class="tile" href={url.word(g.locations[0])}>
+            <div class="q">{g.lafz}</div>
+            <div class="meta">فسّره {ar(g.degree)} من كتب الغريب</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</Base>

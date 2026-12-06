@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import AyahText from '../../components/AyahText.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { surahs, ayat, surahByNum, url, ar } from '../../lib/data';
+export function getStaticPaths() {
+  return surahs.map((s) => ({ params: { n: String(s.n) } }));
+}
+const n = Number(Astro.params.n);
+const s = surahByNum.get(n)!;
+const list = ayat.filter((a) => a.s === n);
+const prev = surahByNum.get(n - 1), next = surahByNum.get(n + 1);
+---
+<Base title={`سورة ${s.name}`} section="mushaf" family={{ surah: n, ayah: `${n}:1` }}>
+  <Crumbs items={[['المصحف', url.home()], [`سورة ${s.name}`]]} />
+  <header style="margin-bottom:var(--space-6)">
+    <h1>سورة {s.name}</h1>
+    <p class="meta">رقمها {ar(n)} · {s.type} · {ar(s.ayat)} آية · الكلمات المسطّرة بنقاط من الغريب</p>
+  </header>
+  <div class="card">
+    {n !== 9 && <p class="ayah" style="text-align:center;margin:0">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>}
+    {list.map((a) => (
+      <div style="display:flex;gap:var(--space-3);align-items:baseline">
+        <a class="meta" href={url.ayah(a.s, a.a)} style="text-decoration:none;flex:none" aria-label={`صفحة الآية ${a.a}`}>{ar(a.a)}</a>
+        <AyahText ayah={a} />
+      </div>
+    ))}
+  </div>
+  <nav class="pager">
+    {prev ? <a href={url.surah(prev.n)}>→ سورة {prev.name}</a> : <span></span>}
+    {next ? <a href={url.surah(next.n)}>سورة {next.name} ←</a> : <span></span>}
+  </nav>
+</Base>

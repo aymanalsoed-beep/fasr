@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { roots, wordsByRoot, lexiconByRoot, url, ar, rootDisplay } from '../lib/data';
+const letters = new Map<string, string[]>();
+for (const r of roots) letters.set(r[0], [...(letters.get(r[0]) ?? []), r]);
+---
+<Base title="الجذور" section="roots">
+  <h1>الجذور</h1>
+  <p class="meta">جذور كلمات جزء عمّ ({ar(roots.length)} جذرًا) على حروف المعجم. الجذر المعلَّم بنقطة له نصوص معاجم مُدخلة.</p>
+  <nav class="tags" style="margin:var(--space-4) 0" aria-label="الحروف">
+    {[...letters.keys()].map((l) => <a class="tag muted" href={`#l-${l}`}>{l}</a>)}
+  </nav>
+  {[...letters].map(([l, rs]) => (
+    <section id={`l-${l}`} class="card">
+      <h2 style="margin:0 0 var(--space-2)">{l}</h2>
+      <div class="tags">
+        {rs.map((r) => <a class={lexiconByRoot.has(r) ? 'tag' : 'tag muted'} href={url.root(r)}>{rootDisplay(r)} <span class="num">({ar(wordsByRoot.get(r)!.length)})</span></a>)}
+      </div>
+    </section>
+  ))}
+</Base>

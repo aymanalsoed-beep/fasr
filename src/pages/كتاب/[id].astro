@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { books, gharib, lexicon, wordById, url, ar, rootDisplay } from '../../lib/data';
+export function getStaticPaths() {
+  return Object.keys(books).map((id) => ({ params: { id } }));
+}
+const id = Astro.params.id!;
+const b = books[id];
+const ARR: Record<string, string> = { surah: 'على السور', alpha: 'على حروف اللفظ', root: 'على الجذور' };
+const fromGharib = gharib.flatMap((g) => g.nuqul.filter((n) => n.book === id).map((n) => ({ g, n })));
+const fromLex = lexicon.flatMap((l) => l.entries.filter((e) => e.book === id).map((e) => ({ l, e })));
+---
+<Base title={b.title} section="library">
+  <Crumbs items={[['المكتبة', url.page('المكتبة')], [b.title]]} />
+  <header class="card">
+    <h1 style="font-size:34px">{b.title}</h1>
+    <dl class="kv" style="margin-top:var(--space-3)">
+      <dt>المؤلف</dt><dd>{b.author}{b.death ? ` (ت ${ar(b.death)}هـ)` : ''}</dd>
+      {b.arrangement && <><dt>ترتيبه</dt><dd>{ARR[b.arrangement] ?? b.arrangement}</dd></>}
+      <dt>الطبعة المعتمدة</dt><dd>{b.edition ?? <span class="meta">تُحدد بعد المراجعة</span>}</dd>
+      {b.core && <><dt>في حساب الغرابة</dt><dd>من الكتب السبعة الأساسية</dd></>}
+    </dl>
+  </header>
+  <section class="card">
+    <h2>ما نُقل منه في فسر</h2>
+    {fromGharib.length === 0 && fromLex.length === 0 && <p class="card-empty">لا نقول بعد.</p>}
+    <ul>
+      {fromGharib.map(({ g, n }) => <li><a href={url.word(g.locations[0])} class="ayah" style="font-size:20px">{g.lafz}</a> <span class="meta">{ar(n.loc ?? '')}</span></li>)}
+      {fromLex.map(({ l, e }) => <li>مادة <a href={url.root(l.root)}>{rootDisplay(l.root)}</a> <span class="meta">{ar(e.loc)}</span></li>)}
+    </ul>
+  </section>
+</Base>

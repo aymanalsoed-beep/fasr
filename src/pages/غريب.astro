@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { gharib, surahByNum, url, ar } from '../lib/data';
+const bySurah = new Map<number, typeof gharib>();
+for (const g of gharib) {
+  const s = Number(g.locations[0].split(':')[0]);
+  bySurah.set(s, [...(bySurah.get(s) ?? []), g]);
+}
+const sorted = [...bySurah].sort((a, b) => a[0] - b[0]);
+---
+<Base title="الغريب" section="gharib">
+  <h1>غريب القرآن</h1>
+  <p class="read">الكلمة غريبة في فسر إذا فسّرها كتاب واحد على الأقل من سبعة من أمهات كتب الغريب. والنقاط درجة غرابتها: عدد الكتب التي فسّرتها.</p>
+  <p class="notice">المُدخل الآن عيّنة أولى (سورتا الفيل وقريش)، وتُضاف بقية سور الجزء تباعًا.</p>
+  {sorted.map(([s, list]) => (
+    <section class="card">
+      <h2 style="margin:0 0 var(--space-3)"><a href={url.surah(s)} style="color:inherit;text-decoration:none">سورة {surahByNum.get(s)?.name}</a></h2>
+      <div class="grid" style="--min:170px">
+        {list.map((g) => (
+          <a class="tile" href={url.word(g.locations[0])}>
+            <div class="q">{g.lafz}</div>
+            <div class="meta"><span class="deg">{Array.from({ length: 7 }, (_, i) => <i class={i < g.degree ? 'on' : ''}></i>)}</span> {ar(g.degree)} من ٧</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Naql from '../../components/Naql.astro';
+import { roots, wordsByRoot, lexiconByRoot, surahByNum, deathOf, url, ar, rootDisplay, counted, TIMES, FORMS } from '../../lib/data';
+export function getStaticPaths() {
+  return roots.map((r) => ({ params: { root: r } }));
+}
+const root = Astro.params.root!;
+const list = wordsByRoot.get(root)!;
+const lex = lexiconByRoot.get(root);
+// الصيغ: تجميع الكلمات بلفظها المجرد
+const forms = new Map<string, typeof list>();
+for (const w of list) {
+  const key = w.lemma ?? w.plain;
+  forms.set(key, [...(forms.get(key) ?? []), w]);
+}
+// المقاييس أولًا دائمًا، ثم بقية المعاجم بوفيات أصحابها
+const entries = lex ? [...lex.entries].sort((a, b) => (a.book === 'ibn_faris_maqayis' ? -1 : b.book === 'ibn_faris_maqayis' ? 1 : deathOf(a.book) - deathOf(b.book))) : [];
+---
+<Base title={`جذر ${rootDisplay(root)}`} section="roots" family={{ root }}>
+  <Crumbs items={[['الجذور', url.page('الجذور')], [rootDisplay(root)]]} />
+  <header style="margin-bottom:var(--space-6)">
+    <h1>{rootDisplay(root)}</h1>
+    <p class="meta">ورد في جزء عمّ {counted(list.length, TIMES)} في {counted(forms.size, FORMS)} · المعرّف <code>{root}</code>{lex?.lexicon_count && ` · له مادة في ${ar(lex.lexicon_count)} معجمًا`}</p>
+    {lex?.asl && <p style="font-size:21px;font-weight:700">{lex.asl}</p>}
+  </header>
+
+  <div class="two">
+    <div>
+      <details class="card" open>
+        <summary><h3>نصوص المعاجم</h3><span class="meta">{lex ? 'المقاييس أولًا، ثم بترتيب الوفاة' : 'لم تُدخل بعد'}</span></summary>
+        {lex ? (
+          <>
+            {lex.status !== 'published' && <p class="notice">مسودة: النقول مطابقة للمطبوع، ولم تمر بعد على المراجعة العلمية.</p>}
+            {entries.map((e) => (
+              <div class="naql">
+                <Naql naql={{ book: e.book, loc: e.loc, text: e.texts.join(' … '), verified: e.verified, note: e.note ?? undefined }} />
+              </div>
+            ))}
+            {lex.editor_note && <p class="notice" style="margin-top:var(--space-3)"><b>لفتة:</b> {lex.editor_note}</p>}
+          </>
+        ) : <p class="card-empty">تُعرض هنا نصوص العين، والصحاح، والمقاييس، والمفردات، ولسان العرب، وغيرها، مرتبة زمنيًا.</p>}
+      </details>
+    </div>
+    <aside class="side">
+      <div class="card">
+        <h3 style="margin-bottom:var(--space-2)">الصيغ ومواضعها</h3>
+        {[...forms].map(([lemma, ws]) => (
+          <div style="margin-bottom:var(--space-3)">
+            <div class="ayah" style="font-size:22px;line-height:1.7">{lemma} <span class="meta">({ar(ws.length)})</span></div>
+            <div class="tags">
+              {ws.map((w) => { const [s, a] = w.id.split(':').map(Number); return <a class="tag muted" href={url.word(w.id)}>{surahByNum.get(s)!.name} {ar(a)}</a>; })}
+            </div>
+          </div>
+        ))}
+      </div>
+    </aside>
+  </div>
+</Base>

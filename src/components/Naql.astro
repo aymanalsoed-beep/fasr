@@ -1,0 +1,20 @@
+---
+// نقل واحد: نص المؤلف بلفظه، معزوًّا إلى كتابه ومؤلفه ووفاته وموضعه.
+import { bookLabel, ar, url, books } from '../lib/data';
+import type { Naql } from '../lib/data';
+interface Props { naql: Naql }
+const { naql } = Astro.props;
+const b = bookLabel(naql.book);
+const hasPage = !!books[naql.book];
+---
+<div class="naql">
+  <div class="naql-head">
+    {hasPage ? <a href={url.book(naql.book)}><b>{b.title}</b></a> : <b>{b.title}</b>}
+    <span class="meta">{b.author}{b.death ? ` (ت ${ar(b.death)}هـ)` : ''}{naql.loc ? ` · ${ar(naql.loc)}` : ''}</span>
+    {naql.voice === 'reported' && <span class="tag muted">حكاية{naql.speaker ? ` عن ${naql.speaker}` : ''}</span>}
+    {naql.verified && <span class="tag muted" title="طوبق النص آليًا مع المطبوع">مطابق للمطبوع</span>}
+  </div>
+  {naql.text ? <p class="naql-text">{naql.text}</p> : <p class="card-empty">النص قيد التحقق.</p>}
+  {naql.shahid?.map((s) => <div class="bayt"><span>{s.v}</span>{s.n && <span class="meta">{s.n}</span>}</div>)}
+  {naql.note && <p class="naql-note">{naql.note}</p>}
+</div>

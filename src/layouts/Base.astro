@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import FamilyBar from '../components/FamilyBar.astro';
+import { url, type FamilyRef } from '../lib/data';
+
+interface Props { title?: string; description?: string; section?: string; family?: FamilyRef }
+const { title, description = 'فسر: موسوعة وقفية في لغة القرآن وتفسيره، تبدأ من الكلمة وتصلها بجذرها وشاهدها وإعرابها وأقوال أهل اللغة والتفسير فيها.', section, family = {} } = Astro.props;
+const fullTitle = title ? `${title} · فسر` : 'فسر · لغة القرآن وتفسيره';
+const nav = [
+  ['mushaf', 'المصحف', url.home()],
+  ['gharib', 'الغريب', url.page('غريب')],
+  ['roots', 'الجذور', url.page('الجذور')],
+  ['library', 'المكتبة', url.page('المكتبة')],
+  ['about', 'عن فسر', url.page('عن')],
+];
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="icon" href={url.asset('favicon.svg')} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700;800&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap" />
+  <!-- خط «زين» يرسم الأرقام المشرقية بأشكال لاتينية، فتُؤخذ الأرقام وحدها من IBM Plex Sans Arabic -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&text=%D9%A0%D9%A1%D9%A2%D9%A3%D9%A4%D9%A5%D9%A6%D9%A7%D9%A8%D9%A9%D9%AC&display=swap" />
+  <meta name="theme-color" content="#1F3A5F" />
+  <script is:inline>
+    (function () {
+      var t = localStorage.getItem('fasr-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <FamilyBar ref={family} />
+  <header class="hdr">
+    <div class="hdr-in">
+      <a class="brand" href={url.home()} aria-label="فسر: الصفحة الرئيسة"><Logo size={40} /></a>
+      <nav class="nav" aria-label="أقسام الموقع">
+        {nav.map(([id, label, href]) => <a href={href} aria-current={section === id ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <div class="hdr-tools">
+        <form class="search-mini" action={url.page('بحث')} role="search">
+          <label class="sr" for="q-mini">ابحث</label>
+          <input id="q-mini" name="q" type="search" placeholder="ابحث عن كلمة أو جذر" autocomplete="off" />
+        </form>
+        <button class="icon-btn" id="theme" type="button" aria-label="تبديل الوضع الليلي">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <slot />
+  </main>
+  <footer class="ftr">
+    <div class="ftr-in">
+      <span>فسر وقفٌ لوجه الله، مجاني بلا إعلانات.</span>
+      <span>نص القرآن من مشروع التنزيل عبر QUL · التحليل الصرفي من <a href="https://corpus.quran.com">Quranic Arabic Corpus</a> · <a href={url.page('عن')}>المصادر والتراخيص</a></span>
+    </div>
+  </footer>
+  <script is:inline>
+    document.getElementById('theme').addEventListener('click', function () {
+      var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+      localStorage.setItem('fasr-theme', t);
+    });
+  </script>
+</body>
+</html>
