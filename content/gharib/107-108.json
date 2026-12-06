@@ -1,0 +1,573 @@
+[
+ {
+  "id": "yaduu",
+  "lafz": "يَدُعُّ",
+  "root": "د-ع-ع",
+  "locations": [
+   "107:2:3"
+  ],
+  "meaning": "يدفعه دفعًا عنيفًا عن حقه",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص313",
+    "text": "دععته دفعته",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم قال: «وبعضهم يقول: يدع مخففة: يتركه»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص447",
+    "text": "يدفعه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص540",
+    "text": "يَدْفعه. وكذلك قوله: ﴿يُدَعُّونَ إِلَى نَارِ جَهَنَّمَ دَعًّا﴾",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص527",
+    "text": "يدع الْيَتِيم: يَدْفَعهُ عَن حَقه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص13",
+    "text": "أي يدفعه في صدره بعنفٍ. والدع: الدفع الشديد",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص352",
+    "text": "يدفعه عن حقّه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "يَدْفَعُهُ دَفْعًا عَنِيفًا عَنْ حَقِّهِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص423",
+    "text": "يَدْفَعُ اليَتِيمَ بِعُنْفٍ عَنْ حَقِّهِ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص314",
+    "text": "الدَّعُّ: الدفع الشديد وأصله أن يقال للعاثر: دع دع، كما يقال له: لعا",
+    "voice": "own",
+    "verified": true,
+    "note": "وردّ السمين (ج2/ص13) هذا الأصل: لو كان كذلك لقيل «يدعدعون»."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص13",
+    "text": "أي يدفعه في صدره بعنفٍ. والدع: الدفع الشديد",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "ومن الجذر: «يوم يُدَعّون إلى نار جهنم دعًّا» (الطور 13)."
+ },
+ {
+  "id": "maun",
+  "lafz": "الْمَاعُونَ",
+  "root": "م-ع-ن",
+  "locations": [
+   "107:7:2"
+  ],
+  "meaning": "ما يُعين به الناس بعضهم بعضًا من المنافع اليسيرة، وقيل: الزكاة",
+  "degree": 6,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص313",
+    "text": "هو فى الجاهلية كل منفعة وعطيّة",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "بأجود منه بماعونه ... إذا ما سماؤهم لم تغم",
+      "n": "الأعشى"
+     }
+    ]
+   },
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص313",
+    "text": "والماعون فى الإسلام الطاعة والزكاة",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "قوم على الإسلام لمّا يمنعوا ... ما عونهم ويضيّعوا التنزيلا",
+      "n": "الراعي"
+     }
+    ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص447",
+    "text": "كل ما ينتفع به وقالوا الزكاة وقالوا المال",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص540",
+    "text": "الزكاة. ويقال: هو الماء والكلأ",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "يَمُجُّ صَبِيرُهُ الماعُونَ صَبَّا",
+      "n": "أنشده الفراء"
+     }
+    ],
+    "note": "ثم حكى عن الفراء أنه الماء، وأنشد: «يمج صبيره الماعون صبّا»، والصبير: السحاب."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص430",
+    "text": "الماعون: فِي الْجَاهِلِيَّة كل عَطِيَّة وَمَنْفَعَة. والماعون فِي الْإِسْلَام الزَّكَاة وَالطَّاعَة، وَقيل: هُوَ مَا ينْتَفع بِهِ الْمُسلم من أَخِيه كالعارية والإغاثة وَنَحْو ذَلِك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص101",
+    "text": "قال قطربٌ: ماعونٌ: فاعولٌ من المعن، وهو المعروف",
+    "voice": "reported",
+    "verified": true,
+    "speaker": "قطرب"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص352",
+    "text": "في الجاهليّة: كلّ عطية ومنفعة وفي الإسلام: الزّكاة والطاعة",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم: «قال الفرّاء: سمعت بعض العرب يقول: الماعون هو الماء»."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "مَا يَتَعَاوَرُهُ النَّاسُ بَيْنَهُمْ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص423",
+    "text": "يَمْنَعُونَ إِعَارَةَ مَا لَا تَضُرُّ إِعَارَتُهُ مِنَ الآنِيَةِ وَغَيْرِهَا؛ لِبُخْلِهِمْ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص101",
+    "text": "قال قطربٌ: ماعونٌ: فاعولٌ من المعن، وهو المعروف",
+    "voice": "reported",
+    "verified": true,
+    "speaker": "قطرب",
+    "note": "وحكى السمين في (ع ي ن) ج3/ص149 عن الفراء أن ميم «معين» أصلية من الماعون."
+   }
+  ],
+  "note": "الراغب ذكر الآية في مادة (م ن ع) ولم يفسّر «الماعون».",
+  "occurrences_note": "موضع واحد."
+ },
+ {
+  "id": "kawthar",
+  "lafz": "الْكَوْثَرَ",
+  "root": "ك-ث-ر",
+  "locations": [
+   "108:1:3"
+  ],
+  "meaning": "الخير الكثير، ومنه نهر في الجنة",
+  "degree": 6,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص448",
+    "text": "نهر في الجنّة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "الخير الكثير. قال ذلك ابن عباس",
+    "voice": "reported",
+    "verified": true,
+    "speaker": "ابن عباس",
+    "note": "ثم قال: «ويقال: الكوثر: نهرٌ في الجنة»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "وأحسَِبُهُ \"فَوْعلا\" من الكثْرة",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "يُحامي الْحَقيقَ إذا ما احْتَدَمْـ ... ـنَ حَمْحَمَ في كَوْثَرٍ كالجِلالِ",
+      "n": "الهذلي، والكوثر فيه: الغبار الكثير"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص394",
+    "text": "كوثر: نهر فِي الْجنَّة. وكوثر فوعل من الْكَثْرَة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص703",
+    "text": "قيل: هو نهر في الجنّة يتشعّب عنه الأنهار، وقيل: بل هو الخير العظيم الذي أعطاه النبيّ ﷺ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص378",
+    "text": "وقيل: الكوثر هو كل خيرٍ كثيرٍ؛ فالكوثر مبالغةٌ في الكثير زيدت الواو دلالةً على ذلك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص353",
+    "text": "نهر في الجنّة. وقيل «فوعل» من الكثرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "نَهْرًا فِي الْجَنَّةِ أَوِ الْخَيْرَ الْكَثِيرَ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر. وكلمة «في» ساقطة من النص الآلي."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص424",
+    "text": "الخَيْرَ الكَثِيرَ، وَمِنْهَ نَهْرُ الكَوْثَرِ فِي الجَنَّةِ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "وأحسَِبُهُ \"فَوْعلا\" من الكثْرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص378",
+    "text": "فالكوثر مبالغةٌ في الكثير زيدت الواو دلالةً على ذلك",
+    "voice": "own",
+    "verified": true,
+    "note": "وتمامه: «كزيادتها في الجوهر»."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص703",
+    "text": "قيل: هو نهر في الجنّة يتشعّب عنه الأنهار، وقيل: بل هو الخير العظيم الذي أعطاه النبيّ ﷺ",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم: «ويقال: تكوثر الشيء: كثر كثرة متناهية»."
+   }
+  ],
+  "note": "أبو عبيدة لم يفسّر «الكوثر».",
+  "occurrences_note": "موضع واحد."
+ },
+ {
+  "id": "inhar",
+  "lafz": "وَانْحَرْ",
+  "root": "ن-ح-ر",
+  "locations": [
+   "108:2:3"
+  ],
+  "meaning": "اذبح نسيكتك لله",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "اذبحْ. ويقال: \"انحر\": ارفعْ يديك بالتكبير إلى نحْرِك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص116",
+    "text": "انْحَرْ: اذْبَحْ، وَيُقَال: انْحَرْ: ارْفَعْ يَديك بِالتَّكْبِيرِ إِلَى نحرك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص794",
+    "text": "هو حثٌّ على مراعاة هذين الرُّكْنين، وهما الصلاة، ونَحْرُ الهَدْي",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم حكى: «وقيل: أمر بوضع اليد على النحر، وقيل: حثّ على قتل النفس بقمع الشهوة»."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص150",
+    "text": "قيل: المراد انحر الضحايا. والنحر: قطع الشيء المنحور، وأصله من نحرت، أي أصبت نحره",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص353",
+    "text": "اذبح. ويقال: انحر: ارفع يدك بالتكبير إلى نحرك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "انْحَرِ الْأَضَاحِيَ نُسُكًا شُكْرًا لِلَّهِ تَعَالَى",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص424",
+    "text": "اذْبَحْ ذَبِيحَتَكَ للهِ وَحْدَهُ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص150",
+    "text": "قيل: المراد انحر الضحايا. والنحر: قطع الشيء المنحور، وأصله من نحرت، أي أصبت نحره",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم: «والنحر في الإبل غالبًا، والذبح في البقر والغنم»."
+   }
+  ],
+  "note": "لم يفسّرها أبو عبيدة ولا اليزيدي.",
+  "occurrences_note": "موضع واحد."
+ },
+ {
+  "id": "shaniaka",
+  "lafz": "شَانِئَكَ",
+  "root": "ش-ن-أ",
+  "locations": [
+   "108:3:2"
+  ],
+  "meaning": "مبغضك",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص314",
+    "text": "أي مبغضك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص448",
+    "text": "مبغضك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "أي إن مُبغضَكَ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص290",
+    "text": "شانئك: مبغضك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص465",
+    "text": "شَنِئْتُهُ: تقذّرته بغضا له",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم استشهد بالآية في المادة."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص293",
+    "text": "الشانئ: المبغض",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص353",
+    "text": "مبغضك",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "مُبْغِضَكَ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص424",
+    "text": "مُبْغِضَكَ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص465",
+    "text": "شَنِئْتُهُ: تقذّرته بغضا له",
+    "voice": "own",
+    "verified": true,
+    "note": "ومنه عنده «شنآن قوم» (المائدة 8): بغضهم."
+   }
+  ],
+  "occurrences_note": "ومن الجذر: «شنآن قوم» (المائدة 2 و8)."
+ },
+ {
+  "id": "abtar",
+  "lafz": "الْأَبْتَرُ",
+  "root": "ب-ت-ر",
+  "locations": [
+   "108:3:4"
+  ],
+  "meaning": "المقطوع الذكر الذي لا عقب له",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص314",
+    "text": "الذي لا عقب له",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص448",
+    "text": "الذي لا عقب له",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "أي لا عَقِب له",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص88",
+    "text": "الأبتر: الَّذِي لَا عقب لَه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص107",
+    "text": "أي: المقطوع الذكر",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص156",
+    "text": "والأبتر: الذي لا عقب له ولا نسل، وأصله من البتر، وهو القطع",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص353",
+    "text": "الذي لا عقب له",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص520",
+    "text": "الْمَقْطُوعُ الْأَثَرِ أَوِ الْخَيْرِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص424",
+    "text": "المُنْقَطِعُ أَثَرُهُ، المَقْطُوعُ مِنْ كُلِّ خَيْرٍ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص107",
+    "text": "البَتَر يقارب ما تقدّم، لكن يستعمل في قطع الذّنب، ثم أجري قطع العقب مجراه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص156",
+    "text": "والأبتر: الذي لا عقب له ولا نسل، وأصله من البتر، وهو القطع",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "موضع واحد."
+ }
+]
