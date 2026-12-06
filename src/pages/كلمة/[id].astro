@@ -40,7 +40,7 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
       <h1>{w.t}</h1>
       <div class="meta">
         {POS[w.pos]}{w.root && <> · الجذر <a href={url.root(w.root)}>{rootDisplay(w.root)}</a></>}
-        {w.lemma && <> · اللفظ <span class="ayah" style="font-size:18px">{w.lemma}</span></>}
+        {w.lemma && <> · اللفظ <span class="alt-q" style="font-size:18px">{w.lemma}</span></>}
         {gh.length > 0 && <> · <span class="deg" title={`فسّره ${gh[0].degree} من سبعة كتب`}>{Array.from({ length: 7 }, (_, i) => <i class={i < gh[0].degree ? 'on' : ''}></i>)}</span> غريب</>}
       </div>
     </div>
@@ -82,9 +82,9 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
         <dl class="kv">
           <dt>النوع</dt><dd>{w.sarf}</dd>
           {w.wazn && <><dt>الباب</dt><dd>{w.wazn}</dd></>}
-          {w.lemma && <><dt>اللفظ المجرد</dt><dd class="ayah" style="font-size:20px;line-height:1.7">{w.lemma}</dd></>}
-          {w.prefix && <><dt>السابقة</dt><dd class="ayah" style="font-size:20px;line-height:1.7">{w.prefix}</dd></>}
-          {w.suffix && <><dt>اللاحقة</dt><dd class="ayah" style="font-size:20px;line-height:1.7">{w.suffix}</dd></>}
+          {w.lemma && <><dt>اللفظ المجرد</dt><dd class="alt-q" style="font-size:20px;line-height:1.7">{w.lemma}</dd></>}
+          {w.prefix && <><dt>السابقة</dt><dd class="alt-q" style="font-size:20px;line-height:1.7">{w.prefix}</dd></>}
+          {w.suffix && <><dt>اللاحقة</dt><dd class="alt-q" style="font-size:20px;line-height:1.7">{w.suffix}</dd></>}
         </dl>
       </details>
 

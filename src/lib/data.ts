@@ -11,8 +11,8 @@ export type Word = {
   root?: string; lemma?: string; wazn?: string; sarf: string;
   prefix?: string; suffix?: string;
 };
-export type Ayah = { id: string; s: number; a: number; words: string[] };
-export type Surah = { n: number; name: string; type: string; ayat: number };
+export type Ayah = { id: string; s: number; a: number; words: string[]; hizb?: boolean };
+export type Surah = { n: number; name: string; type: string; ayat: number; bismillah?: string | null };
 export type Book = {
   title: string; author: string; death?: number | null; kind: string;
   arrangement?: string; edition?: string; core?: boolean;

@@ -5,10 +5,11 @@ interface Props { ayah: Ayah; current?: string; link?: boolean; size?: number }
 const { ayah, current, link = true, size } = Astro.props;
 ---
 <p class="ayah ayah-block" style={size ? `font-size:${size}px` : undefined}>
+  {ayah.hizb && <span class="hizb" title="بداية ربع حزب">۞</span>}
   {ayah.words.map((id, i) => {
     const w = wordById.get(id)!;
     const cls = ['w', id === current && 'on', gharibByWord.has(id) && 'gh'].filter(Boolean).join(' ');
     return <>{i > 0 && ' '}{link ? <a class={cls} href={url.word(id)} title={w.root ? `الجذر: ${w.root.replaceAll('-', ' ')}` : undefined}>{w.t}</a> : <span class={cls}>{w.t}</span>}</>;
   })}
-  <span class="end">{ar(ayah.a)}</span>
+  <span class="end">{'\u06DD' + ar(ayah.a)}</span>
 </p>

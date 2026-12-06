@@ -2,7 +2,8 @@
 """يبني src/data/quran.json لسور المرحلة (جزء عمّ افتراضيًا).
 
 المدخلات في data/source/:
-  uthmani-wbw-juz30.json        نص الكلمات بالرسم العثماني (QUL، نمط التنزيل)، المفتاح "سورة:آية:كلمة"
+  kfgqpc-hafs-v30-juz30.json    نص مصحف المجمع (حفص، الإصدار 30) آيةً آية، وهو النص المعروض بخط المجمع
+  uthmani-wbw-juz30.json        نص الكلمات بالرسم العثماني (QUL، نمط التنزيل)، احتياطي إن غاب نص المجمع
   imlaei-simple-wbw-juz30.json  النص الإملائي بلا تشكيل، للبحث
   quran-morphology.txt          التحليل الصرفي من Quranic Arabic Corpus (GNU، غير تجاري مع ذكر المصدر)
 
@@ -133,6 +134,20 @@ def analyse(segments):
 
 def main():
     uthmani = json.load(open(SRC / "uthmani-wbw-juz30.json", encoding="utf-8"))
+    # نص المجمع: تُقسم الآية على المسافات، فتطابق كلماتها ترقيم المدونة القرآنية.
+    # علامة الحزب «۞» ليست كلمة، فتُحفظ علامةً على الآية.
+    kfgqpc, hizb, bismillah = {}, set(), {}
+    kf_path = SRC / "kfgqpc-hafs-v30-juz30.json"
+    if kf_path.exists():
+        for sura in json.load(open(kf_path, encoding="utf-8"))["surahs"]:
+            bismillah[sura["number"]] = sura.get("bismillah")
+            for ay in sura["ayat"]:
+                tokens = ay["text"].split()
+                if tokens and tokens[0] == "۞":
+                    hizb.add(f'{sura["number"]}:{ay["ayah"]}')
+                    tokens = tokens[1:]
+                for i, tok in enumerate(tokens, 1):
+                    kfgqpc[f'{sura["number"]}:{ay["ayah"]}:{i}'] = tok
     simple = json.load(open(SRC / "imlaei-simple-wbw-juz30.json", encoding="utf-8"))
     morph = parse_morphology()
 
@@ -143,20 +158,33 @@ def main():
             continue  # رقم الآية في ملف QUL ليس كلمة
         akey = f"{s}:{a}"
         ayat.setdefault(akey, {"s": s, "a": a, "words": []})["words"].append(key)
-        entry = {"t": text, "plain": simple.get(key, "")}
+        entry = {"t": kfgqpc.get(key, text), "plain": simple.get(key, "").replace("۞", "").replace("۩", "").strip()}
         if key in morph:
             entry.update(analyse(morph[key]))
         words[key] = entry
 
+    for akey in hizb:
+        if akey in ayat:
+            ayat[akey]["hizb"] = True
+    if kfgqpc:
+        counts = {}
+        for k in kfgqpc:
+            a = k.rsplit(":", 1)[0]
+            counts[a] = counts.get(a, 0) + 1
+        diff = [a for a in ayat if counts.get(a) != len(ayat[a]["words"])]
+        if diff:
+            sys.exit(f"عدد كلمات نص المجمع يخالف المدونة في: {diff[:10]}")
+
     for s in range(FIRST, LAST + 1):
         count = sum(1 for k in ayat if int(k.split(":")[0]) == s)
         name, kind = SURAHS[s]
-        surahs.append({"n": s, "name": name, "type": kind, "ayat": count})
+        surahs.append({"n": s, "name": name, "type": kind, "ayat": count, "bismillah": bismillah.get(s)})
 
     missing = [k for k in words if "pos" not in words[k]]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump({"surahs": surahs, "ayat": ayat, "words": words}, open(OUT, "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))
+    print(f"النص المعروض: {'مصحف المجمع V30' if kfgqpc else 'QUL/التنزيل'}")
     print(f"{len(surahs)} سورة، {len(ayat)} آية، {len(words)} كلمة؛ بلا تحليل صرفي: {len(missing)}")
 
 

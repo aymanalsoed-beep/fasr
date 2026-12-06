@@ -1,3 +1,6 @@
+/* خط مصحف مجمع الملك فهد (حفص، الإصدار 30): نص الآيات يُعرض به، وإلا ظهرت بعض العلامات خطأ */
+@font-face { font-family: "KFGQPC Hafs"; src: url("../assets/fonts/kfgqpc-hafs-v30.ttf") format("truetype"); font-display: swap; }
+
 /* فسر · الهوية: عاجي (فاتح) وأزرق (ليلي) ومرجاني. المتغيرات من دليل الهوية (tokens.json). */
 :root {
   --navy: #1f3a5f; --coral: #e85d3a; --ivory: #fff8ee;
@@ -7,7 +10,8 @@
   --icon-tile: #1f3a5f; --icon-letter: #e85d3a;
   --mark: rgba(232, 93, 58, .16);
   --font-sans: "IBM Plex Sans Arabic", Zain, system-ui, sans-serif;
-  --font-quran: "Amiri Quran", Amiri, serif;
+  --font-quran: "KFGQPC Hafs", "Amiri Quran", Amiri, serif;
+  --font-quran-alt: "Amiri Quran", Amiri, serif; /* لنصوص المدونة القرآنية (اللفظ المجرد والسوابق)، فترميزها غير ترميز المجمع */
   --font-naql: Amiri, "Amiri Quran", serif;
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-10: 40px;
   --radius-sm: 8px; --radius-md: 14px; --radius-pill: 999px;
@@ -103,8 +107,9 @@ details.card[open] > summary { margin-bottom: var(--space-3); padding-bottom: va
 .ayah a.w:hover, .ayah .w.on { background: var(--mark); }
 .ayah .w.on { color: var(--accent-text); }
 .ayah .w.gh { text-decoration: underline dotted var(--coral); text-underline-offset: 10px; text-decoration-thickness: 2px; }
-.ayah .end { font-size: .8em; color: var(--ink-muted); margin: 0 4px; white-space: nowrap; }
-.ayah .end::before { content: "\FD3F"; } .ayah .end::after { content: "\FD3E"; }
+.ayah .end { color: var(--accent-text); margin: 0 2px; white-space: nowrap; }
+.ayah .hizb { color: var(--ink-muted); margin-inline-end: 4px; }
+.alt-q { font-family: var(--font-quran-alt); }
 .ayah-block { margin: 0; }
 
 /* النقول */

@@ -18,7 +18,7 @@ const prev = surahByNum.get(n - 1), next = surahByNum.get(n + 1);
     <p class="meta">رقمها {ar(n)} · {s.type} · {ar(s.ayat)} آية · الكلمات المسطّرة بنقاط من الغريب</p>
   </header>
   <div class="card">
-    {n !== 9 && <p class="ayah" style="text-align:center;margin:0">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>}
+    {s.bismillah && <p class="ayah" style="text-align:center;margin:0">{s.bismillah}</p>}
     {list.map((a) => (
       <div style="display:flex;gap:var(--space-3);align-items:baseline">
         <a class="meta" href={url.ayah(a.s, a.a)} style="text-decoration:none;flex:none" aria-label={`صفحة الآية ${a.a}`}>{ar(a.a)}</a>

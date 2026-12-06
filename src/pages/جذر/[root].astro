@@ -48,7 +48,7 @@ const entries = lex ? [...lex.entries].sort((a, b) => (a.book === 'ibn_faris_maq
         <h3 style="margin-bottom:var(--space-2)">الصيغ ومواضعها</h3>
         {[...forms].map(([lemma, ws]) => (
           <div style="margin-bottom:var(--space-3)">
-            <div class="ayah" style="font-size:22px;line-height:1.7">{lemma} <span class="meta">({ar(ws.length)})</span></div>
+            <div class="alt-q" style="font-size:22px;line-height:1.7">{lemma} <span class="meta">({ar(ws.length)})</span></div>
             <div class="tags">
               {ws.map((w) => { const [s, a] = w.id.split(':').map(Number); return <a class="tag muted" href={url.word(w.id)}>{surahByNum.get(s)!.name} {ar(a)}</a>; })}
             </div>
