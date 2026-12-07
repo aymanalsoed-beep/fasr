@@ -226,7 +226,7 @@ export function deathOf(id: string): number {
 }
 
 // ── كتب التفسير (ما بعد المأثور): الفهرس في content/tafsir، والنصوص تُجلب على جهة العميل آيةً آية ──
-export interface TafsirBook { slug: string; cat: string; title: string; author: string; death?: number; cover?: number; about?: string }
+export interface TafsirBook { slug: string; cat: string; title: string; author: string; death?: number; cover?: number; about?: string; edition?: { text: string; shamela: number; openiti: string; multiVol: boolean } }
 export const tafsirMeta = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/books.json'), 'utf8')) as {
   source: { name: string; repo: string; version: string; license: string; origin: string };
   categories: { id: string; label: string; note: string }[];
@@ -250,6 +250,17 @@ export function tafsirSpansFor(s: number, a: number): Record<string, [number, nu
   for (const b of tafsirMeta.books) {
     const g = tafsirSpans[b.slug]?.[String(s)]?.find(([f, t]) => f <= a && a <= t);
     out[b.slug] = g ?? [a, a];
+  }
+  return out;
+}
+
+const tafsirPages = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/pages.json'), 'utf8')).pages as Record<string, Record<string, [number, number, number, number]>>;
+/** الجزء والصفحة لمقطع الآية في كل كتاب له طبعة مُطابَقة: [ج، ص، ج إلى، ص إلى] */
+export function tafsirPagesFor(s: number, a: number): Record<string, [number, number, number, number]> {
+  const sp = tafsirSpansFor(s, a), out: Record<string, [number, number, number, number]> = {};
+  for (const b of tafsirMeta.books) {
+    const v = tafsirPages[b.slug]?.[`${s}:${sp[b.slug][0]}`];
+    if (v) out[b.slug] = v;
   }
   return out;
 }
