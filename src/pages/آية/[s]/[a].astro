@@ -5,6 +5,7 @@ import Crumbs from '../../../components/Crumbs.astro';
 import Naql from '../../../components/Naql.astro';
 import Balagha from '../../../components/Balagha.astro';
 import Athar from '../../../components/Athar.astro';
+import TafsirSection from '../../../components/TafsirSection.astro';
 import { ayat, ayahById, surahByNum, wordById, irabByAyah, irabByWord, irabFunctions, workVisible, bookLabel, gharibByWord, url, ar, rootDisplay, ayahPage } from '../../../lib/data';
 export function getStaticPaths() {
   return ayat.map((a) => ({ params: { s: String(a.s), a: String(a.a) } }));
@@ -29,8 +30,9 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
     <p class="meta" style="margin:0">سورة {surah.name} · الآية {ar(n)} · المعرّف <code>{ayah.id}</code> · انقر أي كلمة لصفحتها · <a href={`${url.mushaf(ayahPage(s, n))}#${s}:${n}`}>موضعها في المصحف (ص{ar(ayahPage(s, n))})</a></p>
   </div>
 
-  <Athar s={s} a={n} />
+  <TafsirSection s={s} a={n} ayahCount={surah.ayat}><Athar slot="athar" s={s} a={n} /></TafsirSection>
 
+  <h2 style="margin:var(--space-6) 0 var(--space-3)">اللغة</h2>
   <div class="two">
     <div>
       <details class="card" open={ayah.words.length <= 15}>

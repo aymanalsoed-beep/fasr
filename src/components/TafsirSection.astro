@@ -1,0 +1,41 @@
+---
+// قسم «التفسير» في صفحة الآية: تبويبان، «المأثور» (خيط المأثور يضع مكوّنه في slot="athar")
+// و«كتب التفسير» (Kutub.astro). يُحفظ آخر تبويب اختاره القارئ.
+import Kutub from './Kutub.astro';
+interface Props { s: number; a: number; ayahCount: number }
+const { s, a, ayahCount } = Astro.props;
+const hasAthar = Astro.slots.has('athar');
+---
+<section class="card tafsir-sec" data-has-athar={hasAthar ? '1' : '0'}>
+  <div class="ts-tabs" role="tablist" aria-label="التفسير">
+    <h2 class="ts-h">التفسير</h2>
+    <button type="button" role="tab" class="ts-tab" data-tab="athar" aria-selected="false">المأثور</button>
+    <button type="button" role="tab" class="ts-tab" data-tab="kutub" aria-selected="true">كتب التفسير</button>
+  </div>
+  <div role="tabpanel" data-tab-panel="athar" hidden>
+    {hasAthar ? <slot name="athar" /> : <p class="card-empty">التفسير بالمأثور (المرفوع وأقوال الصحابة والتابعين بأسانيدها ومخرّجيها) يُدخل قريبًا.</p>}
+  </div>
+  <div role="tabpanel" data-tab-panel="kutub">
+    <Kutub s={s} a={a} ayahCount={ayahCount} />
+  </div>
+</section>
+
+<script>
+  for (const sec of document.querySelectorAll<HTMLElement>('.tafsir-sec')) {
+    const tabs = [...sec.querySelectorAll<HTMLButtonElement>('.ts-tab')];
+    const show = (id: string) => {
+      for (const t of tabs) t.setAttribute('aria-selected', String(t.dataset.tab === id));
+      for (const p of sec.querySelectorAll<HTMLElement>('[data-tab-panel]')) p.hidden = p.dataset.tabPanel !== id;
+    };
+    const want = new URLSearchParams(location.search).get('t') ?? localStorage.getItem('fasr-tafsir-tab');
+    show(want === 'athar' || (want !== 'kutub' && sec.dataset.hasAthar === '1') ? 'athar' : 'kutub');
+    for (const t of tabs) t.addEventListener('click', () => { show(t.dataset.tab!); localStorage.setItem('fasr-tafsir-tab', t.dataset.tab!); });
+  }
+</script>
+
+<style>
+  .ts-tabs { display: flex; align-items: baseline; gap: var(--space-2); border-bottom: 1px solid var(--line); margin-bottom: var(--space-3); flex-wrap: wrap; }
+  .ts-h { margin: 0; margin-inline-end: var(--space-4); font-size: 22px; }
+  .ts-tab { font: inherit; font-size: 17px; background: none; border: 0; border-bottom: 3px solid transparent; padding: 6px 10px; color: var(--ink-muted); cursor: pointer; margin-bottom: -1px; }
+  .ts-tab[aria-selected="true"] { color: var(--accent-text); border-bottom-color: var(--accent-text); font-weight: 700; }
+</style>

@@ -11,7 +11,7 @@ const files = groups.map(([x]) => `${url.home()}data/athar/${s}/${x}.json`);
 const total = groups.reduce((t, g) => t + g[2], 0);
 const span = groups.find(([x]) => x > 0);
 ---
-<section class="card athar" id="athar" data-files={JSON.stringify(files)} data-a={a}>
+<div class="athar" id="athar" data-files={JSON.stringify(files)} data-a={a}>
   <div class="athar-head">
     <h3 style="margin:0">التفسير بالمأثور</h3>
     <span class="meta">{total ? `${ar(total)} أثرًا` : 'لا آثار مُدخلة لهذه الآية'}{span && span[0] !== span[1] ? ` · للآيات ${ar(span[0])}–${ar(span[1])} مجتمعة` : ''} · من «موسوعة التفسير المأثور» (معهد الإمام الشاطبي)</span>
@@ -28,7 +28,7 @@ const span = groups.find(([x]) => x > 0);
       <div class="athar-body"><p class="card-empty">جارٍ التحميل…</p></div>
     </>
   )}
-</section>
+</div>
 
 <style is:global>
   .athar-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-4); }

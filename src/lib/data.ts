@@ -224,3 +224,21 @@ export function bookLabel(id: string) {
 export function deathOf(id: string): number {
   return books[id]?.death ?? irabWorks[id]?.death ?? 9999;
 }
+
+// ── كتب التفسير (ما بعد المأثور): الفهرس في content/tafsir، والنصوص تُجلب على جهة العميل آيةً آية ──
+export interface TafsirBook { slug: string; cat: string; title: string; author: string; death?: number }
+export const tafsirMeta = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/books.json'), 'utf8')) as {
+  source: { name: string; repo: string; version: string; license: string; origin: string };
+  categories: { id: string; label: string; note: string }[];
+  books: TafsirBook[];
+};
+const tafsirSpans = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/spans.json'), 'utf8')) as Record<string, Record<string, [number, number][]>>;
+/** مدى المقطع الذي يفسّر الآية في كل كتاب: [من، إلى] */
+export function tafsirSpansFor(s: number, a: number): Record<string, [number, number]> {
+  const out: Record<string, [number, number]> = {};
+  for (const b of tafsirMeta.books) {
+    const g = tafsirSpans[b.slug]?.[String(s)]?.find(([f, t]) => f <= a && a <= t);
+    out[b.slug] = g ?? [a, a];
+  }
+  return out;
+}

@@ -1,0 +1,242 @@
+---
+// «كتب التفسير»: عرض تفسير الآية كتابًا كتابًا على طريقة الباحث القرآني.
+// الفهرس (الكتب والتصنيف ومدى كل مقطع) يُبنى مع الصفحة، والنص يُجلب على جهة العميل
+// من نسخة QUL المثبتة (spa5k/tafsir_api) آيةً آية، فلا يثقل الموقع.
+import { tafsirMeta, tafsirSpansFor, url } from '../lib/data';
+interface Props { s: number; a: number; ayahCount: number }
+const { s, a, ayahCount } = Astro.props;
+const sp = Object.fromEntries(Object.entries(tafsirSpansFor(s, a)).filter(([, [f, t]]) => f !== t));
+const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp };
+---
+<div class="kutub" data-cfg={JSON.stringify(cfg)}>
+  <div class="ku-bar">
+    <label class="sr" for="ku-sel">الكتاب</label>
+    <select id="ku-sel" class="ku-sel"></select>
+    <div class="ku-tools">
+      <button type="button" class="ku-btn" data-act="prevbook" title="الكتاب السابق" aria-label="الكتاب السابق">→</button>
+      <button type="button" class="ku-btn" data-act="nextbook" title="الكتاب التالي" aria-label="الكتاب التالي">←</button>
+      <button type="button" class="ku-btn" data-act="books" aria-expanded="false">الكتب</button>
+      <button type="button" class="ku-btn" data-act="all">الجميع</button>
+      <button type="button" class="ku-btn" data-act="compare">قارن</button>
+      <button type="button" class="ku-btn" data-act="tashkil" title="إظهار التشكيل أو إخفاؤه">التشكيل</button>
+      <button type="button" class="ku-btn" data-act="smaller" aria-label="تصغير الخط">ا−</button>
+      <button type="button" class="ku-btn" data-act="bigger" aria-label="تكبير الخط">ا+</button>
+    </div>
+  </div>
+
+  <div class="ku-books" hidden></div>
+
+  <div class="ku-panes">
+    <section class="ku-pane" data-pane="0" aria-live="polite"></section>
+    <section class="ku-pane" data-pane="1" hidden></section>
+  </div>
+  <div class="ku-all" hidden></div>
+
+  <p class="meta ku-src">النصوص من نسخ <a href="https://qul.tarteel.ai">QUL</a> المنشورة في <a href={`https://github.com/${tafsirMeta.source.repo}`}>tafsir_api</a>، ولم تُقابَل بالمطبوع بعد؛ وأرقام الحواشي في آخر كل مقطع.</p>
+</div>
+
+<script>
+  import META from '../../content/tafsir/books.json';
+  type Book = { slug: string; cat: string; title: string; author: string; death?: number; span: [number, number] };
+  const AR = (n: number) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+  const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const HARAKAT = /[ً-ْٰ]/g;
+
+  for (const root of document.querySelectorAll<HTMLElement>('.kutub')) {
+    const raw = JSON.parse(root.dataset.cfg!) as { s: number; a: number; n: number; u: string; sp: Record<string, [number, number]> };
+    const cfg = { s: raw.s, a: raw.a, ayahCount: raw.n, ayahUrl: raw.u, version: META.source.version,
+      books: (META.books as Omit<Book, 'span'>[]).map((b) => ({ ...b, span: raw.sp[b.slug] ?? [raw.a, raw.a] })) as Book[] };
+    const bySlug = new Map(cfg.books.map((b) => [b.slug, b]));
+    const sel = root.querySelector<HTMLSelectElement>('.ku-sel')!;
+    const inCat = (c: string) => cfg.books.filter((b) => b.cat === c);
+    const dth = (b: Book) => (b.death ? ` (${AR(b.death)}هـ)` : '');
+    sel.innerHTML = META.categories.map((c) => `<optgroup label="${c.label}">${inCat(c.id).map((b) => `<option value="${b.slug}">${esc(b.author)}${dth(b)}: ${esc(b.title)}</option>`).join('')}</optgroup>`).join('');
+    root.querySelector<HTMLElement>('.ku-books')!.innerHTML = META.categories.map((c) =>
+      `<div class="ku-cat"><p class="ku-cat-h">${c.label} <span class="meta">· ${c.note}</span></p><div class="ku-chips">${inCat(c.id).map((b) =>
+        `<button type="button" class="ku-chip" data-book="${b.slug}" title="${esc(b.title)}">${esc(b.author)}${b.death ? `<span class="ku-d"> ${AR(b.death)}</span>` : ''}</button>`).join('')}</div></div>`).join('');
+    const panes = [...root.querySelectorAll<HTMLElement>('.ku-pane')];
+    const allBox = root.querySelector<HTMLElement>('.ku-all')!;
+    const booksBox = root.querySelector<HTMLElement>('.ku-books')!;
+    const params = new URLSearchParams(location.search);
+    const saved = JSON.parse(localStorage.getItem('fasr-kutub') || '{}');
+    const st = {
+      book: bySlug.has(params.get('k') ?? '') ? params.get('k')! : bySlug.has(saved.book) ? saved.book : 'ar-tafsir-ibn-kathir',
+      book2: bySlug.has(params.get('k2') ?? '') ? params.get('k2')! : null as string | null,
+      tashkil: saved.tashkil ?? true,
+      size: saved.size ?? 19,
+      all: false,
+    };
+    const cache = new Map<string, Promise<string>>();
+
+    function fetchText(slug: string): Promise<string> {
+      if (!cache.has(slug)) {
+        const p = `tafsir/${slug}/${cfg.s}/${cfg.a}.json`;
+        const urls = [`https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@${cfg.version}/${p}`, `https://raw.githubusercontent.com/spa5k/tafsir_api/${cfg.version}/${p}`];
+        cache.set(slug, (async () => {
+          for (const u of urls) {
+            try { const r = await fetch(u); if (r.ok) return ((await r.json()).text ?? '') as string; } catch {}
+          }
+          throw new Error('تعذر جلب النص');
+        })());
+      }
+      return cache.get(slug)!;
+    }
+
+    function render(text: string): string {
+      const notes: string[] = [];
+      let t = text.replace(/\[\[([\s\S]+?)\]\]/g, (_, n) => { notes.push(n.trim()); return `\u0001${notes.length}\u0002`; });
+      if (!st.tashkil) t = t.replace(/(﴿[^﴾]*﴾)|[ً-ْٰ]/g, (m, q) => q ?? '');
+      let h = esc(t)
+        .replace(/﴿([^﴾]*)﴾/g, '<span class="ku-q">﴿$1﴾</span>')
+        .replace(/\u0001(\d+)\u0002/g, (_, n) => `<sup class="ku-fn">(${AR(+n)})</sup>`)
+        .replace(/(^|\n)\s*(صفحة [٠-٩]+)\s*(?=\n|$)/g, '$1<span class="ku-pg">$2</span>');
+      h = h.split(/\n+/).filter((x) => x.trim()).map((p) => `<p>${p}</p>`).join('');
+      if (notes.length) h += `<div class="ku-notes">${notes.map((n, i) => `<p>(${AR(i + 1)}) ${esc(st.tashkil ? n : n.replace(HARAKAT, ''))}</p>`).join('')}</div>`;
+      return h;
+    }
+
+    function spanNote(b: Book): string {
+      const [f, t] = b.span;
+      if (f === t) return '';
+      const links = [];
+      for (let i = f; i <= t; i++) links.push(i === cfg.a ? `<b>${AR(i)}</b>` : `<a href="${cfg.ayahUrl}${cfg.s}/${i}/?k=${b.slug}">${AR(i)}</a>`);
+      return `<p class="ku-span">يفسّر هذا المقطع الآيات ${AR(f)}–${AR(t)} معًا: ${links.join(' · ')}</p>`;
+    }
+
+    function head(b: Book, closable: boolean): string {
+      return `<header class="ku-head"><div><b class="ku-title">${esc(b.title)}</b><span class="meta"> · ${esc(b.author)}${b.death ? ` (ت ${AR(b.death)}هـ)` : ''}</span></div>` +
+        `<div class="ku-head-tools"><button type="button" class="ku-btn ku-copy" data-slug="${b.slug}">نسخ</button>${closable ? '<button type="button" class="ku-btn" data-act="close2" aria-label="إغلاق المقارنة">×</button>' : ''}</div></header>`;
+    }
+
+    async function fill(el: HTMLElement, slug: string, closable = false) {
+      const b = bySlug.get(slug)!;
+      el.style.fontSize = `${st.size}px`;
+      el.innerHTML = head(b, closable) + spanNote(b) + '<div class="ku-body"><p class="meta">يُحمَّل النص…</p></div>';
+      const body = el.querySelector<HTMLElement>('.ku-body')!;
+      try {
+        const t = await fetchText(slug);
+        body.innerHTML = t.trim() ? render(t) : '<p class="card-empty">لا يوجد في هذا الكتاب كلام على هذه الآية.</p>';
+      } catch {
+        body.innerHTML = '<p class="card-empty">تعذر تحميل النص الآن. تحقق من الاتصال ثم أعد تحميل الصفحة.</p>';
+      }
+    }
+
+    function persist() {
+      localStorage.setItem('fasr-kutub', JSON.stringify({ book: st.book, tashkil: st.tashkil, size: st.size }));
+      const u = new URL(location.href);
+      u.searchParams.set('k', st.book);
+      if (st.book2) u.searchParams.set('k2', st.book2); else u.searchParams.delete('k2');
+      history.replaceState(null, '', u);
+    }
+
+    function draw() {
+      sel.value = st.book;
+      for (const c of root.querySelectorAll<HTMLElement>('.ku-chip')) c.classList.toggle('on', c.dataset.book === st.book || c.dataset.book === st.book2);
+      root.querySelector('[data-act="all"]')!.classList.toggle('on', st.all);
+      root.querySelector('[data-act="compare"]')!.classList.toggle('on', !!st.book2);
+      root.querySelector('[data-act="tashkil"]')!.classList.toggle('on', st.tashkil);
+      root.querySelector('.ku-panes')!.toggleAttribute('hidden', st.all);
+      allBox.hidden = !st.all;
+      root.classList.toggle('cmp', !!st.book2 && !st.all);
+      if (st.all) return drawAll();
+      fill(panes[0], st.book);
+      panes[1].hidden = !st.book2;
+      if (st.book2) fill(panes[1], st.book2, true);
+      persist();
+    }
+
+    function drawAll() {
+      allBox.innerHTML = cfg.books.map((b) =>
+        `<details class="ku-acc" data-slug="${b.slug}"><summary><b>${esc(b.author)}</b><span class="meta"> · ${esc(b.title)}${b.death ? ` · ${AR(b.death)}هـ` : ''}${b.span[0] !== b.span[1] ? ` · الآيات ${AR(b.span[0])}–${AR(b.span[1])}` : ''}</span></summary><div class="ku-body"></div></details>`).join('');
+      for (const d of allBox.querySelectorAll<HTMLDetailsElement>('details')) {
+        d.addEventListener('toggle', async () => {
+          if (!d.open || d.dataset.done) return;
+          d.dataset.done = '1';
+          const body = d.querySelector<HTMLElement>('.ku-body')!;
+          body.style.fontSize = `${st.size}px`;
+          body.innerHTML = '<p class="meta">يُحمَّل النص…</p>';
+          try { const t = await fetchText(d.dataset.slug!); body.innerHTML = t.trim() ? render(t) : '<p class="card-empty">لا كلام على هذه الآية.</p>'; }
+          catch { body.innerHTML = '<p class="card-empty">تعذر التحميل.</p>'; }
+        });
+      }
+    }
+
+    function choose(slug: string) {
+      if (st.book2 && pickingSecond) { st.book2 = slug; pickingSecond = false; } else st.book = slug;
+      st.all = false; booksBox.hidden = true;
+      root.querySelector('[data-act="books"]')!.setAttribute('aria-expanded', 'false');
+      draw();
+    }
+    let pickingSecond = false;
+
+    sel.addEventListener('change', () => choose(sel.value));
+    root.addEventListener('click', async (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>('[data-act],[data-book],.ku-copy');
+      if (!t) return;
+      if (t.dataset.book) return choose(t.dataset.book);
+      if (t.classList.contains('ku-copy')) {
+        const b = bySlug.get(t.dataset.slug!)!;
+        const txt = (await fetchText(b.slug)).replace(/\[\[[\s\S]+?\]\]/g, '').trim();
+        await navigator.clipboard.writeText(`${txt}\n\n[${b.title}، ${b.author}${b.death ? ` (ت ${AR(b.death)}هـ)` : ''}، تفسير الآية ${AR(cfg.a)} من السورة ${AR(cfg.s)}، عن موقع فسر]`);
+        t.textContent = 'نُسخ'; setTimeout(() => (t.textContent = 'نسخ'), 1500);
+        return;
+      }
+      const i = cfg.books.findIndex((b) => b.slug === st.book);
+      switch (t.dataset.act) {
+        case 'prevbook': return choose(cfg.books[(i - 1 + cfg.books.length) % cfg.books.length].slug);
+        case 'nextbook': return choose(cfg.books[(i + 1) % cfg.books.length].slug);
+        case 'books': booksBox.hidden = !booksBox.hidden; t.setAttribute('aria-expanded', String(!booksBox.hidden)); pickingSecond = false; return;
+        case 'all': st.all = !st.all; return draw();
+        case 'compare':
+          if (st.book2) { st.book2 = null; return draw(); }
+          st.book2 = cfg.books[(i + 1) % cfg.books.length].slug; pickingSecond = true; st.all = false;
+          booksBox.hidden = false; draw(); return;
+        case 'close2': st.book2 = null; return draw();
+        case 'tashkil': st.tashkil = !st.tashkil; return draw();
+        case 'smaller': st.size = Math.max(14, st.size - 1); return draw();
+        case 'bigger': st.size = Math.min(30, st.size + 1); return draw();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if ((e.target as HTMLElement).closest('input,select,textarea') || e.altKey || e.ctrlKey || e.metaKey) return;
+      const sec = root.closest('.tafsir-sec');
+      if (sec && sec.querySelector<HTMLElement>('[data-tab-panel="kutub"]')?.hidden) return;
+      if (e.key === 'ArrowLeft' && cfg.a < cfg.ayahCount) location.href = `${cfg.ayahUrl}${cfg.s}/${cfg.a + 1}/?k=${st.book}`;
+      if (e.key === 'ArrowRight' && cfg.a > 1) location.href = `${cfg.ayahUrl}${cfg.s}/${cfg.a - 1}/?k=${st.book}`;
+    });
+    draw();
+  }
+</script>
+
+<style is:global>
+  .kutub .ku-bar { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin-bottom: var(--space-3); }
+  .kutub .ku-sel { flex: 1 1 260px; font: inherit; font-size: 16px; padding: 6px 10px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface-raised); color: var(--ink); }
+  .kutub .ku-tools { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+  .kutub .ku-btn { font: inherit; font-size: 15px; line-height: 1; padding: 8px 12px; border-radius: var(--radius-pill); border: 1px solid var(--line); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
+  .kutub .ku-btn:hover { border-color: var(--accent-text); }
+  .kutub .ku-btn.on { border-color: var(--accent-text); color: var(--accent-text); background: var(--mark); }
+  .kutub .ku-books { border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); margin-bottom: var(--space-3); background: var(--surface-sunk); }
+  .kutub .ku-cat + .ku-cat { margin-top: var(--space-2); }
+  .kutub .ku-cat-h { margin: 0 0 var(--space-1); font-weight: 700; font-size: 16px; }
+  .kutub .ku-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .kutub .ku-chip { font: inherit; font-size: 15px; padding: 2px 12px; border-radius: var(--radius-pill); border: 1px solid var(--line); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
+  .kutub .ku-chip.on { border-color: var(--accent-text); color: var(--accent-text); background: var(--mark); }
+  .kutub .ku-d { color: var(--ink-muted); font-size: 13px; }
+  .kutub .ku-panes { display: grid; gap: var(--space-4); }
+  .kutub.cmp .ku-panes { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 860px) { .kutub.cmp .ku-panes { grid-template-columns: 1fr; } }
+  .kutub .ku-pane, .kutub .ku-acc .ku-body { font-family: var(--font-naql); line-height: 2.1; }
+  .kutub .ku-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-2); font-family: var(--font-sans); font-size: 17px; border-bottom: 1px solid var(--line); padding-bottom: var(--space-2); margin-bottom: var(--space-2); }
+  .kutub .ku-head-tools { display: flex; gap: var(--space-1); }
+  .kutub .ku-title { color: var(--accent-text); }
+  .kutub .ku-span { font-family: var(--font-sans); font-size: 15px; color: var(--ink-muted); background: var(--surface-sunk); border-radius: var(--radius-sm); padding: 4px 10px; margin: 0 0 var(--space-2); }
+  .kutub .ku-body p { margin: 0 0 .6em; text-align: justify; }
+  .kutub .ku-q { font-family: var(--font-quran); color: var(--accent-text); }
+  .kutub .ku-fn { color: var(--accent-text); font-size: .7em; }
+  .kutub .ku-pg { display: inline-block; font-family: var(--font-sans); font-size: 13px; color: var(--ink-muted); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0 8px; }
+  .kutub .ku-notes { border-top: 1px solid var(--line); margin-top: var(--space-3); padding-top: var(--space-2); font-size: .82em; color: var(--ink-muted); }
+  .kutub .ku-acc { border-bottom: 1px solid var(--line); padding: 6px 0; }
+  .kutub .ku-acc > summary { cursor: pointer; font-size: 17px; }
+  .kutub .ku-acc .ku-body { padding-top: var(--space-2); }
+  .kutub .ku-src { margin: var(--space-3) 0 0; }
+</style>
