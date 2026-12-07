@@ -5,5 +5,5 @@ export default defineConfig({
   site: process.env.SITE ?? 'https://aymanalsoed-beep.github.io',
   base: process.env.BASE ?? '/',
   trailingSlash: 'ignore',
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'never' },
 });

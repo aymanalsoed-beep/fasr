@@ -1,0 +1,316 @@
+{
+ "source": {
+  "name": "tafsir_api (نسخ QUL من طرتيل)",
+  "repo": "spa5k/tafsir_api",
+  "version": "311a038bf532fa84566ca1bb2cdbeb210da3d5ed",
+  "license": "MIT",
+  "origin": "https://qul.tarteel.ai"
+ },
+ "categories": [
+  {
+   "id": "ummahat",
+   "label": "الأمهات",
+   "note": "أصول كتب التفسير التي يرجع إليها من بعدها"
+  },
+  {
+   "id": "aqwal",
+   "label": "جمع الأقوال",
+   "note": "تحصر أقوال المفسرين في الآية وتنسبها"
+  },
+  {
+   "id": "lugha",
+   "label": "لغة وبلاغة",
+   "note": "تعتني بالعربية والنحو والبلاغة في الآية"
+  },
+  {
+   "id": "mawsuat",
+   "label": "موسوعات",
+   "note": "تفاسير مطولة جامعة لفنون كثيرة"
+  },
+  {
+   "id": "amma",
+   "label": "عامة",
+   "note": "تفاسير متوسطة جامعة"
+  },
+  {
+   "id": "nazm",
+   "label": "النظم والبيان",
+   "note": "تناسب الآيات وبيان القرآن بالقرآن"
+  },
+  {
+   "id": "mukhtasara",
+   "label": "مختصرة",
+   "note": "عبارة مركزة على المعنى"
+  },
+  {
+   "id": "muasira",
+   "label": "معاصرة",
+   "note": "تفاسير المعاصرين"
+  }
+ ],
+ "books": [
+  {
+   "slug": "ar-tafsir-al-tabari",
+   "cat": "ummahat",
+   "title": "جامع البيان عن تأويل آي القرآن",
+   "author": "ابن جرير الطبري",
+   "death": 310
+  },
+  {
+   "slug": "ar-tafsir-al-baghawi",
+   "cat": "ummahat",
+   "title": "معالم التنزيل",
+   "author": "البغوي",
+   "death": 516
+  },
+  {
+   "slug": "ar-tafseer-al-qurtubi",
+   "cat": "ummahat",
+   "title": "الجامع لأحكام القرآن",
+   "author": "القرطبي",
+   "death": 671
+  },
+  {
+   "slug": "ar-tafsir-ibn-kathir",
+   "cat": "ummahat",
+   "title": "تفسير القرآن العظيم",
+   "author": "ابن كثير",
+   "death": 774
+  },
+  {
+   "slug": "tafsir-al-mawardi",
+   "cat": "aqwal",
+   "title": "النكت والعيون",
+   "author": "الماوردي",
+   "death": 450
+  },
+  {
+   "slug": "tafsir-ibn-al-jawzi",
+   "cat": "aqwal",
+   "title": "زاد المسير في علم التفسير",
+   "author": "ابن الجوزي",
+   "death": 597
+  },
+  {
+   "slug": "al-basit",
+   "cat": "lugha",
+   "title": "التفسير البسيط",
+   "author": "الواحدي",
+   "death": 468
+  },
+  {
+   "slug": "al-kashshaf-al-zamakhshari",
+   "cat": "lugha",
+   "title": "الكشاف عن حقائق غوامض التنزيل",
+   "author": "الزمخشري",
+   "death": 538
+  },
+  {
+   "slug": "al-muharrar-al-wajiz-ibn-atiyyah",
+   "cat": "lugha",
+   "title": "المحرر الوجيز",
+   "author": "ابن عطية",
+   "death": 542
+  },
+  {
+   "slug": "al-bahr-al-muhit",
+   "cat": "lugha",
+   "title": "البحر المحيط",
+   "author": "أبو حيان الأندلسي",
+   "death": 745
+  },
+  {
+   "slug": "tafsir-abi-al-su-ood",
+   "cat": "lugha",
+   "title": "إرشاد العقل السليم",
+   "author": "أبو السعود",
+   "death": 982
+  },
+  {
+   "slug": "ar-tafseer-tahrir-al-tanwir",
+   "cat": "lugha",
+   "title": "التحرير والتنوير",
+   "author": "ابن عاشور",
+   "death": 1393
+  },
+  {
+   "slug": "tafsir-al-razi",
+   "cat": "mawsuat",
+   "title": "مفاتيح الغيب (التفسير الكبير)",
+   "author": "الفخر الرازي",
+   "death": 606
+  },
+  {
+   "slug": "tafsir-al-alusi",
+   "cat": "mawsuat",
+   "title": "روح المعاني",
+   "author": "الألوسي",
+   "death": 1270
+  },
+  {
+   "slug": "tafsir-al-samarqandi",
+   "cat": "amma",
+   "title": "بحر العلوم",
+   "author": "أبو الليث السمرقندي",
+   "death": 373
+  },
+  {
+   "slug": "tafsir-makhi",
+   "cat": "amma",
+   "title": "الهداية إلى بلوغ النهاية",
+   "author": "مكي بن أبي طالب",
+   "death": 437
+  },
+  {
+   "slug": "tafsir-al-sam-ani",
+   "cat": "amma",
+   "title": "تفسير القرآن",
+   "author": "السمعاني",
+   "death": 489
+  },
+  {
+   "slug": "tafsir-ibn-al-qayyim",
+   "cat": "amma",
+   "title": "تفسير ابن القيم (مجموع)",
+   "author": "ابن قيم الجوزية",
+   "death": 751
+  },
+  {
+   "slug": "tafsir-ibn-juzay",
+   "cat": "amma",
+   "title": "التسهيل لعلوم التنزيل",
+   "author": "ابن جزي الكلبي",
+   "death": 741
+  },
+  {
+   "slug": "ar-tafsir-al-tha-alibi",
+   "cat": "amma",
+   "title": "الجواهر الحسان",
+   "author": "الثعالبي",
+   "death": 875
+  },
+  {
+   "slug": "fath-al-qadir-al-shawkani",
+   "cat": "amma",
+   "title": "فتح القدير",
+   "author": "الشوكاني",
+   "death": 1250
+  },
+  {
+   "slug": "fath-al-bayan-li-al-qanuji",
+   "cat": "amma",
+   "title": "فتح البيان في مقاصد القرآن",
+   "author": "صديق حسن خان القنوجي",
+   "death": 1307
+  },
+  {
+   "slug": "mahasin-al-ta-wil-al-qasimi",
+   "cat": "amma",
+   "title": "محاسن التأويل",
+   "author": "جمال الدين القاسمي",
+   "death": 1332
+  },
+  {
+   "slug": "nazam-al-durar-al-biqa-i",
+   "cat": "nazm",
+   "title": "نظم الدرر في تناسب الآيات والسور",
+   "author": "البقاعي",
+   "death": 885
+  },
+  {
+   "slug": "adwa-al-bayan",
+   "cat": "nazm",
+   "title": "أضواء البيان في إيضاح القرآن بالقرآن",
+   "author": "محمد الأمين الشنقيطي",
+   "death": 1393
+  },
+  {
+   "slug": "tafsir-ibn-abi-zamanin",
+   "cat": "mukhtasara",
+   "title": "تفسير القرآن العزيز",
+   "author": "ابن أبي زمنين",
+   "death": 399
+  },
+  {
+   "slug": "al-wajiz-wahidi",
+   "cat": "mukhtasara",
+   "title": "الوجيز",
+   "author": "الواحدي",
+   "death": 468
+  },
+  {
+   "slug": "tafsir-al-baydawi",
+   "cat": "mukhtasara",
+   "title": "أنوار التنزيل وأسرار التأويل",
+   "author": "البيضاوي",
+   "death": 685
+  },
+  {
+   "slug": "tafsir-al-nasafi",
+   "cat": "mukhtasara",
+   "title": "مدارك التنزيل وحقائق التأويل",
+   "author": "النسفي",
+   "death": 710
+  },
+  {
+   "slug": "ar-tafsir-al-jalalayn",
+   "cat": "mukhtasara",
+   "title": "تفسير الجلالين",
+   "author": "المحلي والسيوطي",
+   "death": 911
+  },
+  {
+   "slug": "jamia-al-bayan-aliji",
+   "cat": "mukhtasara",
+   "title": "جامع البيان في تفسير القرآن",
+   "author": "الإيجي",
+   "death": 905
+  },
+  {
+   "slug": "ar-tafsir-as-saadi",
+   "cat": "muasira",
+   "title": "تيسير الكريم الرحمن",
+   "author": "عبد الرحمن السعدي",
+   "death": 1376
+  },
+  {
+   "slug": "tafsir-ibn-uthaymeen",
+   "cat": "muasira",
+   "title": "تفسير ابن عثيمين",
+   "author": "محمد بن صالح العثيمين",
+   "death": 1421
+  },
+  {
+   "slug": "ar-tafsir-al-wasit",
+   "cat": "muasira",
+   "title": "التفسير الوسيط",
+   "author": "محمد سيد طنطاوي",
+   "death": 1431
+  },
+  {
+   "slug": "abu-bakr-jabir-al-jazairi",
+   "cat": "muasira",
+   "title": "أيسر التفاسير",
+   "author": "أبو بكر الجزائري",
+   "death": 1439
+  },
+  {
+   "slug": "ar-tafsir-muyassar",
+   "cat": "muasira",
+   "title": "التفسير الميسر",
+   "author": "مجمع الملك فهد"
+  },
+  {
+   "slug": "ar-tafsir-al-mukhtasar",
+   "cat": "muasira",
+   "title": "المختصر في التفسير",
+   "author": "مركز تفسير للدراسات القرآنية"
+  },
+  {
+   "slug": "tadabbur-wa-amal",
+   "cat": "muasira",
+   "title": "تدبر وعمل",
+   "author": "مركز الخبراء للدراسات والاستشارات"
+  }
+ ]
+}
