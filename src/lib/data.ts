@@ -226,13 +226,24 @@ export function deathOf(id: string): number {
 }
 
 // ── كتب التفسير (ما بعد المأثور): الفهرس في content/tafsir، والنصوص تُجلب على جهة العميل آيةً آية ──
-export interface TafsirBook { slug: string; cat: string; title: string; author: string; death?: number }
+export interface TafsirBook { slug: string; cat: string; title: string; author: string; death?: number; cover?: number; about?: string }
 export const tafsirMeta = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/books.json'), 'utf8')) as {
   source: { name: string; repo: string; version: string; license: string; origin: string };
   categories: { id: string; label: string; note: string }[];
   books: TafsirBook[];
 };
-const tafsirSpans = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/spans.json'), 'utf8')) as Record<string, Record<string, [number, number][]>>;
+const tafsirIdx = JSON.parse(fs.readFileSync(path.join(CONTENT, 'tafsir/spans.json'), 'utf8')) as {
+  spans: Record<string, Record<string, [number, number][]>>;
+  miss: Record<string, Record<string, number[] | 'all'>>;
+};
+const tafsirSpans = tafsirIdx.spans;
+/** أرقام الكتب (بترتيبها في books.json) التي ليس لها كلام على الآية */
+export function tafsirMissingFor(s: number, a: number): number[] {
+  return tafsirMeta.books.flatMap((b, i) => {
+    const m = tafsirIdx.miss[b.slug]?.[String(s)];
+    return m === 'all' || m?.includes(a) ? [i] : [];
+  });
+}
 /** مدى المقطع الذي يفسّر الآية في كل كتاب: [من، إلى] */
 export function tafsirSpansFor(s: number, a: number): Record<string, [number, number]> {
   const out: Record<string, [number, number]> = {};
