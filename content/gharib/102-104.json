@@ -1,0 +1,641 @@
+[
+ {
+  "id": "alhakum",
+  "lafz": "أَلْهَاكُمُ",
+  "root": "ل-ه-و",
+  "locations": [
+   "102:1:1"
+  ],
+  "meaning": "شغلكم عن طاعة الله",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص87",
+    "text": "أَلْهَاكُم [التكاثر] : شغلكم",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص46",
+    "text": "أي شغلتكم المكاثرة بالأهل والمال والولد",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "شغلكم [زه]",
+    "voice": "own",
+    "verified": true,
+    "note": "منقول عن نزهة القلوب."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "شَغَلَكُمْ عَنْ طَاعَةِ رَبِّكُمْ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص418",
+    "text": "شَغَلَكُمْ عَنْ طَاعَةِ الله",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص748",
+    "text": "أَلْهاهُ كذا. أي: شغله عمّا هو أهمّ إليه",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة ألهاكم ليس فيها شيء». وعُدّ الراغب في الدرجة لتفسيره «ألهاه» بالآية نفسها."
+ },
+ {
+  "id": "takathur",
+  "lafz": "التَّكَاثُرُ",
+  "root": "ك-ث-ر",
+  "locations": [
+   "102:1:2"
+  ],
+  "meaning": "التفاخر والمغالبة بكثرة المال والولد ومتاع الدنيا",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص538",
+    "text": "بالعَددِ والقَرابات",
+    "voice": "own",
+    "verified": true,
+    "note": "تفسيرٌ لـ«ألهاكم التكاثر» جملةً."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص703",
+    "text": "والْمُكَاثَرَةُ والتّكَاثُرُ: التّباري في كثرة المال والعز",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص377",
+    "text": "التكاثر: المغالبة في الكثرة من الأشياء الدنيوية",
+    "voice": "own",
+    "verified": true,
+    "note": "وبعده: «كما تتغالب الجاهلية بكثرة أموالها وأثاثها…»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "والتّكاثر: تفاعل من الكثرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "التَّبَاهِي بِكَثْرَةِ مَتَاعِ الدُّنْيَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص418",
+    "text": "التَّفَاخُرُ بِكَثْرَةِ الأَمْوَالِ وَالأَوْلَادِ وَالمَتَاع",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة ألهاكم ليس فيها شيء»."
+ },
+ {
+  "id": "zurtum-almaqabir",
+  "lafz": "زُرْتُمُ الْمَقَابِرَ",
+  "root": "ز-و-ر",
+  "locations": [
+   "102:2:2",
+   "102:2:3"
+  ],
+  "meaning": "متّم ودُفنتم في القبور، كنايةً عن الموت",
+  "degree": 2,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص538",
+    "text": "حتى عدَدتُم مَن في المقابر: من مَوتاكم",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص153",
+    "text": "أي جاءكم الموت",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "إذا ما زار مجنأة عليها ... ثقال الصخر والخشب القطيل",
+      "n": "ساعدة بن جؤية"
+     }
+    ],
+    "note": "وبعده: «المجنأة: القبر»."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "مِتُّمْ وَدُفِنْتُمْ فِي القُبُورِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر. والنص الآلي «منم ودفتُمْ» فقُوّم من السياق."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص418",
+    "text": "دُفِنْتُمْ فِي القُبُور",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة ألهاكم ليس فيها شيء»."
+ },
+ {
+  "id": "asr",
+  "lafz": "وَالْعَصْرِ",
+  "root": "ع-ص-ر",
+  "locations": [
+   "103:1:1"
+  ],
+  "meaning": "الدهر، أقسم الله به",
+  "degree": 2,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص538",
+    "text": "الدَّهر؛ أقسمَ به",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "الدّهر أقسم به",
+    "voice": "own",
+    "verified": true,
+    "note": "وبعده: «(زه) وقال الحسن: أحد طرفي النهار»."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "قَسَمٌ بِالدَّهْرِ أَوْ عَصْرِ النُّبُوَّةِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص419",
+    "text": "وَالدَّهْر",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "khusr",
+  "lafz": "خُسْرٍ",
+  "root": "خ-س-ر",
+  "locations": [
+   "103:2:4"
+  ],
+  "meaning": "هلكةٍ ونقصان",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص310",
+    "text": "أي مهلكة ونقصان",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص444",
+    "text": "لفي هلكة ونقصان",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص538",
+    "text": "لَفِي خُسْرٍ﴾ أي في نَقْص",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص281",
+    "text": "الخُسْرُ والخُسْرَان: انتقاص رأس المال",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم ذكر استعماله في المقتنيات الخارجة كالمال والجاه، وفي المقتنيات النفسية."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "خُسْرَانٍ وَنُقْصَانٍ وَهَلَكَةٍ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص419",
+    "text": "خُسْرَانٍ، وَهَلَكَةٍ، وَنُقْصَان",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "humaza",
+  "lafz": "هُمَزَةٍ",
+  "root": "ه-م-ز",
+  "locations": [
+   "104:1:3"
+  ],
+  "meaning": "العيّاب المغتاب للناس",
+  "degree": 6,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص311",
+    "text": "الهمزة الذي يغتاب [الناس] ويغضّهم",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "تدلى بودّي إذا لا قيتنى كذبا ... وإن أغيّب فأنت الهامز الّلمزه",
+      "n": "زياد الأعجم"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص539",
+    "text": "العَيَّاب والطَّعَّان. و (اللُّمَزَةُ) مثلُه. وأصل \"الهَمْز\" و \"اللَّمز\": الدَّفْع",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص496",
+    "text": "همزَة ولمزة: مَعْنَاهُمَا وَاحِد، أَي عياب",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص846",
+    "text": "الْهَمْزُ كالعصر. يقال: هَمَزْتُ الشيء في كفّي، ومنه: الْهَمْزُ في الحرف، وهَمْزُ الإنسان: اغتيابه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص259",
+    "text": "الهمز كالعصر، ومنه: همزت الشيء في كفي، أي عصرته. ثم عبر به عن الاغتياب. والهمزة: الكثير الهمز",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص259",
+    "text": "وعن ابن الأعرابي: الهماز: المغتاب بالغيب، واللماز: المغتاب بالحضرة",
+    "voice": "reported",
+    "verified": true,
+    "speaker": "ابن الأعرابي"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص351",
+    "text": "معناهما واحد، أي عياب. ويقال: اللّمز في الوجه بكلام خفيّ. والهمز في القفا",
+    "voice": "own",
+    "verified": true,
+    "note": "منقول عن نزهة القلوب [زه]، وهو محكي عن الخليل."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص519",
+    "text": "طَعَّانٍ غَيَّابٍ عَيَّابٍ لِلنَّاسِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر. تفسيرٌ لـ«همزة لمزة» معًا."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "مُغْتَابٍ لِلنَّاس",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "ورد «همّاز» في القلم 11، و«همزات الشياطين» في المؤمنون 97."
+ },
+ {
+  "id": "lumaza",
+  "lafz": "لُمَزَةٍ",
+  "root": "ل-م-ز",
+  "locations": [
+   "104:1:4"
+  ],
+  "meaning": "الطعّان العيّاب للناس",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص539",
+    "text": "العَيَّاب والطَّعَّان. و (اللُّمَزَةُ) مثلُه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص496",
+    "text": "همزَة ولمزة: مَعْنَاهُمَا وَاحِد، أَي عياب",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص747",
+    "text": "اللَّمْزُ: الاغتياب وتتبّع المعاب",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص40",
+    "text": "اللمزة: الكثير اللمز. واللمز: الاغتياب وتتبع المعايب",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص351",
+    "text": "معناهما واحد، أي عياب. ويقال: اللّمز في الوجه بكلام خفيّ. والهمز في القفا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "طَعَّانٍ فيِ النَّاس",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "ورد الفعل «يلمزك/يلمزون» في التوبة 58 و79، و«لا تلمزوا» في الحجرات 11."
+ },
+ {
+  "id": "yunbadhanna",
+  "lafz": "لَيُنْبَذَنَّ",
+  "root": "ن-ب-ذ",
+  "locations": [
+   "104:4:2"
+  ],
+  "meaning": "ليُطرحنّ ويُلقَينّ إلقاءَ المهان",
+  "degree": 2,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص539",
+    "text": "لَيُنْبَذَنَّ﴾ ليُطْرَحَن",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص788",
+    "text": "النَّبْذُ: إلقاء الشيء وطرحه لقلّة الاعتداد به",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم استشهد بالآية."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص519",
+    "text": "لَيُطْرَحَنَّ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "لَيُنبَذَنَّ﴾ ... لَيُطْرَحَن",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "hutama",
+  "lafz": "الْحُطَمَةِ",
+  "root": "ح-ط-م",
+  "locations": [
+   "104:4:4"
+  ],
+  "meaning": "جهنم، لأنها تحطم ما يُلقى فيها",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص311",
+    "text": "ويقال للرجل الأكول. إنه لحطمة",
+    "voice": "own",
+    "verified": true,
+    "note": "قبله: «فسّرها فقال: نار الله الموقدة»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص201",
+    "text": "الحطمة: النَّار. سميت بذلك، لِأَنَّهَا تحطم كل شَيْء",
+    "voice": "own",
+    "verified": true,
+    "note": "وبعده: «أي تكسره، وتأتي عليه»."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص242",
+    "text": "وسميت الجحيم حُطَمَة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص427",
+    "text": "هي جهنم لأنه تحطم ما يرمى فيها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص351",
+    "text": "النار، سمّيت بذلك لأنها تحطم كلّ شيء تكسره وتأتي عليه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص519",
+    "text": "جَهَنَّمَ لِحَطْمِهَا كُلَّ مَا يُلْقَى فِيهَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر. والنص الآلي مضطرب هنا («لِعَظْمِها») فقُوّم من السياق."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "النَّارِ الَّتِي تَهْشِمُ كُلَّ مَا يُلْقَى فِيهَا",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص242",
+    "text": "الحَطْمُ: كسر الشيء مثل الهشم ونحوه، ثمّ استعمل لكلّ كسر متناه",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "musada",
+  "lafz": "مُؤْصَدَةٌ",
+  "root": "و-ص-د",
+  "locations": [
+   "104:8:3"
+  ],
+  "meaning": "مُطبقة مغلقة الأبواب",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص311",
+    "text": "مُؤْصَدَةٌ» (٨) مطبقة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص454",
+    "text": "مؤصدة: مطبقة. يُقَال: أوصدت الْبَاب وآصدته، إِذا أطبقته",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص872",
+    "text": "أَوْصَدْتُ البابَ وآصَدْتُهُ. أي: أطبقته وأحكمته",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص316",
+    "text": "أي مطبقة. وهما لغتان. يقال: أوصدت الباب وآصدته، أي أغلقته",
+    "voice": "own",
+    "verified": true,
+    "note": "قاله في آية البلد 20."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص519",
+    "text": "مُطْبَقَةٌ مُغْلَقَةٌ أَبْوَابُهَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "مُّؤْصَدَةٌ﴾ ... مُطْبَقَة",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "وردت أيضًا في البلد 20."
+ },
+ {
+  "id": "amad-mumaddada",
+  "lafz": "عَمَدٍ مُمَدَّدَةٍ",
+  "root": "ع-م-د",
+  "locations": [
+   "104:9:2",
+   "104:9:3"
+  ],
+  "meaning": "أعمدةٍ ممدودة تُغلق بها أبوابها، أو يُعذَّبون فيها",
+  "degree": 3,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص311",
+    "text": "وفى عمد جمع العماد",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص585",
+    "text": "والعَمُودُ: خشب تَعْتَمِدُ عليه الخيمة، وجمعه: عُمُدٌ وعَمَد",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم استشهد بآية الهمزة."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص121",
+    "text": "بضمتين وفتحتين وكلاهما جمع عمود",
+    "voice": "own",
+    "verified": true,
+    "note": "يعني قراءتي «عُمُد» و«عَمَد»."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص519",
+    "text": "بِأَعْمِدَةٍ مَمْدُودَةٍ عَلَى أَبْوَابِهَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص420",
+    "text": "يُعَذَّبُونَ فِي أَعْمِدَةٍ طَوِيلَةٍ مِنَ النَّارِ، أَوْ أَنَّ أَبْوَابَهَا مُغْلَقَةٌ بِأَعْمِدَةٍ مُمَدَّدَةٍ؛ لِئَلَّا يَخْرُجُوا مِنْهَا",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ }
+]
