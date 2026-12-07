@@ -4,6 +4,7 @@ import AyahText from '../../../components/AyahText.astro';
 import Crumbs from '../../../components/Crumbs.astro';
 import Naql from '../../../components/Naql.astro';
 import Balagha from '../../../components/Balagha.astro';
+import Athar from '../../../components/Athar.astro';
 import { ayat, ayahById, surahByNum, wordById, irabByAyah, irabByWord, irabFunctions, workVisible, bookLabel, gharibByWord, url, ar, rootDisplay, ayahPage } from '../../../lib/data';
 export function getStaticPaths() {
   return ayat.map((a) => ({ params: { s: String(a.s), a: String(a.a) } }));
@@ -27,6 +28,8 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
     <AyahText ayah={ayah} size={30} />
     <p class="meta" style="margin:0">سورة {surah.name} · الآية {ar(n)} · المعرّف <code>{ayah.id}</code> · انقر أي كلمة لصفحتها · <a href={`${url.mushaf(ayahPage(s, n))}#${s}:${n}`}>موضعها في المصحف (ص{ar(ayahPage(s, n))})</a></p>
   </div>
+
+  <Athar s={s} a={n} />
 
   <div class="two">
     <div>
