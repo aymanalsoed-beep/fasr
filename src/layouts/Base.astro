@@ -3,11 +3,12 @@ import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import { url } from '../lib/data';
 
-interface Props { title?: string; description?: string; section?: string }
-const { title, description = 'فسر: موسوعة وقفية في لغة القرآن وتفسيره، تبدأ من الكلمة وتصلها بجذرها وشاهدها وإعرابها وأقوال أهل اللغة والتفسير فيها.', section } = Astro.props;
+interface Props { title?: string; description?: string; section?: string; wide?: boolean }
+const { title, description = 'فسر: موسوعة وقفية في لغة القرآن وتفسيره، تبدأ من الكلمة وتصلها بجذرها وشاهدها وإعرابها وأقوال أهل اللغة والتفسير فيها.', section, wide = false } = Astro.props;
 const fullTitle = title ? `${title} · فسر` : 'فسر · لغة القرآن وتفسيره';
 const nav = [
-  ['mushaf', 'المصحف', url.home()],
+  ['mushaf', 'المصحف', url.mushaf(1)],
+  ['surahs', 'السور', url.home()],
   ['gharib', 'الغريب', url.page('غريب')],
   ['roots', 'الجذور', url.page('الجذور')],
   ['library', 'المكتبة', url.page('المكتبة')],
@@ -54,7 +55,7 @@ const nav = [
       </div>
     </div>
   </header>
-  <main>
+  <main class={wide ? 'wide' : undefined}>
     <slot />
   </main>
   <footer class="ftr">

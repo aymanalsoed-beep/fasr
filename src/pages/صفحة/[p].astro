@@ -1,0 +1,70 @@
+---
+// المصحف بالصفحات: وجهان متقابلان على الشاشة العريضة (الفردية يمينًا)، وصفحة واحدة على الجوال.
+import Base from '../../layouts/Base.astro';
+import MushafPage from '../../components/MushafPage.astro';
+import { mushafPages, mushafEdition, surahs, surahStart, juzStart, juzOfPage, url, ar } from '../../lib/data';
+export function getStaticPaths() {
+  return mushafPages.map((x) => ({ params: { p: String(x.p) } }));
+}
+const p = Number(Astro.params.p);
+const max = mushafPages.length;
+const right = p % 2 ? p : p - 1;
+const pair = [right, right + 1].filter((x) => x >= 1 && x <= max);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const fontCss = pair.map((x) => `@font-face{font-family:'pg${x}';src:url('${base}/fonts/pages/p${x}.ttf');font-display:block}`).join('');
+const surahOfPage = (() => { let s = 1; for (const x of surahs) if (surahStart[x.n] <= p) s = x.n; return s; })();
+---
+<Base title={`المصحف · الصفحة ${ar(p)}`} section="mushaf" wide>
+  <style is:inline set:html={fontCss}></style>
+  <div class="mbar">
+    <a class="nb" href={p < max ? url.mushaf(Math.min(max, right + 2)) : undefined} rel="next" aria-label="الوجه التالي" data-go="next">‹</a>
+    <label>السورة <select id="m-surah">{surahs.map((s) => <option value={surahStart[s.n]} selected={s.n === surahOfPage}>{ar(s.n)}. {s.name}</option>)}</select></label>
+    <label>الجزء <select id="m-juz">{Array.from({ length: 30 }, (_, i) => <option value={juzStart[i + 1]} selected={juzOfPage(p) === i + 1}>{ar(i + 1)}</option>)}</select></label>
+    <label>الصفحة <input id="m-page" type="number" min="1" max={max} value={p} inputmode="numeric" /></label>
+    <a class="nb" href={p > 1 ? url.mushaf(Math.max(1, right - 1)) : undefined} rel="prev" aria-label="الوجه السابق" data-go="prev">›</a>
+  </div>
+  <div class="spread">
+    {pair.map((x) => <MushafPage p={x} current={x === p} />)}
+  </div>
+  <p class="meta" style="text-align:center">{mushafEdition}، بخطوط صفحاته من مجمع الملك فهد. انقر أي كلمة لصفحتها.</p>
+  <script define:vars={{ mushafBase: url.mushaf(0).replace(/0\/$/, ''), p, max }}>
+    const go = (n) => { n = Math.min(max, Math.max(1, n)); location.href = `${mushafBase}${n}/${location.hash}`; };
+    document.getElementById('m-surah').onchange = (e) => go(+e.target.value);
+    document.getElementById('m-juz').onchange = (e) => go(+e.target.value);
+    document.getElementById('m-page').onchange = (e) => go(+e.target.value);
+    const two = () => matchMedia('(min-width: 1100px)').matches;
+    const step = (dir) => {
+      const r = p % 2 ? p : p - 1;
+      if (two()) return go(dir > 0 ? r + 2 : r - 1);
+      go(p + dir);
+    };
+    document.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); step(a.dataset.go === 'next' ? 1 : -1); }));
+    addEventListener('keydown', (e) => {
+      if (e.target.closest('input,select')) return;
+      if (e.key === 'ArrowLeft') step(1); else if (e.key === 'ArrowRight') step(-1);
+    });
+    let x0 = null;
+    addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60) step(dx > 0 ? 1 : -1); x0 = null; });
+    // تلوين الآية المطلوبة: /صفحة/50/#2:255
+    const hl = decodeURIComponent(location.hash.slice(1));
+    if (hl) document.querySelectorAll(`.w[data-a="${hl}"]`).forEach((w, i) => { w.classList.add('hl'); if (!i) w.scrollIntoView({ block: 'center' }); });
+    // ملاءمة حجم الخط لعرض الصفحة، على طريقة مرقوم
+    function fit(pg) {
+      const fr = pg.querySelector('.frame');
+      const W = fr.clientWidth - 12;
+      fr.style.fontSize = (W / 14) + 'px';
+      let worst = 0;
+      fr.querySelectorAll('.ln:not(.hdr):not(.bsm)').forEach((ln) => {
+        let sum = 0; for (const c of ln.children) sum += c.getBoundingClientRect().width;
+        if (ln.classList.contains('c')) sum += parseFloat(getComputedStyle(ln).columnGap || 0) * (ln.children.length - 1);
+        worst = Math.max(worst, sum / ln.clientWidth);
+      });
+      if (worst > 0) fr.style.fontSize = (W / 14 / worst * 0.965) + 'px';
+    }
+    const fitAll = () => document.querySelectorAll('.pg').forEach((pg) => { if (pg.offsetParent) fit(pg); });
+    document.fonts.ready.then(fitAll);
+    Promise.all([...document.querySelectorAll('.pg')].map((pg) => document.fonts.load(`20px pg${pg.dataset.p}`, 'ﱁ'))).then(fitAll);
+    addEventListener('resize', fitAll);
+  </script>
+</Base>

@@ -1,6 +1,9 @@
 /* خط مصحف مجمع الملك فهد (حفص، الإصدار 30): نص الآيات يُعرض به، وإلا ظهرت بعض العلامات خطأ */
 @font-face { font-family: "KFGQPC Hafs"; src: url("../assets/fonts/kfgqpc-hafs-v30.ttf") format("truetype"); font-display: swap; }
 
+@font-face { font-family: "quran-common"; src: url("../assets/fonts/quran-common.ttf") format("truetype"); font-display: block; }
+@font-face { font-family: "surah-name-v2"; src: url("../assets/fonts/surah-name-v2.ttf") format("truetype"); font-display: block; }
+
 /* فسر · الهوية: عاجي (فاتح) وأزرق (ليلي) ومرجاني. المتغيرات من دليل الهوية (tokens.json). */
 :root {
   --navy: #1f3a5f; --coral: #e85d3a; --ivory: #fff8ee;
@@ -168,3 +171,33 @@ dl.kv dd { margin: 0; }
   .ayah { font-size: 23px; }
   .card { padding: var(--space-3) var(--space-4); }
 }
+
+/* المصحف بالصفحات */
+main.wide { max-width: 1320px; }
+.mbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-2) var(--space-4); margin-bottom: var(--space-4); font-size: 16px; color: var(--ink-muted); }
+.mbar label { display: inline-flex; align-items: center; gap: var(--space-2); }
+.mbar select, .mbar input { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface-raised); padding: 4px 8px; color: var(--ink); }
+.mbar input { width: 5em; }
+.mbar .nb { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface-raised); color: var(--ink); text-decoration: none; font-size: 26px; line-height: 1; }
+.mbar .nb:not([href]) { opacity: .35; pointer-events: none; }
+.spread { display: flex; justify-content: center; gap: 0; direction: rtl; }
+.pg { background: var(--surface-raised); border: 1px solid var(--line); width: min(100%, 600px); padding: 14px 18px 10px; display: flex; flex-direction: column; }
+.spread .pg:not(.cur) { display: none; }
+@media (min-width: 1100px) {
+  .spread .pg:not(.cur) { display: flex; }
+  .spread .pg:first-child:not(:last-child) { border-left: none; box-shadow: inset -12px 0 18px -14px rgba(31, 58, 95, .3); }
+  .spread .pg:last-child:not(:first-child) { box-shadow: inset 12px 0 18px -14px rgba(31, 58, 95, .3); }
+}
+.pg-h { display: flex; justify-content: space-between; font-size: 15px; color: var(--ink-muted); border-bottom: 1px solid var(--coral); padding-bottom: 2px; margin-bottom: 6px; }
+.pg-f { text-align: center; font-size: 15px; color: var(--ink-muted); margin-top: 6px; text-decoration: none; }
+.frame { border: 2px solid var(--coral); outline: 1px solid var(--coral); outline-offset: 3px; padding: 6px 8px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; color: var(--ink); }
+.ln { position: relative; display: flex; justify-content: space-between; align-items: center; white-space: nowrap; direction: rtl; line-height: 1.85; min-height: 1.85em; }
+.ln.c { justify-content: center; gap: .28em; }
+.ln.hdr, .ln.bsm { justify-content: center; }
+.hdr .fr { font-family: "quran-common"; color: var(--coral); font-size: 1.32em; line-height: 1; }
+.hdr .nm { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "surah-name-v2"; font-size: 1.05em; color: var(--ink); text-decoration: none; }
+.bsm { font-family: "quran-common"; font-size: 1.05em; }
+.frame .w { color: inherit; text-decoration: none; border-radius: 4px; }
+.frame .w:hover, .frame .w.hl { background: var(--mark); }
+.frame .mk { color: var(--ink); }
+@media (max-width: 640px) { .pg { padding: 8px 8px 6px; } .frame { padding: 4px; } }

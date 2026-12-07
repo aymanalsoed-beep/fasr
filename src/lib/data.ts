@@ -134,6 +134,24 @@ export function balaghaForWord(id: string): BalaghaNote[] {
 /** المصادر التي قرر صاحب الموقع إخفاءها (visible: false) لا تُعرض. */
 export const workVisible = (id: string) => irabWorks[id]?.visible !== false;
 
+// ── صفحات المصحف (مصحف المدينة 1421هـ، 604 صفحات) ──
+export type MushafToken = [string, string] | [0, string, number]; // [كلمة، رمز] أو [0، رمز، رقم الآية]
+export type MushafLine = { t: 's'; s: number } | { t: 'b' } | { t: 'a'; c: number; k: MushafToken[] };
+const MP = JSON.parse(fs.readFileSync(path.resolve(process.cwd(), 'src/data/mushaf-pages.json'), 'utf8')) as {
+  edition: string; pages: { p: number; l: MushafLine[] }[];
+  surah_start: Record<number, number>; juz_start: Record<number, number>; hizb_start: Record<number, number>;
+  word_page: Record<string, number>;
+};
+export const mushafPages = MP.pages;
+export const mushafEdition = MP.edition;
+export const surahStart = MP.surah_start;
+export const juzStart = MP.juz_start;
+export const hizbStart = MP.hizb_start;
+export const wordPage = (id: string) => MP.word_page[id];
+export const ayahPage = (s: number, a: number) => MP.word_page[`${s}:${a}:1`];
+export const juzOfPage = (p: number) => { let j = 1; for (let i = 1; i <= 30; i++) if (juzStart[i] <= p) j = i; return j; };
+export const hizbOfPage = (p: number) => { let h = 1; for (let i = 1; i <= 60; i++) if (hizbStart[i] <= p) h = i; return h; };
+
 // ── صفحات الكلمات الثابتة ──
 // تُولَّد صفحة ثابتة لكل كلمة في سور المرحلة الأولى (جزء عمّ) ولكل كلمة لها مادة،
 // وتُعرض بقية كلمات المصحف في المتصفح من ملف السورة (src/pages/404.astro)، حتى لا يتجاوز الموقع حجم الاستضافة.
@@ -189,6 +207,7 @@ export const url = {
   root: (r: string) => `${BASE}/جذر/${r}/`,
   book: (id: string) => `${BASE}/كتاب/${id}/`,
   page: (p: string) => `${BASE}/${p}/`,
+  mushaf: (p: number) => `${BASE}/صفحة/${p}/`,
   asset: (p: string) => `${BASE}/${p}`,
 };
 

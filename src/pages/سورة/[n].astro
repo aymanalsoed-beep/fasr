@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import AyahText from '../../components/AyahText.astro';
 import Crumbs from '../../components/Crumbs.astro';
-import { surahs, ayat, surahByNum, url, ar } from '../../lib/data';
+import { surahs, ayat, surahByNum, url, ar, surahStart } from '../../lib/data';
 export function getStaticPaths() {
   return surahs.map((s) => ({ params: { n: String(s.n) } }));
 }
@@ -11,11 +11,11 @@ const s = surahByNum.get(n)!;
 const list = ayat.filter((a) => a.s === n);
 const prev = surahByNum.get(n - 1), next = surahByNum.get(n + 1);
 ---
-<Base title={`سورة ${s.name}`} section="mushaf">
-  <Crumbs items={[['المصحف', url.home()], [`سورة ${s.name}`]]} />
+<Base title={`سورة ${s.name}`} section="surahs">
+  <Crumbs items={[['السور', url.home()], [`سورة ${s.name}`]]} />
   <header style="margin-bottom:var(--space-6)">
     <h1>سورة {s.name}</h1>
-    <p class="meta">رقمها {ar(n)} · {s.type} · {ar(s.ayat)} آية · الكلمات المسطّرة بنقاط من الغريب</p>
+    <p class="meta">رقمها {ar(n)} · {s.type} · {ar(s.ayat)} آية · الكلمات المسطّرة بنقاط من الغريب · <a href={url.mushaf(surahStart[n])}>اقرأها في المصحف (ص{ar(surahStart[n])})</a></p>
   </header>
   <div class="card">
     {s.bismillah && <p class="ayah" style="text-align:center;margin:0">{s.bismillah}</p>}
