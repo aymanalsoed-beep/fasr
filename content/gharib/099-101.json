@@ -1,0 +1,1001 @@
+[
+ {
+  "id": "athqal",
+  "lafz": "أَثْقَالَهَا",
+  "root": "ث-ق-ل",
+  "locations": [
+   "99:2:3"
+  ],
+  "meaning": "ما في بطنها من الموتى، وقيل: كنوزها",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص306",
+    "text": "إذا كان الميّت فى بطنها فهو ثقل لها وإذا كان فوقها فهو ثقل عليها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "أي موتاها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص87",
+    "text": "أثقالها: جمع ثقل. وَإِذا كَانَ الْمَيِّت فِي بطن الأَرْض فَهُوَ ثقل لَهَا، وَإِذا كَانَ فَوْقهَا فَهُوَ ثقل عَلَيْهَا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص174",
+    "text": "وَأَخْرَجَتِ الْأَرْضُ أَثْقالَها [الزلزلة/ ٢] ، قيل: كنوزها، وقيل: ما تضمّنته من أجساد البشر عند الحشر والبعث",
+    "voice": "reported",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "جمع ثقل وإذا كان الميّت في بطن الأرض فهو ثقل لها، وإذا كان فوقها فهو ثقل عليها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص415",
+    "text": "مَا فِي بَطْنِهَا مِنَ المَوْتَى والكُنُوزِ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص173",
+    "text": "الثِّقْل والخفّة متقابلان",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة إذا زلزلت ليس فيها شيء». ولم يظهر تفسيرها في النص الآلي لكتاب مخلوف."
+ },
+ {
+  "id": "ashtat",
+  "lafz": "أَشْتَاتًا",
+  "root": "ش-ت-ت",
+  "locations": [
+   "99:6:4"
+  ],
+  "meaning": "فِرَقًا متفرّقين بحسب أحوالهم",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "أي فِرقًا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص70",
+    "text": "أشتاتا: فرقا، واحدهم شت",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص445",
+    "text": "وجاؤوا أَشْتَاتاً، أي: متفرّقي النّظام",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص251",
+    "text": "والمعنى أن الناس يحشرون مختلفي الأحوال من شقاوةٍ وسعادةٍ وخوفٍ وأمنٍ، وحزنٍ وسرورٍ؛ بحسب أعمالهم",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "مُتَفَرِّقِينَ عَلَى حَسَبِ أَحْوَالِهِمْ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص415",
+    "text": "أَصْنافًا مُتَفَرِّقِينَ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص445",
+    "text": "الشَّتُّ: تفريق الشّعب",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة إذا زلزلت ليس فيها شيء»."
+ },
+ {
+  "id": "mithqal-dharra",
+  "lafz": "مِثْقَالَ ذَرَّةٍ",
+  "root": "ذ-ر-ر",
+  "locations": [
+   "99:7:3",
+   "99:7:4"
+  ],
+  "meaning": "وزنَ أصغر نملة، أو هباءةٍ مما يُرى في شعاع الشمس",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص306",
+    "text": "أي زنة ذرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "وزْنَ نملة صغيرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص455",
+    "text": "مِثْقَال ذرة: زنة نملة صَغِيرَة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص39",
+    "text": "الذرة: واحده ذر، وفيها قولان؛ أحدهما أنها النملة الصغيرة",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "من القاصرات الطرف لو دب محول ... من الذر فوق الإتب منها لأثرا",
+      "n": "امرؤ القيس"
+     }
+    ]
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص39",
+    "text": "والثاني أنها واحدة الهباء؛ وهو مارئي في شعاع الشمس من كوةٍ ونحوها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "وَزْنَ أَصْغَرِ نَمْلَةٍ أَوْ هَبَاءَةٍ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص415",
+    "text": "وَزْنَ نَمْلَةٍ صَغِيرَةٍ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "قال اليزيدي: «سورة إذا زلزلت ليس فيها شيء».",
+  "occurrences_note": "تكرر «مثقال ذرة» في الآيتين 7 و8، وورد في النساء 40 ويونس 61 وسبأ 3 و22."
+ },
+ {
+  "id": "adiyat",
+  "lafz": "الْعَادِيَاتِ",
+  "root": "ع-د-و",
+  "locations": [
+   "100:1:1"
+  ],
+  "meaning": "الخيل تعدو في الغزو، وقيل: الإبل",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص307",
+    "text": "الخيل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص441",
+    "text": "الخيل وقالوا الإبل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "الخيل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص304",
+    "text": "الْخَيل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص349",
+    "text": "الخيل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "بِالخَيْلِ تَعْدُو فِي الغَزْوِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "قَسَمٌ بِالخَيْلِ الجَارِيَةِ فِي سَبِيلِ اللهِ، حِينَ يَظْهَرُ صَوْتُهَا مِنْ سُرْعَةِ عَدْوِهَا",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "يُروى عن علي رضي الله عنه أنها إبل الحجيج أو إبل بدر؛ واليزيدي حكى القولين."
+ },
+ {
+  "id": "dabh",
+  "lafz": "ضَبْحًا",
+  "root": "ض-ب-ح",
+  "locations": [
+   "100:1:2"
+  ],
+  "meaning": "صوتُ أنفاس الخيل إذا عدت",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص307",
+    "text": "أي ضبعا ضبحت وضبعت واحد وقال بعضهم: تضبح تنحم",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص441",
+    "text": "تضبح في صوتها ، ضبحت وضبعت واحد",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "و (الضَّبْحُ) صوت حُلوقها إذا عَدَتْ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص304",
+    "text": "والضبح: صَوت أنفاس الْخَيل إِذا عدون",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص501",
+    "text": "قيل: الضَّبْحُ: صوتُ أنفاس الفرس تشبيها بالضِّبَاحِ، وهو صوت الثّعلب، وقيل: هو الخفيف العدو",
+    "voice": "reported",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص368",
+    "text": "هو خفة العدو. وقيل: هو كالضبع وهو مد الضبع في السير",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "والخيل تعلم حين تض ... بح في حياض الموت ضبحا",
+      "n": "عنترة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص349",
+    "text": "والضّبح: صوت أنفاس الخيل إذا عدون",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "هُوَ صَوْتُ أَنْفَاسِهَا إِذَا عَدَتْ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   }
+  ]
+ },
+ {
+  "id": "muriyat-qadha",
+  "lafz": "فَالْمُورِيَاتِ قَدْحًا",
+  "root": "و-ر-ي",
+  "locations": [
+   "100:2:1",
+   "100:2:2"
+  ],
+  "meaning": "الخيل تُخرج النار بحوافرها إذا صكّت الحجارة",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص307",
+    "text": "تورى بسنابكها النار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص441",
+    "text": "توري بسنابكها النار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص536",
+    "text": "أي أوْرَتِ النار بحوافرها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص304",
+    "text": "الْخَيل توري النَّار بسنابكها إِذا وَقعت على الْحِجَارَة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص349",
+    "text": "الخيل توري النار بسنابكها إذا وقعت على الحجارة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "المُخْرِجَاتِ النَّارَ بِصَكِّ حَوَافِرِهَا الأَحْجَارَ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "فَالمُوقِدَاتِ بِحَوَافِرِهَا النَّارَ مِنْ شِدَّةِ عَدْوِهَا",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "naq",
+  "lafz": "نَقْعًا",
+  "root": "ن-ق-ع",
+  "locations": [
+   "100:4:3"
+  ],
+  "meaning": "غبارًا",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص307",
+    "text": "فرفعن به غبارا ، النقع: الغبار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص441",
+    "text": "النقع الغبار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص536",
+    "text": "و (النَّقْعُ) الغُبارُ. ويقال: الترابُ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص471",
+    "text": "نقعا: غبارا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص214",
+    "text": "أي فأثارت الخيل العاديات بالمكان غبارًا بحوافرها",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "كأن مثار النقع فوق رؤوسنا ... وأسيافنا ليلٌ تهاوى كواكبه",
+      "n": "غير منسوب"
+     }
+    ],
+    "note": "الشاهد في ج4/ص215."
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "هَيَّجْنَ غُبَارًا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "غُبَارًا",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "kanud",
+  "lafz": "لَكَنُودٌ",
+  "root": "ك-ن-د",
+  "locations": [
+   "100:6:4"
+  ],
+  "meaning": "لكفورٌ جحودٌ لنعمة ربه",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص307",
+    "text": "لكفور وكذلك الأرض الكنود التي لا تنبت شيئا",
+    "voice": "own",
+    "verified": true,
+    "shahid": [
+     {
+      "v": "أحدث لها تحدث لوصلك إنها ... كند لوصل الزائر المعتاد",
+      "n": "الأعشى"
+     }
+    ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص442",
+    "text": "لكفور وكذلك الأرض الكنود التي لا تنبت شيئا والكنود البخيل",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص536",
+    "text": "لكَفُور. و \"الأرض الكنود\": التي لا تُنبت شيئًا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كنُود: كفور. يُقَال: كند النِّعْمَة إِذا كفرها أَو جَحدهَا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص727",
+    "text": "أي: كفور لنعمته، كقولهم: أرض كَنُودٌ: إذا لم تنبت شيئا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص432",
+    "text": "أي جحود؛ يقال: كند يكند: إذا جحد، وقيل لكفور نعمة ربه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص349",
+    "text": "أي: لكفور بالنّعم يذكر المصائب وينسى النّعم، بلغة كنانة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "لَكَفُورٌ جَحُودٌ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "لَجَحُودٌ",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "buthira",
+  "lafz": "بُعْثِرَ",
+  "root": "ب-ع-ث-ر",
+  "locations": [
+   "100:9:4"
+  ],
+  "meaning": "أُثير وقُلب وأُخرج ما فيه",
+  "degree": 6,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص308",
+    "text": "أثير فأخرج",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص442",
+    "text": "أثير",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص536",
+    "text": "أي قُلِب وأُثِير",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص130",
+    "text": "بعثرت: [أَي] الْقُبُور، أَي بحترت وأثيرت [أَي قلبت] وَأخرج مَا فِيهَا",
+    "voice": "own",
+    "verified": true,
+    "note": "موضعه عند «بُعثرت» في الانفطار 4."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص133",
+    "text": "أي: قلب ترابها وأثير ما فيها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص206",
+    "text": "البعثرة: قلب الشيء وإثارته بجعل أعلاه أسفله، وأسفله أعلاه",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "أُثِيرَ وَأُخْرِجَ وَنُثِرَ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "أُثِيرَ، وَأُخْرِجَ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "ورد أيضًا «بُعثرت» في الانفطار 4."
+ },
+ {
+  "id": "hussila",
+  "lafz": "وَحُصِّلَ",
+  "root": "ح-ص-ل",
+  "locations": [
+   "100:10:1"
+  ],
+  "meaning": "جُمع وأُظهر ومُيّز ما في الصدور من خير وشر",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص308",
+    "text": "ميّز",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص536",
+    "text": "مُيِّز ما فيها من الخير والشر",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص240",
+    "text": "أي: أظهر ما فيها وجمع، كإظهار اللبّ من القشر وجمعه، أو كإظهار الحاصل من الحساب",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص420",
+    "text": "أي جمع. والتحصيل: الجمع",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "جُمِعَ وَأُظْهِرَ أَوْ مُيِّزَ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص416",
+    "text": "اُسْتُخْرِجَ، وَأُبْرِزَ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص240",
+    "text": "التحصيل: إخراج اللبّ من القشور، كإخراج الذهب من حجر المعدن، والبرّ من التّبن",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "note": "لليزيدي (ص442) «ميّز» أيضًا، ولم يُعدّ في الدرجة لأن التحقق الآلي لم يطابقه بعد."
+ },
+ {
+  "id": "qaria",
+  "lafz": "الْقَارِعَةُ",
+  "root": "ق-ر-ع",
+  "locations": [
+   "101:1:1"
+  ],
+  "meaning": "القيامة، تقرع القلوب بأهوالها",
+  "degree": 4,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص537",
+    "text": "القيامة؛ لأنها تَقْرَع [الخلائقَ بأحوالها وأفزاعها]",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص380",
+    "text": "يَعْنِي يَوْم الْقِيَامَة. وَالْقَارِعَة / أَيْضا الداهية",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص299",
+    "text": "هي القيامة لأنها تقرع الخلائق: أي تصيبهم بشدائدها. وأصل القرع ضرب شيءٍ علي شيءٍ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "القيامة، وهي الداهية أيضا",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517",
+    "text": "القِيَامَةُ تَقْرَعُ القُلُوبَ بِأَهْوَالِهَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص417",
+    "text": "القِيَامَةُ الَّتِي تَقْرَعُ القُلُوبَ بِأَهْوَالِهَا",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص666",
+    "text": "القَرْعُ: ضرب شيء على شيء",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "وردت في الحاقة 4 والرعد 31، وتكررت في القارعة 1–3."
+ },
+ {
+  "id": "farash",
+  "lafz": "كَالْفَرَاشِ",
+  "root": "ف-ر-ش",
+  "locations": [
+   "101:4:4"
+  ],
+  "meaning": "طيرٌ صغير كالبعوض يتهافت في النار",
+  "degree": 5,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص309",
+    "text": "طير لا بعوض ولا ذباب هو الفراش والمبثوث المتفرق",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص537",
+    "text": "ما تهافَتَ في النار: من البَعُوض",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص367",
+    "text": "فرَاش: شَبيه بالبعوض يتهافت فِي النَّار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص630",
+    "text": "والفَرَاشُ: طير معروف، قال: كَالْفَراشِ الْمَبْثُوثِ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "هو شبيه بالبعوض يتهافت في النار",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517–518",
+    "text": "هُوَ طَيْرٌ كَالبَعُوضِ يَتَهَافَتُ فِي النَّارِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   }
+  ]
+ },
+ {
+  "id": "mabthuth",
+  "lafz": "الْمَبْثُوثِ",
+  "root": "ب-ث-ث",
+  "locations": [
+   "101:4:5"
+  ],
+  "meaning": "المتفرّق المنتشر",
+  "degree": 3,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص309",
+    "text": "طير لا بعوض ولا ذباب هو الفراش والمبثوث المتفرق",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص443",
+    "text": "الْمَبْثُوثِ : المتفرّق",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص537",
+    "text": "﴿الْمَبْثُوثِ﴾ المنتشِرُ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص517–518",
+    "text": "المُتَفَرِّقِ المُنْتَشِرِ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص417",
+    "text": "المُنْتَشِرِ",
+    "voice": "own",
+    "verified": true
+   }
+  ]
+ },
+ {
+  "id": "ihn",
+  "lafz": "كَالْعِهْنِ",
+  "root": "ع-ه-ن",
+  "locations": [
+   "101:5:3"
+  ],
+  "meaning": "الصوف المصبوغ بألوان مختلفة",
+  "degree": 7,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص309",
+    "text": "الصوف الألوان",
+    "voice": "own",
+    "verified": true,
+    "note": "كذا في الأصل كما نبّه المحقق."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص443",
+    "text": "الصوف",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص537",
+    "text": "و (الْعِهْنُ) الصُّوف المَصْبوغ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص348",
+    "text": "[العهن] صوف مصبوغ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص592",
+    "text": "العِهْنُ: الصّوف المصبوغ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص135",
+    "text": "العهن: الصوف الملون، واحدته عهنة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "الصّوف المصبوغ",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "كَالصُّوفِ المَصْبُوغِ بِأَلْوَانٍ مُخْتَلِفَةٍ",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص417",
+    "text": "كَالصُّوفِ المَصْبُوغِ بِأَلْوَانٍ مُخْتَلِفَةٍ",
+    "voice": "own",
+    "verified": true
+   }
+  ],
+  "occurrences_note": "ورد أيضًا في المعارج 9."
+ },
+ {
+  "id": "hawiya",
+  "lafz": "فَأُمُّهُ هَاوِيَةٌ",
+  "root": "ه-و-ي",
+  "locations": [
+   "101:9:1",
+   "101:9:2"
+  ],
+  "meaning": "مأواه النار، يهوي فيها؛ سُمّيت أمًّا لأنه يأوي إليها",
+  "degree": 3,
+  "status": "draft",
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص443",
+    "text": "النار ، قالوا الدعاء",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص537",
+    "text": "أي النارُ له كالأم يأْوِي إليها",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص350",
+    "text": "أي يأوي إليها فصارت الأصل له",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "makhluf_kalimat",
+    "loc": "ص518",
+    "text": "فَمَأْوَاهُ جَهَنَّمُ يَهْوِي فِيهَا",
+    "voice": "own",
+    "verified": false,
+    "note": "نص مستخرج آليًا من مصورة الكتاب، يحتاج مطابقة بالمصورة قبل النشر."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص417",
+    "text": "مَاوَاهُ إِلَى جَهَنَّمَ يَهْوِي عَلَى رَاسِهِ",
+    "voice": "own",
+    "verified": true,
+    "note": "كذا في المطبوع بتسهيل الهمز."
+   }
+  ]
+ }
+]
