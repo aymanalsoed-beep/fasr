@@ -156,8 +156,15 @@ export const hizbOfPage = (p: number) => { let h = 1; for (let i = 1; i <= 60; i
 // تُولَّد صفحة ثابتة لكل كلمة في سور المرحلة الأولى (جزء عمّ) ولكل كلمة لها مادة،
 // وتُعرض بقية كلمات المصحف في المتصفح من ملف السورة (src/pages/404.astro)، حتى لا يتجاوز الموقع حجم الاستضافة.
 export const PHASE_FROM_SURAH = 78;
+/** الكلمة التي لا يفسرها إلا كتاب معاصر (مدخل آلي درجته ٠) تُعرض في المتصفح من /data/s/<س>.json، توفيرًا لحجم الموقع. */
+export const onlyModernGharib = (id: string) => {
+  const list = gharibByWord.get(id);
+  return !!list && list.every((g: any) => g.auto && g.degree === 0);
+};
 export const hasStaticPage = (id: string) =>
-  Number(id.split(':')[0]) >= PHASE_FROM_SURAH || gharibByWord.has(id) || !!irabByWord.get(id)?.i3rab?.length;
+  Number(id.split(':')[0]) >= PHASE_FROM_SURAH ||
+  (gharibByWord.has(id) && !onlyModernGharib(id)) ||
+  !!irabByWord.get(id)?.i3rab?.length;
 
 // ── الجذور ──
 export const wordsByRoot = new Map<string, Word[]>();

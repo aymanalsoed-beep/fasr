@@ -21,9 +21,10 @@ import { url } from '../lib/data';
     </header>
     <div class="two">
       <div>
-        <details class="card">
-          <summary><h3>المعنى في كتب الغريب</h3><span class="meta">لم يُدخل لهذه الكلمة بعد</span></summary>
-          <p class="card-empty">لم تفسّر كتب الغريب السبعة هذه الكلمة. <a id="w-gharib">غريب السورة</a></p>
+        <details class="card" id="w-gh-card">
+          <summary><h3>المعنى في كتب الغريب</h3><span class="meta" id="w-gh-meta">لم يُدخل لهذه الكلمة بعد</span></summary>
+          <p class="card-empty" id="w-gh-empty">لم تفسّر كتب الغريب السبعة هذه الكلمة. <a id="w-gharib">غريب السورة</a></p>
+          <div id="w-gh"></div>
         </details>
         <details class="card" id="w-root-card">
           <summary><h3>الجذر والاشتقاق</h3></summary>
@@ -83,6 +84,12 @@ import { url } from '../lib/data';
       document.getElementById('w-sarf').innerHTML = kv.filter((x) => x[1]).map((x) => `<dt>${x[0]}</dt><dd${x[2] ? ' class="alt-q" style="font-size:20px;line-height:1.7"' : ''}>${esc(x[1])}</dd>`).join('');
       document.getElementById('w-irab').href = `${ayahBase}${s}/${a}/`;
       document.getElementById('w-gharib').href = `${base}غريب/${s}/`;
+      if (w.gharib?.length) {
+        document.getElementById('w-gh-card').open = true;
+        document.getElementById('w-gh-empty').innerHTML = `لم تفسّرها كتب الغريب السبعة، وفسّرها من المعاصرين: <a href="${base}غريب/${s}/">غريب السورة</a>`;
+        document.getElementById('w-gh-meta').textContent = 'من كتب الغريب المعاصرة · منقول من النسخة الرقمية';
+        document.getElementById('w-gh').innerHTML = w.gharib.map((q) => `<blockquote style="margin:var(--space-3) 0 0">${esc(q.text)}${q.note ? `<div class="meta">${esc(q.note)}</div>` : ''}<footer class="meta">${esc(q.b)}، ${esc(q.au)}، ${esc(ar(q.loc))}</footer></blockquote>`).join('');
+      }
       const rc = document.getElementById('w-root-card');
       if (w.root) { rc.open = true; document.getElementById('w-root').innerHTML = `<p style="margin-top:0"><a href="${rootBase}${w.root}/" style="font-size:24px;font-weight:800">${esc(w.root.replaceAll('-', ' '))}</a></p><p><a href="${rootBase}${w.root}/">مواضع الجذر ونصوص المعاجم</a></p>`; }
       else document.getElementById('w-root').innerHTML = '<p class="card-empty">كلمة بلا جذر (حرف أو ضمير أو اسم مبني).</p>';
