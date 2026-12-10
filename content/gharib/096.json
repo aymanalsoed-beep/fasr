@@ -96,10 +96,17 @@
   "locations": [
    "96:8:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص439",
+    "text": "المرجع .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص534",
@@ -126,7 +133,7 @@
    "96:15:5",
    "96:15:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -134,6 +141,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص304",
     "text": "لنأخذن بالناصية ويقال: سفعت بيده أخذت بيده، والرجل يسفع برجل طروقته بالناصية معروفة، ثم قال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص439",
+    "text": "لنأخذن بالناصية يقال سفعت بيده أي أخذت بيده ويقال سفعت النار يدي أي أخذت فيها كلها والسفع الإختطاف .",
     "voice": "own",
     "verified": "auto"
    },
@@ -210,7 +224,7 @@
   "locations": [
    "96:17:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -218,6 +232,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص304",
     "text": "أهل مجلسه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص439",
+    "text": "أهل مجلسه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -251,7 +272,7 @@
   "locations": [
    "96:18:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -259,6 +280,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص304",
     "text": "واحدهم زبنية وكل متمرد من إنس أو جان ي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص439",
+    "text": "واحدها زبنية وهو كل متمرّد من إنس وجان .",
     "voice": "own",
     "verified": "auto"
    },

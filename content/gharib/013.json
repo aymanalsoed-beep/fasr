@@ -107,7 +107,7 @@
    "13:3:3",
    "13:3:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -123,6 +123,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص193",
+    "text": "بسطها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -147,10 +154,17 @@
   "locations": [
    "13:3:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص193",
+    "text": "جبالا ثابتات .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص201",
@@ -209,7 +223,7 @@
    "13:3:17",
    "13:3:18"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -217,6 +231,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص322",
     "text": "مجازه: يحلل الليل بالنهار والنهار بالليل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص193",
+    "text": "يجلّل النهار بالليل والليل بالنهار .",
     "voice": "own",
     "verified": "auto"
    }
@@ -280,7 +301,7 @@
   "locations": [
    "13:4:10"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -291,6 +312,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَنَخِيلࣱ صِنۡوَانࣱ وَغَيۡرُ صِنۡوَانࣲ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص193",
+    "text": "واحدها صنو والاثنان صنوان",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -318,7 +346,7 @@
    "13:4:11",
    "13:4:12"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -329,6 +357,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَنَخِيلࣱ صِنۡوَانࣱ وَغَيۡرُ صِنۡوَانࣲ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "أي متفرّق .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -349,16 +384,13 @@
   ]
  },
  {
-  "id": "13-4-16",
-  "lafz": "وَنُفَضِّلُ بَعۡضَهَا بَعۡضࣲ ٱلۡأُكُلِۚ",
-  "root": "ف-ض-ل",
+  "id": "13-4-21",
+  "lafz": "ٱلۡأُكُلِۚ",
+  "root": "أ-ك-ل",
   "locations": [
-   "13:4:16",
-   "13:4:17",
-   "13:4:19",
    "13:4:21"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -369,6 +401,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَنُفَضِّلُ بَعۡضَهَا عَلَىٰ بَعۡضࣲ فِي ٱلۡأُكُلِۚ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "في الثّمر .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -382,8 +421,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص639",
-    "text": "الفضل: الزيادة عن الاقتصاد، وذلك ضربان: محمود: كفضل العلم والحلم، ومذموم: كفضل الغضب على ما يجب أن يكون عليه.",
+    "loc": "ص80",
+    "text": "الأكل: تناول المطعم، وعلى طريق التشبيه قيل: أكلت النار الحطب",
     "voice": "own",
     "verified": "auto"
    }
@@ -452,7 +491,7 @@
   "locations": [
    "13:6:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -460,6 +499,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص323",
     "text": "واحدتها مثلة ومجازها مجاز الأمثال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "الأمثال والأشباه ، واحدها مثلة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -530,10 +576,17 @@
    "13:8:8",
    "13:8:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "تنقص",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص225",
@@ -625,6 +678,27 @@
   ]
  },
  {
+  "id": "13-10-11",
+  "lafz": "مُسۡتَخۡفِۭ بِٱلَّيۡلِ",
+  "root": "خ-ف-ي",
+  "locations": [
+   "13:10:11",
+   "13:10:12"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "راكب رأسه في معاصيه .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "13-10-13",
   "lafz": "وَسَارِبُۢ بِٱلنَّهَارِ",
   "root": "س-ر-ب",
@@ -632,7 +706,7 @@
    "13:10:13",
    "13:10:14"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -640,6 +714,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص323",
     "text": "مجازه: سالك فى سربه، أي مذاهبه ووجوهه، ومنه قولهم: أصبح فلان آمنا فى سربه، أي فى مذاهبه وأينما توجه",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص194",
+    "text": "سالك في سربه ، أي في مذاهبه ووجوهه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -681,7 +762,7 @@
   "locations": [
    "13:11:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -692,6 +773,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «لَهُۥ مُعَقِّبَٰتࣱ مِّنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص195",
+    "text": "ملائكة بعد ملائكة يعقب الأولى الأخرى .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -854,15 +942,13 @@
   ]
  },
  {
-  "id": "13-12-3",
-  "lafz": "يُرِيكُمُ ٱلۡبَرۡقَ خَوۡفࣰا",
-  "root": "ر-أ-ي",
+  "id": "13-12-5",
+  "lafz": "خَوۡفࣰا",
+  "root": "خ-و-ف",
   "locations": [
-   "13:12:3",
-   "13:12:4",
    "13:12:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -875,9 +961,25 @@
     "note": "تفسيرٌ لقوله: «يُرِيكُمُ ٱلۡبَرۡقَ خَوۡفࣰا وَطَمَعࣰا»."
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص195",
+    "text": "ترهبونه وطمعا لحياتكم وعيشكم .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص225–226",
     "text": "للمسافر، {وطمعا} للمقيم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص303",
+    "text": "الخوف: توقع مكروه عن أمارة مظنونة",
     "voice": "own",
     "verified": "auto"
    }
@@ -891,7 +993,7 @@
    "13:12:7",
    "13:12:8"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -899,6 +1001,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص325",
     "text": "أي يبدأ السحاب، ويقال: إذا بدأ «نشأ».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص196",
+    "text": "يبدؤ .",
     "voice": "own",
     "verified": "auto"
    }
@@ -951,7 +1060,7 @@
   "locations": [
    "13:13:19"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -967,6 +1076,13 @@
       "n": "ذو الرمة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص196",
+    "text": "من المماحلة وهي المجادلة",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1262,10 +1378,17 @@
    "13:17:10",
    "13:17:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص197",
+    "text": "من ربا يربو .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص227",
@@ -1329,7 +1452,7 @@
   "locations": [
    "13:17:20"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1345,6 +1468,13 @@
       "n": "[المشعث]"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص197",
+    "text": "ما متعت به .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1401,10 +1531,17 @@
   "locations": [
    "13:17:31"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص197",
+    "text": "ي",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص227",
@@ -1534,7 +1671,7 @@
   "locations": [
    "13:19:15"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1542,6 +1679,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص329",
     "text": "أي ذوو العقول، واحدها لب [وأولو: واحدها ذو.]",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص197",
+    "text": "العقول .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1554,7 +1698,7 @@
   "locations": [
    "13:22:13"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1562,6 +1706,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص329–330",
     "text": "أي يدفعون السيئة بالحسنة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص197",
+    "text": "يدفعون ، درأته عنّي أي دفعته .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1647,7 +1798,7 @@
    "13:24:6",
    "13:24:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1655,6 +1806,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص330",
     "text": "عاقبة الدار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص198",
+    "text": "عاقبة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1757,7 +1915,7 @@
   "locations": [
    "13:27:19"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1765,6 +1923,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص330",
     "text": "من تاب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص198",
+    "text": "أي تاب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1793,7 +1958,7 @@
   "locations": [
    "13:29:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1803,6 +1968,21 @@
     "text": "أي منقلب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص198",
+    "text": "نعم ما لهم .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص198",
+    "text": "مرجع .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَـَٔابࣲ»."
    },
    {
     "book": "ibn_haim_tibyan",
@@ -1974,17 +2154,22 @@
  },
  {
   "id": "13-31-20",
-  "lafz": "يَاْيۡـَٔسِ ٱلَّذِينَ ءَامَنُوٓاْ",
+  "lafz": "يَاْيۡـَٔسِ",
   "root": "ي-أ-س",
   "locations": [
-   "13:31:20",
-   "13:31:21",
-   "13:31:22"
+   "13:31:20"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص198",
+    "text": "يعلم في التفسير .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص227",
@@ -2052,7 +2237,7 @@
   "locations": [
    "13:31:37"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2060,6 +2245,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص332–333",
     "text": "أي داهية مهلكة، ويقال: قرعت عظمه، أي صدعته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص199",
+    "text": "داهية مهلكة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2501,7 +2693,7 @@
    "13:41:12",
    "13:41:13"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2509,6 +2701,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص334–335",
     "text": "أي لا راد له ولا مغير له عن الحق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص199",
+    "text": "أي لا رادّ له ولا مغيّر .",
     "voice": "own",
     "verified": "auto"
    },

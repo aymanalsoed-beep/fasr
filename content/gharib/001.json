@@ -132,10 +132,17 @@
   "locations": [
    "1:2:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص65",
+    "text": "الخلق . واحدهم عالم .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص328",
@@ -168,10 +175,17 @@
   "locations": [
    "1:4:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص65",
+    "text": "يوم الجزاء من ذلك قولهم : كما تدين تدان .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص38",
@@ -296,10 +310,17 @@
   "locations": [
    "1:6:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص65",
+    "text": "الطريق . وقال بعض المفسّرين هو كتاب اللّه عز وجل . وقال آخرون هو الإسلام .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص38",
@@ -382,10 +403,17 @@
   "locations": [
    "1:7:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص66",
+    "text": "قالوا اليهود والنّصارى .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص38",
@@ -401,6 +429,14 @@
     "verified": "auto"
    },
    {
+    "book": "sijistani_nuzha",
+    "loc": "ص408",
+    "text": "{والضالين}: النصارى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلضَّآلِّينَ»."
+   },
+   {
     "book": "ibn_haim_tibyan",
     "loc": "ص45",
     "text": "اليهود. والضالين [7]: النصارى (زه).",
@@ -413,26 +449,6 @@
     "book": "raghib_mufradat",
     "loc": "ص608",
     "text": "الغضب: ثوران دم القلب إرادة الانتقام",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ]
- },
- {
-  "id": "1-7-9",
-  "lafz": "ٱلضَّآلِّينَ",
-  "root": "ض-ل-ل",
-  "locations": [
-   "1:7:9"
-  ],
-  "degree": 1,
-  "status": "draft",
-  "auto": true,
-  "nuqul": [
-   {
-    "book": "sijistani_nuzha",
-    "loc": "ص408",
-    "text": "{والضالين}: النصارى.",
     "voice": "own",
     "verified": "auto"
    }

@@ -6,10 +6,17 @@
   "locations": [
    "69:1:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص390",
+    "text": "قالوا الساعة ويقال واللّه أعلم من حقّ يحقّ أي وجب .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص483",
@@ -40,7 +47,7 @@
   "locations": [
    "69:5:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -48,6 +55,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص267",
     "text": "بطغيانهم وكفرهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص390",
+    "text": "بطغيانهم ، وقالوا بالريح الطّاغية .",
     "voice": "own",
     "verified": "auto"
    },
@@ -81,7 +95,7 @@
   "locations": [
    "69:7:1"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -89,6 +103,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص267",
     "text": "أدامها عليهم ليس فيها فتور.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص390",
+    "text": "أدامها ويقال دائمة .",
     "voice": "own",
     "verified": "auto"
    }
@@ -110,7 +131,7 @@
   "locations": [
    "69:7:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -118,6 +139,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص267",
     "text": "متتابعة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص390",
+    "text": "متتابعة مشائيم ، ولا يقال للواحد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -203,16 +231,13 @@
   ]
  },
  {
-  "id": "69-8-2",
-  "lafz": "تَرَىٰ لَهُم مِّنۢ بَاقِيَةࣲ",
-  "root": "ر-أ-ي",
+  "id": "69-8-5",
+  "lafz": "بَاقِيَةࣲ",
+  "root": "ب-ق-ي",
   "locations": [
-   "69:8:2",
-   "69:8:3",
-   "69:8:4",
    "69:8:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -224,9 +249,25 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "بقيّة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص483",
     "text": "أي أثر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص138",
+    "text": "البقاء: ثبات الشيء على حاله الأولى",
     "voice": "own",
     "verified": "auto"
    }
@@ -259,10 +300,17 @@
   "locations": [
    "69:9:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "بالخطأ ، وهو الإثم ومنه لا يأكله إلا الخاطؤن : أي الآثمون .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص483–484",
@@ -296,7 +344,7 @@
    "69:10:5",
    "69:10:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -304,6 +352,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص267",
     "text": "نامية زائدة شديدة من الرباء..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "نامية زائدة من الربا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -387,10 +442,17 @@
   "locations": [
    "69:12:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "من وعيت أي حفظت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص484",
@@ -468,7 +530,7 @@
   "locations": [
    "69:17:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -476,6 +538,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص268",
     "text": "الأرجاء الجوانب والحروف يقال: رمى بفلان الرجوان، فهذا من الجوانب أي لا يستطيع أن يستمسك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "على جوانبها . الواحد رجا مقصور . ورجوان .",
     "voice": "own",
     "verified": "auto"
    },
@@ -532,6 +601,29 @@
   ]
  },
  {
+  "id": "69-20-2",
+  "lafz": "ظَنَنتُ أَنِّي مُلَٰقٍ حِسَابِيَهۡ",
+  "root": "ظ-ن-ن",
+  "locations": [
+   "69:20:2",
+   "69:20:3",
+   "69:20:4",
+   "69:20:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "علمت .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "69-21-3",
   "lafz": "عِيشَةࣲ رَّاضِيَةࣲ",
   "root": "ع-ي-ش",
@@ -539,7 +631,7 @@
    "69:21:3",
    "69:21:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -547,6 +639,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص268",
     "text": "مجاز مرضية فخرج مخرج لفظ صفتها، والعرب تفعل ذلك إذا كان من السبب فى شىء يقال: نام ليله وإنما ينام هو فيه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "مرضيّة .",
     "voice": "own",
     "verified": "auto"
    }
@@ -755,7 +854,7 @@
   "locations": [
    "69:36:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -763,6 +862,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص268",
     "text": "كل جرح غسلته فخرج منه شىء فهو غسلين، فعلين من الغسل من الجراح والوبر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص392",
+    "text": "كل شيء غسلته من جرح أو غيره فخرج منه شيء فهو غسلين .",
     "voice": "own",
     "verified": "auto"
    },
@@ -793,6 +899,35 @@
     "book": "raghib_mufradat",
     "loc": "ص607",
     "text": "غسلت الشيء غسلا: أسلت عليه الماء فأزلت درنه، والغسل الاسم، والغسل: ما يغسل به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "69-37-4",
+  "lafz": "ٱلۡخَٰطِـُٔونَ",
+  "root": "خ-ط-أ",
+  "locations": [
+   "69:37:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص391",
+    "text": "أي الآثمون .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص287",
+    "text": "الخطأ: العدول عن الجهة، وذلك أضرب: أحدها: أن تريد غير ما تحسن إرادته فتفعله",
     "voice": "own",
     "verified": "auto"
    }
@@ -928,7 +1063,7 @@
   "locations": [
    "69:46:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -944,6 +1079,13 @@
       "n": "الشماخ"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص392",
+    "text": "نياط القلب .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1031,6 +1173,37 @@
     "book": "raghib_mufradat",
     "loc": "ص328",
     "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "69-50-2",
+  "lafz": "لَحَسۡرَةٌ عَلَى ٱلۡكَٰفِرِينَ",
+  "root": "ح-س-ر",
+  "locations": [
+   "69:50:2",
+   "69:50:3",
+   "69:50:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص392",
+    "text": "يعني القرآن .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص234",
+    "text": "الحسر: كشف الملبس عما عليه",
     "voice": "own",
     "verified": "auto"
    }

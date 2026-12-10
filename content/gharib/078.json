@@ -20,6 +20,36 @@
   ]
  },
  {
+  "id": "78-2-2",
+  "lafz": "ٱلنَّبَإِ ٱلۡعَظِيمِ",
+  "root": "ن-ب-أ",
+  "locations": [
+   "78:2:2",
+   "78:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "الخبر ، وقالوا هو القرآن .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص788",
+    "text": "[النبأ]: خبر ذو فائدة عظيمة يحصل به علم أو غلبة ظن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "78-6-4",
   "lafz": "مِهَٰدࣰا",
   "root": "م-ه-د",
@@ -203,7 +233,7 @@
   "locations": [
    "78:13:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -211,6 +241,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282",
     "text": "الوهاج الوقاد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "الوقّاد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -344,7 +381,7 @@
   "locations": [
    "78:16:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -352,6 +389,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282",
     "text": "ملتفة من الشجر ليس بينها خلال «فألفافا» جمع الجمع، يقال: جنة لفاء وجنان لف وجمع لف ألفاف..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "ملتفة ، من الشجر ، واحدها لفّ ولفيف .",
     "voice": "own",
     "verified": "auto"
    },
@@ -450,7 +494,7 @@
   "locations": [
    "78:24:4"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -458,6 +502,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282",
     "text": "نوما ولا شرابا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "البرد النوم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -513,7 +564,7 @@
   "locations": [
    "78:25:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -521,6 +572,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282",
     "text": "ماء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "ماء حارّا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -540,7 +598,7 @@
   "locations": [
    "78:25:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -548,6 +606,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282",
     "text": "وهو ما همى أي سال ويقال: قد غسقت من العين ومن الجرح ويقال: عينه تغسق أي تسيل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص412",
+    "text": "ما يغسق من جلود أهل النار ويسيل . وقال بعضهم الذي لا يستطاع من برده .",
     "voice": "own",
     "verified": "auto"
    },
@@ -577,7 +642,7 @@
    "78:26:1",
    "78:26:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -585,6 +650,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص282–283",
     "text": "أي ثوابا وفقا، هذا وفق هذا أي مثله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص413",
+    "text": "ثوابا وفقا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -809,7 +881,7 @@
   "locations": [
    "78:34:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -817,6 +889,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص283",
     "text": "ملا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص413",
+    "text": "مملوءة قد أدهقت الشيء أي ملأته .",
     "voice": "own",
     "verified": "auto"
    },
@@ -850,7 +929,7 @@
   "locations": [
    "78:36:5"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -858,6 +937,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص283–284",
     "text": "أي جزاء ويجىء: حسابا كافيا، يقال: أعطانى ما أحسبنى أي كفانى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص413",
+    "text": "جزاء . وقال بعضهم كافيا ، يقال : أعطاني ما أحسبني أي كفاني .",
     "voice": "own",
     "verified": "auto"
    },

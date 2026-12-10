@@ -202,10 +202,17 @@
    "26:16:6",
    "26:16:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص285",
+    "text": "قالوا معنى الرسول رسالة",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص316",
@@ -314,10 +321,17 @@
    "26:22:6",
    "26:22:7"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص285",
+    "text": "اتخذتهم عبيدا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص316–317",
@@ -594,10 +608,17 @@
   "locations": [
    "26:54:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص285",
+    "text": "طائفة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص317",
@@ -666,10 +687,17 @@
   "locations": [
    "26:56:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص285",
+    "text": "فرقون ، ومن قال حاذرون ، المعنى مؤدون في السلاح .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج1/ص384",
@@ -695,7 +723,7 @@
   "locations": [
    "26:60:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -703,6 +731,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص86",
     "text": "مجاز المشرق مجاز المصبح..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص286",
+    "text": "أي قبل المشرق ، والمشرق الصّبح .",
     "voice": "own",
     "verified": "auto"
    },
@@ -782,7 +817,7 @@
   "locations": [
    "26:63:12"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -798,6 +833,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص286",
+    "text": "الجبل .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -822,7 +864,7 @@
   "locations": [
    "26:64:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -830,6 +872,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص87",
     "text": "أي وجمعنا، ومنه ليلة المزدلفة، والحجة فيها أنها ليلة جمع وقال بعضهم وأهلكنا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص286",
+    "text": "قدّمنا والمزدلفة من ذلك",
     "voice": "own",
     "verified": "auto"
    },
@@ -959,7 +1008,7 @@
    "26:84:3",
    "26:84:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -970,6 +1019,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَٱجۡعَل لِّي لِسَانَ صِدۡقࣲ فِي ٱلۡأٓخِرِينَ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص286",
+    "text": "قالوا الثناء الحسن .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -1087,7 +1143,7 @@
   "locations": [
    "26:94:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1095,6 +1151,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص87",
     "text": "أي طرح بعضهم على بعض جماعة جماعة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص286",
+    "text": "قلب بعضهم على بعض .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1315,7 +1378,7 @@
   "locations": [
    "26:119:6"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1323,6 +1386,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص88",
     "text": "أي المملوء، ومنه قولهم شحنها عليهم خيلا ورجالا أي ملأها، والفلك يقع لفظه على الواحد والجميع من السفن سواء، بمنزلة قوله السلام رطاب وكذلك الحجر الواحد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص287",
+    "text": "المملوء . يقال شحنها عليهم خيلا ورجالا أي ملأها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1370,7 +1440,7 @@
   "locations": [
    "26:128:3"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1390,6 +1460,13 @@
       "n": "الشماخ"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص287",
+    "text": "وي",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1447,10 +1524,17 @@
   "locations": [
    "26:129:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص287",
+    "text": "كلّ بناء مصنعة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص422",
@@ -1691,7 +1775,7 @@
   "locations": [
    "26:149:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1708,6 +1792,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص288",
+    "text": "أشرين بطرين",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1748,7 +1839,7 @@
   "locations": [
    "26:153:5"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1764,6 +1855,13 @@
       "n": "لبيد بن ربيعة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص288",
+    "text": "من له سحر والسحر الرئة والمعنى أنّك مخلوق .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1929,7 +2027,7 @@
   "locations": [
    "26:182:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1937,6 +2035,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص90",
     "text": "أي بالسواء والعدل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص288",
+    "text": "العدل .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2009,7 +2114,7 @@
   "locations": [
    "26:184:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2025,6 +2130,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص288",
+    "text": "الخلق وهو من جبل على كذا وكذا .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -2224,10 +2336,17 @@
   "locations": [
    "26:198:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص289",
+    "text": "واحدهم أعجم والأنثى عجماء والجمع عجم إذا كان في لسانه عجمة",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص321",
@@ -2436,7 +2555,7 @@
   "locations": [
    "26:225:7"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2444,6 +2563,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص91–92",
     "text": "الهائم هو المخالف للقصد الجائر عن كل حق وخير.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص289",
+    "text": "الهائم الذاهب المخالف للقصد .",
     "voice": "own",
     "verified": "auto"
    },

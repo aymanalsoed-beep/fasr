@@ -1,14 +1,12 @@
 [
  {
   "id": "53-1-1",
-  "lafz": "وَٱلنَّجۡمِ إِذَا هَوَىٰ",
+  "lafz": "وَٱلنَّجۡمِ",
   "root": "ن-ج-م",
   "locations": [
-   "53:1:1",
-   "53:1:2",
-   "53:1:3"
+   "53:1:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -24,6 +22,13 @@
       "n": "راعى الإبل"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص357",
+    "text": "الكوكب . والنّجم الزرع",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -51,7 +56,8 @@
     "loc": "ص304",
     "text": "إذا سقط في المغرب (زه) 3- شديد القوى [5]: يعني جبريل عليه السلام. وأصل القوى: من قوى الحبل وهي طاقته، واحدها قوة.",
     "voice": "own",
-    "verified": "auto"
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «إِذَا هَوَىٰ»."
    }
   ],
   "ishtiqaq": [
@@ -102,7 +108,7 @@
   "locations": [
    "53:5:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -110,6 +116,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص236",
     "text": "جماع القوة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص357",
+    "text": "جمع القوة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -143,7 +156,7 @@
   "locations": [
    "53:6:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -151,6 +164,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص236",
     "text": "ذو شدة وإحكام، يقال: حبل ممر أي مشدود..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص357",
+    "text": "ذو شدّة ، ومنه حبل ممرّ أي محكم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -223,7 +243,7 @@
    "53:9:2",
    "53:9:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -231,6 +251,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص236",
     "text": "قدر قوسين وقاد، وقيد وقدى قوسين مثلها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص357",
+    "text": "أي قدر قوسين .",
     "voice": "own",
     "verified": "auto"
    },
@@ -419,7 +446,7 @@
   "locations": [
    "53:17:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -427,6 +454,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص236",
     "text": "ما عدل ولا جار..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص357",
+    "text": "ما عدل عنه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -532,6 +566,26 @@
   ]
  },
  {
+  "id": "53-20-1",
+  "lafz": "وَمَنَوٰةَ",
+  "root": "م-ن-ي",
+  "locations": [
+   "53:20:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص358",
+    "text": "صنم .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "53-21-2",
   "lafz": "ٱلذَّكَرُ وَلَهُ ٱلۡأُنثَىٰ",
   "root": "ذ-ك-ر",
@@ -569,7 +623,7 @@
   "locations": [
    "53:22:4"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -577,6 +631,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص237",
     "text": "ناقصة ضرته حقه، وضزته حقه تضيزه وتضوزه تنقصه وتمنعه. أبو عبيدة قال: ربما همزها قوم فقال اضأزته وأنا أضأزه وهى من ضيزى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص358",
+    "text": "ناقصة . يقال ضأزته حقّه وضزته وضزته نقّصته ومنعته .",
     "voice": "own",
     "verified": "auto"
    },
@@ -671,7 +732,7 @@
   "locations": [
    "53:32:7"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -688,6 +749,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص359",
+    "text": "أن يلمّ بشيء ليس من الفواحش والكبائر .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -707,15 +775,12 @@
  },
  {
   "id": "53-32-21",
-  "lafz": "أَجِنَّةࣱ فِي بُطُونِ أُمَّهَٰتِكُمۡۖ",
+  "lafz": "أَجِنَّةࣱ",
   "root": "ج-ن-ن",
   "locations": [
-   "53:32:21",
-   "53:32:22",
-   "53:32:23",
-   "53:32:24"
+   "53:32:21"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -723,6 +788,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص238",
     "text": "وهو جمع جنين، تقديره",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص359",
+    "text": "واحدها جنين .",
     "voice": "own",
     "verified": "auto"
    }
@@ -735,10 +807,17 @@
   "locations": [
    "53:34:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص359",
+    "text": "قطع ومنع ، وهو مأخوذ من كدية الركيّة",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص429",
@@ -927,7 +1006,7 @@
   "locations": [
    "53:46:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -935,6 +1014,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص238",
     "text": "إذا تخلق وتقدر، ويقال: ما تدرى ما يمنى لك المانى ما يقدر لك القادر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "تخلق وتقدّر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -969,7 +1055,7 @@
    "53:47:3",
    "53:47:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -977,6 +1063,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص238",
     "text": "يحيى الموتى:.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "إحياء الموتى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1005,7 +1098,7 @@
   "locations": [
    "53:48:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1013,6 +1106,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص238–239",
     "text": "أغنى أقواما وجعل لهم قنية أصل مال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "أغنى أقواما وجعل لهم قنية : أصول أموال .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1077,13 +1177,12 @@
  },
  {
   "id": "53-53-1",
-  "lafz": "وَٱلۡمُؤۡتَفِكَةَ أَهۡوَىٰ",
+  "lafz": "وَٱلۡمُؤۡتَفِكَةَ",
   "root": "أ-ف-ك",
   "locations": [
-   "53:53:1",
-   "53:53:2"
+   "53:53:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1091,6 +1190,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص239",
     "text": "المؤتفكة المخسوف بها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "المخسوف بها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1106,7 +1212,8 @@
     "loc": "ص430",
     "text": "أسقط. يقال: هوى؛ إذا سقط. وأهواه الله أي أسقطه.",
     "voice": "own",
-    "verified": "auto"
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَهۡوَىٰ»."
    },
    {
     "book": "sijistani_nuzha",
@@ -1227,7 +1334,7 @@
    "53:57:1",
    "53:57:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1235,6 +1342,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص239",
     "text": "أي دنت القيامة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "أي دنت القيامة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1284,10 +1398,17 @@
   "locations": [
    "53:58:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص360",
+    "text": "أي كشف",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص430",
@@ -1320,7 +1441,7 @@
   "locations": [
    "53:61:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1328,6 +1449,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص239",
     "text": "لاهون، يقال: دع عنك سمودك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص361",
+    "text": "لاهون . يقال دع عنك سمودك .",
     "voice": "own",
     "verified": "auto"
    },

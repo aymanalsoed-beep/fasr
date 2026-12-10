@@ -205,7 +205,7 @@
   "locations": [
    "68:9:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -213,6 +213,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص264",
     "text": "من المداهنة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص387",
+    "text": "أي تكفر فيكفرون . مدهن مكذّب وكافر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -427,7 +434,7 @@
    "68:13:3",
    "68:13:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -458,6 +465,20 @@
       "n": "حسان بن ثابت"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص387",
+    "text": "الغليظ الجافي .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص387",
+    "text": "الملصق بالقوم ليس منهم . وقال بعضهم هو المعروف بالشيء كالشاة تعرف بزنمتها ، قال بعضهم كالقرن .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -580,10 +601,17 @@
    "68:20:1",
    "68:20:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص387",
+    "text": "ذهب ما فيها ، وقالوا اللّيل انصرم من النهار ، والصبح صريم إذا انصرم من الليل .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص479",
@@ -657,7 +685,7 @@
   "locations": [
    "68:25:3"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -677,6 +705,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص388",
+    "text": "على منع ، وقالوا الحرد الغضب وقالوا القصد .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -747,10 +782,17 @@
   "locations": [
    "68:28:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص388",
+    "text": "أعدلهم أمّة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص480",
@@ -909,7 +951,7 @@
    "68:42:3",
    "68:42:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -925,6 +967,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص388",
+    "text": "والعرب تقول إذا اشتدّ الأمر والحرب : قد كشف الأمر عن ساقه وقد كشفت الحرب عن ساقها ، أي عن أمر عظيم منها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1146,10 +1195,17 @@
   "locations": [
    "68:48:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص388",
+    "text": "مثل كظيم من الغمّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص481",
@@ -1182,7 +1238,7 @@
   "locations": [
    "68:49:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1198,6 +1254,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص388",
+    "text": "لألقي بوجه الأرض .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1222,7 +1285,7 @@
   "locations": [
    "68:51:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1230,6 +1293,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص266–267",
     "text": "ولينقذونك وكل ذاك إزلاق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص389",
+    "text": "ليزيلونك وليرمون بك . يقال أزلقت شعره وزلقته أي حلقته من أصله .",
     "voice": "own",
     "verified": "auto"
    },

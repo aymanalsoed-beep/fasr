@@ -122,18 +122,24 @@
   ]
  },
  {
-  "id": "70-10-2",
-  "lafz": "يَسۡـَٔلُ حَمِيمٌ حَمِيمࣰا",
-  "root": "س-أ-ل",
+  "id": "70-10-3",
+  "lafz": "حَمِيمٌ حَمِيمࣰا",
+  "root": "ح-م-م",
   "locations": [
-   "70:10:2",
    "70:10:3",
    "70:10:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص393",
+    "text": "قريب قريبا ، وحامّة الرجل خاصّته .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص485",
@@ -180,7 +186,7 @@
   "locations": [
    "70:13:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -196,6 +202,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص393",
+    "text": "دون القبيلة . أدنى آبائه إليه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -266,10 +279,17 @@
    "70:16:1",
    "70:16:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص393",
+    "text": "واحدها شواة وهي الأطراف ، الأيدي والأرجل والرؤوس ، وشوا الفرس قوائمه ، وما لم يكن مقتلا فهو شوا ، وجلدة الرأس يقال لها شواة ، وشوا المال مهازيله .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص486",
@@ -302,7 +322,7 @@
   "locations": [
    "70:19:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -310,6 +330,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص270",
     "text": "قد فسرها الله: لا يصبر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص393",
+    "text": "جزوعا ، والهلاع أسوأ الجزع وهو مصدر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -360,13 +387,42 @@
   ]
  },
  {
+  "id": "70-25-2",
+  "lafz": "وَٱلۡمَحۡرُومِ",
+  "root": "ح-ر-م",
+  "locations": [
+   "70:25:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص394",
+    "text": "المحارف الذي ليس له في الإسلام نصيب ولا سهم .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص229",
+    "text": "الحرام: الممنوع منه إما بتسخير إلهي وإما بشري",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "70-36-5",
   "lafz": "مُهۡطِعِينَ",
   "root": "ه-ط-ع",
   "locations": [
    "70:36:5"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -374,6 +430,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص270",
     "text": "مسرعين..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص394",
+    "text": "مسرعين .",
     "voice": "own",
     "verified": "auto"
    }
@@ -395,7 +458,7 @@
   "locations": [
    "70:37:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -403,6 +466,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص270",
     "text": "جماع عزة مثل ثبة وثبين وهى جماعات فى تفرقة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص394",
+    "text": "واحدها عزة وهي جماعات مختلفة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -489,45 +559,31 @@
   ]
  },
  {
-  "id": "70-43-8",
-  "lafz": "نُصُبࣲ",
-  "root": "ن-ص-ب",
-  "locations": [
-   "70:43:8"
-  ],
-  "degree": 1,
-  "status": "draft",
-  "auto": true,
-  "nuqul": [
-   {
-    "book": "ibn_qutayba_gharib",
-    "loc": "ص486",
-    "text": "و \"النصب\":. حجر ينصب ويذبح عنده؛ أو صنم يقال له: نصب ونصب ونصب.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص807",
-    "text": "نصب الشيء: وضعه وضعا ناتئا كنصب الرمح",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ]
- },
- {
   "id": "70-43-9",
   "lafz": "يُوفِضُونَ",
   "root": "و-ف-ض",
   "locations": [
    "70:43:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص394",
+    "text": "إلى علم يستبقون .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486",
+    "text": "و \"النصب\":. حجر ينصب ويذبح عنده؛ أو صنم يقال له: نصب ونصب ونصب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَأَنَّهُمۡ إِلَىٰ نُصُبࣲ»."
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص486–487",

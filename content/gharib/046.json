@@ -34,7 +34,7 @@
    "46:4:25",
    "46:4:26"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -50,6 +50,13 @@
       "n": "راعى الإبل"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص341",
+    "text": "أي بقيّة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -107,14 +114,12 @@
  },
  {
   "id": "46-9-4",
-  "lafz": "بِدۡعࣰا مِّنَ ٱلرُّسُلِ",
+  "lafz": "بِدۡعࣰا",
   "root": "ب-د-ع",
   "locations": [
-   "46:9:4",
-   "46:9:5",
-   "46:9:6"
+   "46:9:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -131,6 +136,13 @@
       "n": "الأحوص"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص341",
+    "text": "اي بديعا والمعنى ما كنت أولهم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -202,18 +214,23 @@
   ]
  },
  {
-  "id": "46-15-5",
-  "lafz": "حَمَلَتۡهُ أُمُّهُۥ كُرۡهࣰا",
-  "root": "ح-م-ل",
+  "id": "46-15-7",
+  "lafz": "كُرۡهࣰا",
+  "root": "ك-ر-ه",
   "locations": [
-   "46:15:5",
-   "46:15:6",
    "46:15:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص341",
+    "text": "وقال بعضهم كرها . والكره ما كرهته والكره ما أكرهت عليه .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص407",
@@ -225,8 +242,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص256",
-    "text": "أسفارا [الجمعة/ 5]، وقال تعالى: كأنهم حمر مستنفرة [المدثر/ 50]",
+    "loc": "ص707",
+    "text": "قيل: الكره والكره واحد، نحو: الضعف والضعف",
     "voice": "own",
     "verified": "auto"
    }
@@ -319,7 +336,7 @@
   "locations": [
    "46:15:23"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -327,6 +344,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص213",
     "text": "ألهمنى، أصلها من وزعت أنا دفعته وأوزعنى أي ألهمنى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص342",
+    "text": "ألهمني .",
     "voice": "own",
     "verified": "auto"
    },
@@ -406,7 +430,7 @@
   "locations": [
    "46:21:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -414,6 +438,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص213",
     "text": "أحقاف الرمال",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص342",
+    "text": "أحقاف الرمل ، واحده حقف وإنّما حقّفه اعوجاجه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -456,7 +487,7 @@
   "locations": [
    "46:22:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -464,6 +495,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص213",
     "text": "لتصرفنا عن آلهتنا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص342",
+    "text": "اي لتصرفنا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -500,21 +538,36 @@
   ]
  },
  {
-  "id": "46-24-2",
-  "lafz": "رَأَوۡهُ عَارِضࣰا",
-  "root": "ر-أ-ي",
+  "id": "46-24-3",
+  "lafz": "عَارِضࣰا",
+  "root": "ع-ر-ض",
   "locations": [
-   "46:24:2",
    "46:24:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
    {
+    "book": "yazidi_gharib",
+    "loc": "ص342",
+    "text": "العارض السحاب .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص407–408",
     "text": "و \"العارض\": السحاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص559",
+    "text": "العرض: خلاف الطول، وأصله أن يقال في الأجسام، ثم يستعمل في غيرها كما قال: فذو دعاء عريض [فصلت/ 51].",
     "voice": "own",
     "verified": "auto"
    }

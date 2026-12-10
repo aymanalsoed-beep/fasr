@@ -7,7 +7,7 @@
    "30:4:2",
    "30:4:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -15,6 +15,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص119",
     "text": "والبضع ما بين ثلاث سنين وخمس سنين..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص301",
+    "text": "قالوا ما بين الواحد إلى الأربع .",
     "voice": "own",
     "verified": "auto"
    },
@@ -184,17 +191,14 @@
   ]
  },
  {
-  "id": "30-12-1",
-  "lafz": "وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ يُبۡلِسُ ٱلۡمُجۡرِمُونَ",
-  "root": "ي-و-م",
+  "id": "30-12-4",
+  "lafz": "يُبۡلِسُ ٱلۡمُجۡرِمُونَ",
+  "root": "ب-ل-س",
   "locations": [
-   "30:12:1",
-   "30:12:2",
-   "30:12:3",
    "30:12:4",
    "30:12:5"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -211,13 +215,20 @@
       "n": "العجاج"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص301",
+    "text": "يحزن ، والمبلس الحزين .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص894",
-    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "loc": "ص143",
+    "text": "الإبلاس: الحزن المعترض من شدة البأس، يقال: أبلس، ومنه اشتق إبليس فيما قيل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -230,7 +241,7 @@
   "locations": [
    "30:15:9"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -250,6 +261,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص301",
+    "text": "من الحبرة والمحبور والمكرّم المنعّم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -524,7 +542,7 @@
   "locations": [
    "30:30:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -540,6 +558,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص301",
+    "text": "خلق اللّه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1113,10 +1138,17 @@
   "locations": [
    "30:43:16"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص301",
+    "text": "يتفرّقون .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج2/ص325",

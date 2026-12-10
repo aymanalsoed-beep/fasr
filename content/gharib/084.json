@@ -7,7 +7,7 @@
    "84:2:1",
    "84:2:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -23,6 +23,21 @@
       "n": "رؤبة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص425",
+    "text": "استمعت ، والعرب تقول ائذن لكلامي كما أذنت لكلامك ، أي استمع لي كما استمعت لك .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص425",
+    "text": "حقّ لها ذلك .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَحُقَّتۡ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -90,10 +105,17 @@
   "locations": [
    "84:6:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص425",
+    "text": "الذي يكدح في عيشه أي يعمل .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص521",
@@ -161,7 +183,7 @@
   "locations": [
    "84:14:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -169,6 +191,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص291",
     "text": "أن لن يرجع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص425",
+    "text": "لن يرجع حار يحور حؤورا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -211,10 +240,17 @@
   "locations": [
    "84:16:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص425",
+    "text": "قالوا النهار .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص521",
@@ -247,7 +283,7 @@
   "locations": [
    "84:17:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -255,6 +291,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص291",
     "text": "ما علا فلم يمتنع منه شىء فإذا جلل الليل الجبال والأشجار والبحار والأرض فأجمعت له فقد وسقها",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص426",
+    "text": "وما جمع وقالوا ما علا فلم يمانع منه شيء .",
     "voice": "own",
     "verified": "auto"
    },
@@ -291,15 +334,13 @@
   ]
  },
  {
-  "id": "84-18-1",
-  "lafz": "وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ",
-  "root": "ق-م-ر",
+  "id": "84-18-3",
+  "lafz": "ٱتَّسَقَ",
+  "root": "و-س-ق",
   "locations": [
-   "84:18:1",
-   "84:18:2",
    "84:18:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -307,6 +348,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص291–292",
     "text": "إذا تم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص426",
+    "text": "إذا تمّ .",
     "voice": "own",
     "verified": "auto"
    },
@@ -335,8 +383,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص684",
-    "text": "القمر: قمر السماء.",
+    "loc": "ص871",
+    "text": "الوسق: جمع المتفرق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -351,7 +399,7 @@
    "84:19:3",
    "84:19:4"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -359,6 +407,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص292",
     "text": "أي لتركبن سنة الأولين وسنة من كان قبلكم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص426",
+    "text": "حالا بعد حال .",
     "voice": "own",
     "verified": "auto"
    },

@@ -35,7 +35,7 @@
   "locations": [
    "94:2:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -43,6 +43,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص303",
     "text": "إثمك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص437",
+    "text": "إثمك .",
     "voice": "own",
     "verified": "auto"
    },
@@ -71,10 +78,17 @@
   "locations": [
    "94:3:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص437",
+    "text": "أثقله فتنقّضت له العظام كما ينتقض البيت إذا صوّت للوقوع .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص532",

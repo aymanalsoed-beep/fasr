@@ -64,7 +64,7 @@
   "locations": [
    "90:4:5"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -80,6 +80,13 @@
       "n": "لبيد"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص432",
+    "text": "في شدّة ومكابدة وقالوا في انتصاب واعتدال .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -149,7 +156,7 @@
    "90:6:3",
    "90:6:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -157,6 +164,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص299",
     "text": "فعل من التلبد وهو المال الكثير بعضه على بعض..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص432",
+    "text": "كثيرا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -176,7 +190,7 @@
   "locations": [
    "90:10:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -184,6 +198,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص299",
     "text": "الطريقين فى ارتفاع، نجد الخير ونجد الشر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص432",
+    "text": "الطريقين في ارتفاع ، نجد الخير ونجد الشرّ وبعض المفسرين يقول النجدان الثّديان .",
     "voice": "own",
     "verified": "auto"
    },
@@ -375,10 +396,17 @@
   "locations": [
    "90:14:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص432",
+    "text": "مجاعة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص528",
@@ -466,7 +494,7 @@
   "locations": [
    "90:16:4"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -474,6 +502,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص299",
     "text": "قد لزق بالتراب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص432",
+    "text": "قد لزق بالتراب من الفقر ، ومنه قد ترب فلان وتربت يداه أي افتقر ولصق بالتراب . وأترب فلان إذا استغنى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -566,7 +601,7 @@
   "locations": [
    "90:20:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -574,6 +609,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص299–300",
     "text": "مطبقة، آصدت وأوصدت وهو أطبقت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص433",
+    "text": "مطبقة .",
     "voice": "own",
     "verified": "auto"
    },

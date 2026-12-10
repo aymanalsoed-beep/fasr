@@ -72,7 +72,7 @@
    "72:3:3",
    "72:3:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -80,6 +80,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص272",
     "text": "علا ملك ربنا وسلطانه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص397",
+    "text": "علا ملك ربّنا وسلطانه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -330,7 +337,7 @@
   "locations": [
    "72:11:9"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -338,6 +345,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص272",
     "text": "واحد الطرائق الطريقة واحد القدد قدة أي ضروبا أو أجناسا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص397",
+    "text": "واحد الطرائق طريقة ، وواحد القدد قدّة . أي ضروبا وأجناسا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -588,7 +602,7 @@
   "locations": [
    "72:16:7"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -596,6 +610,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص272",
     "text": "الغدق الكثير..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص397",
+    "text": "الغدق الكثير .",
     "voice": "own",
     "verified": "auto"
    },
@@ -643,10 +664,17 @@
   "locations": [
    "72:17:1"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص397",
+    "text": "لنخبرهم حتّى يرجعوا إلى ما فرض عليهم .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص491",
@@ -672,10 +700,17 @@
   "locations": [
    "72:17:10"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص397",
+    "text": "قالوا شقّة من العذاب وقالوا جبل في جهنّم .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص491",
@@ -812,7 +847,7 @@
   "locations": [
    "72:19:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -828,6 +863,13 @@
       "n": "عبد مناف بن ربع"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص398",
+    "text": "جماعات واحدها لبدة وقالوا ركاما .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -862,19 +904,23 @@
   ]
  },
  {
-  "id": "72-22-9",
-  "lafz": "أَجِدَ مِن دُونِهِۦ مُلۡتَحَدًا",
-  "root": "و-ج-د",
+  "id": "72-22-12",
+  "lafz": "مُلۡتَحَدًا",
+  "root": "ل-ح-د",
   "locations": [
-   "72:22:9",
-   "72:22:10",
-   "72:22:11",
    "72:22:12"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص398",
+    "text": "قالوا ملجأ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص492",
@@ -886,8 +932,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص854",
-    "text": "وقول الفقهاء: الواجب: ما إذا لم يفعله يستحق العقاب",
+    "loc": "ص737",
+    "text": "اللحد: حفرة مائلة عن الوسط",
     "voice": "own",
     "verified": "auto"
    }
@@ -926,32 +972,27 @@
   ]
  },
  {
-  "id": "72-25-8",
-  "lafz": "يَجۡعَلُ لَهُۥ رَبِّيٓ أَمَدًا",
-  "root": "ج-ع-ل",
+  "id": "72-25-11",
+  "lafz": "أَمَدًا",
+  "root": "أ-م-د",
   "locations": [
-   "72:25:8",
-   "72:25:9",
-   "72:25:10",
    "72:25:11"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
    {
+    "book": "yazidi_gharib",
+    "loc": "ص398",
+    "text": "غاية .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص492",
     "text": "أي غاية.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص196",
-    "text": "جعل: لفظ عام في الأفعال كلها",
     "voice": "own",
     "verified": "auto"
    }

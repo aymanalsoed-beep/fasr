@@ -73,7 +73,7 @@
    "39:5:7",
    "39:5:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -81,6 +81,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص188",
     "text": "يدخل، مجازها: يولج..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص329",
+    "text": "مثل يولج .",
     "voice": "own",
     "verified": "auto"
    },
@@ -213,10 +220,17 @@
   "locations": [
    "39:6:24"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص329",
+    "text": "قالوا في الصلب ثمّ في الرحم ثمّ في البطن .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص382",
@@ -314,7 +328,7 @@
    "39:8:11",
    "39:8:12"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -334,6 +348,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص329",
+    "text": "ملّكه .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -573,7 +594,7 @@
   "locations": [
    "39:21:20"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -581,6 +602,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص189",
     "text": "إذا ذوى الرطب كله فقد هاج وي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص329",
+    "text": "إذا ذوى الرطب كلّه فقد هاج .",
     "voice": "own",
     "verified": "auto"
    },
@@ -614,7 +642,7 @@
   "locations": [
    "39:21:25"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -622,6 +650,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص189",
     "text": "بعد صفرته أي رفاتا والحطام والرفات والدرين واحد فى كلام العرب وهو ما يبس فتحات من النبات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص330",
+    "text": "ورفاتا واحد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -824,7 +859,7 @@
   "locations": [
    "39:29:7"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -835,6 +870,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «ضَرَبَ ٱللَّهُ مَثَلࣰا رَّجُلࣰا فِيهِ شُرَكَآءُ مُتَشَٰكِسُونَ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص330",
+    "text": "متضايقون ، والشكس الضيّق من الرجال .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1436,7 +1478,7 @@
   "locations": [
    "39:63:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1452,6 +1494,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص330",
+    "text": "المفاتيح .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1663,7 +1712,7 @@
   "locations": [
    "39:71:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1679,6 +1728,13 @@
       "n": "الأخطل"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص330",
+    "text": "فرقا بعضهم على إثر بعض .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",

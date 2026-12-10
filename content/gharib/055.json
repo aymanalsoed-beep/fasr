@@ -36,7 +36,7 @@
   "locations": [
    "55:5:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -44,6 +44,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص242",
     "text": "جميع حساب مثل شهبان وشهاب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص364",
+    "text": "أي بقدر وحساب يجريان .",
     "voice": "own",
     "verified": "auto"
    },
@@ -86,7 +93,7 @@
   "locations": [
    "55:6:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -94,6 +101,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص242",
     "text": "الشجر ما كان على ساق والنجم ما نجم من الأرض ولم يكن على ساق ومجازها على الأشجار وثنى فعلهما على لفظهما..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص364",
+    "text": "ما كان على ساق فهو الشجر والنجم ما لم يكن على ساق من النبات وقالوا هو ما نجم من الأرض من الشجر أي طلع .",
     "voice": "own",
     "verified": "auto"
    },
@@ -311,7 +325,7 @@
   "locations": [
    "55:10:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -319,6 +333,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص242",
     "text": "للخلق..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص364",
+    "text": "الخلق .",
     "voice": "own",
     "verified": "auto"
    },
@@ -380,7 +401,7 @@
   "locations": [
    "55:12:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -396,6 +417,21 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص364",
+    "text": "الذي لا شيء فيه .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذُو ٱلۡعَصۡفِ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص364",
+    "text": "الرزق الذي يؤكل والعرب تقول ذهبنا نطلب ريحان اللّه أي رزق اللّه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -749,10 +785,17 @@
   "locations": [
    "55:22:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص365",
+    "text": "واحدها مرجانة وهو صغار الّلؤلؤ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص438",
@@ -785,7 +828,7 @@
   "locations": [
    "55:24:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -793,6 +836,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص244",
     "text": "المجريات المرفوعات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص365",
+    "text": "السفن لأنّها أنشئت وأجريت .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1041,7 +1091,7 @@
   "locations": [
    "55:35:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1057,6 +1107,13 @@
       "n": "رؤبة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص365",
+    "text": "لهب لا دخان فيه . وقال قوم هو الذي له ريح شديدة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -1090,7 +1147,7 @@
   "locations": [
    "55:35:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1106,6 +1163,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص365",
+    "text": "هاهنا الدخان .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -1124,7 +1188,7 @@
    "55:37:5",
    "55:37:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1132,6 +1196,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص245",
     "text": "من لونها، جمع دهن، تمور كالدهن صافية، وردة لونها كلون الورد وهو الجل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص365",
+    "text": "لونها كلون الورد . كالدهان جماعة دهن في اختلاف ألوان الدهن بحمرة وصفرة وخضرة . وقال بعضهم : الدهان واحد وهو الأديم وجمعه أدهنة ودهن .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1246,7 +1317,7 @@
   "locations": [
    "55:44:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1262,6 +1333,13 @@
       "n": "نابغة بنى ذبيان"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "أي حارّ بالغ في حرّه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1325,7 +1403,7 @@
   "locations": [
    "55:48:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1333,6 +1411,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص245",
     "text": "أي أغصان..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "أغصان .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1398,7 +1483,7 @@
    "55:54:7",
    "55:54:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1406,6 +1491,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص245",
     "text": "ما يجتنى قريبا لا يعنى الجاني..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "أي ما يجتنى قريب لا يعنّي صاحبه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1433,7 +1525,7 @@
    "55:56:2",
    "55:56:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1441,6 +1533,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص245",
     "text": "لا تطمح أبصارهن..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "أي لا تطمح أبصارهنّ إلى غير أزواجهنّ .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1476,10 +1575,17 @@
   "locations": [
    "55:56:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "لم يمسسهنّ وينكحهنّ . يقال ما طمث هذا البعير حبل قط .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص442",
@@ -1555,7 +1661,7 @@
   "locations": [
    "55:64:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1563,6 +1669,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص246",
     "text": "من خضرتهما قد اسودتا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص366",
+    "text": "قد اسودّتا من خضرتهما للريّ .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1611,10 +1724,17 @@
   "locations": [
    "55:66:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص367",
+    "text": "فوّارتان .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص443",
@@ -1638,7 +1758,7 @@
   "locations": [
    "55:70:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1654,6 +1774,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص367",
+    "text": "واحدها خيرة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1694,7 +1821,7 @@
   "locations": [
    "55:72:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1714,6 +1841,21 @@
       "n": "جرير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص367",
+    "text": "الأحور : الشديد بياض بياض العين ، الشديد سواد سواد العين ، الواحدة حوراء .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «حُورࣱ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص367",
+    "text": "محبوسات .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1773,13 +1915,14 @@
   ]
  },
  {
-  "id": "55-76-4",
-  "lafz": "خُضۡرࣲ",
-  "root": "خ-ض-ر",
+  "id": "55-76-3",
+  "lafz": "رَفۡرَفٍ خُضۡرࣲ",
+  "root": "ر-ف-ر-ف",
   "locations": [
+   "55:76:3",
    "55:76:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1803,6 +1946,21 @@
       "n": "زهير بن أبى سلمى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص367",
+    "text": "فرش ، والبسط أيضا رفارف .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص368",
+    "text": "والعرب تقول لكلّ وشي ولكل شيء من البسط عبقريّ ويروون أنّها أرض يوشى بها .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَعَبۡقَرِيٍّ»."
    },
    {
     "book": "ibn_qutayba_gharib",

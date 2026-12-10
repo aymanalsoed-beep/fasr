@@ -144,7 +144,7 @@
   "locations": [
    "48:9:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -152,6 +152,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص217",
     "text": "تعزروه: تعظموه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "تسوّدوه وتشرفوه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -360,7 +367,7 @@
   "locations": [
    "48:25:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -371,6 +378,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَٱلۡهَدۡيَ مَعۡكُوفًا أَن يَبۡلُغَ مَحِلَّهُۥۚ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "محبوسا .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -482,7 +496,7 @@
   "locations": [
    "48:25:24"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -490,6 +504,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص217",
     "text": "جناية كجناية العر وهو الجرب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "جناية كجناية العرّ وهو الجرب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -516,7 +537,7 @@
   "locations": [
    "48:25:34"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -524,6 +545,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص217",
     "text": "لو انمازوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "إنمازوا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -557,7 +585,7 @@
   "locations": [
    "48:26:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -573,6 +601,13 @@
       "n": "الفرزدق"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "يقال حميت أنفي حميّة ومحميّة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -638,6 +673,26 @@
     "book": "raghib_mufradat",
     "loc": "ص478",
     "text": "الصدق والكذب أصلهما في القول",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "48-29-19",
+  "lafz": "سِيمَاهُمۡ",
+  "root": "س-و-م",
+  "locations": [
+   "48:29:19"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص345",
+    "text": "علامتهم .",
     "voice": "own",
     "verified": "auto"
    }
@@ -715,7 +770,7 @@
   "locations": [
    "48:29:34"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -739,6 +794,13 @@
       "n": "لبيد"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص346",
+    "text": "ما في جوانبه من فراخه ، يقال قد أشطأ الزرع فهو مشطىء أي مفرّخ .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -771,7 +833,7 @@
   "locations": [
    "48:29:35"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -779,6 +841,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص218",
     "text": "ساواه، صار مثل الأم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص346",
+    "text": "ساواه",
     "voice": "own",
     "verified": "auto"
    },

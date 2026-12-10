@@ -111,7 +111,7 @@
   "locations": [
    "67:3:18"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -119,6 +119,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص262",
     "text": "صدوع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "من صدوع أي هل يرى فيه اختلاف يتفاوت منه شيء .",
     "voice": "own",
     "verified": "auto"
    },
@@ -168,7 +175,7 @@
   "locations": [
    "67:4:10"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -192,6 +199,21 @@
       "n": "الأول"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "مبعدا .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «خَاسِئࣰا»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "معيى .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -291,10 +313,17 @@
   "locations": [
    "67:8:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "تزيّل .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص474",
@@ -420,7 +449,7 @@
   "locations": [
    "67:15:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -428,6 +457,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص262",
     "text": "فى جوانبها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "جوانبها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -492,7 +528,7 @@
   "locations": [
    "67:16:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -500,6 +536,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص262",
     "text": "كما يمور السحاب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص385",
+    "text": "تتكفأ .",
     "voice": "own",
     "verified": "auto"
    },
@@ -600,7 +643,7 @@
   "locations": [
    "67:19:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -610,6 +653,21 @@
     "text": "باسطات أجنحتهن ويقبضن فيضربن بأجنحتهن..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص386",
+    "text": "باسطات أجنحتهنّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص386",
+    "text": "يضربن بأجنحتهنّ .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَيَقۡبِضۡنَۚ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -724,14 +782,13 @@
   ]
  },
  {
-  "id": "67-27-2",
-  "lafz": "رَأَوۡهُ زُلۡفَةࣰ",
-  "root": "ر-أ-ي",
+  "id": "67-27-3",
+  "lafz": "زُلۡفَةࣰ",
+  "root": "ز-ل-ف",
   "locations": [
-   "67:27:2",
    "67:27:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -743,9 +800,25 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص386",
+    "text": "قريبة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص475–476",
     "text": "أي قريبا منهم. يقول: لما رأوا ما وعدهم الله قريبا منهم؛ {سيئت} وجوههم، {وقيل} لهم: {هذا الذي كنتم به تدعون} أي تدعون. وهو \"تفتعلون\" من الدعاء. يقال: دعوت وادعيت؛ كما يقال: خبرت واختبرت، ودخرت وادخرت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص382",
+    "text": "الزلفة: المنزلة والحظوة، وقوله تعالى: فلما رأوه زلفة [الملك/ 27]، قيل: معناه: لما رأوا زلفة المؤمنين وقد حرموها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -780,7 +853,7 @@
   "locations": [
    "67:30:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -796,6 +869,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص386",
+    "text": "أي غائرا ويقال للإثنين والجميع كما يقال للواحد مياه غورا .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -830,10 +910,17 @@
    "67:30:9",
    "67:30:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص386",
+    "text": "جار ظاهر .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص476–477",

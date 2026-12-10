@@ -6,10 +6,17 @@
   "locations": [
    "42:5:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص334",
+    "text": "يتشقّقن .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص391",
@@ -158,7 +165,7 @@
   "locations": [
    "42:11:12"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -166,6 +173,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص199",
     "text": "يخلقكم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص334",
+    "text": "يخلقكم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -669,7 +683,7 @@
   "locations": [
    "42:21:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -677,6 +691,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص200",
     "text": "ابتدعوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص334",
+    "text": "ابتدعوا لهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1001,7 +1022,7 @@
   "locations": [
    "42:32:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1012,6 +1033,21 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَمِنۡ ءَايَٰتِهِ ٱلۡجَوَارِ فِي ٱلۡبَحۡرِ كَٱلۡأَعۡلَٰمِ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص334",
+    "text": "السفن",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡجَوَارِ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص335",
+    "text": "الجبال .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1067,7 +1103,7 @@
   "locations": [
    "42:33:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1085,6 +1121,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «إِن يَشَأۡ يُسۡكِنِ ٱلرِّيحَ فَيَظۡلَلۡنَ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص335",
+    "text": "سواكن .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1125,7 +1168,7 @@
   "locations": [
    "42:34:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1133,6 +1176,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص200–201",
     "text": "يهلكهن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص335",
+    "text": "يهلكهنّ .",
     "voice": "own",
     "verified": "auto"
    },

@@ -6,7 +6,7 @@
   "locations": [
    "77:1:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -24,6 +24,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «عُرۡفࣰا»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص410",
+    "text": "قالوا الرياح وقالوا الرسل ترسل بالمعروف .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -52,13 +59,12 @@
  },
  {
   "id": "77-2-1",
-  "lafz": "فَٱلۡعَٰصِفَٰتِ عَصۡفࣰا",
+  "lafz": "فَٱلۡعَٰصِفَٰتِ",
   "root": "ع-ص-ف",
   "locations": [
-   "77:2:1",
-   "77:2:2"
+   "77:2:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -66,6 +72,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص281",
     "text": "الريح..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص410",
+    "text": "الريح .",
     "voice": "own",
     "verified": "auto"
    },
@@ -102,10 +115,17 @@
    "77:3:1",
    "77:3:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص410",
+    "text": "قالوا الريح وقالوا المطر .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص302",
@@ -318,10 +338,17 @@
   "locations": [
    "77:11:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص410",
+    "text": "وقّت لها وعد .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص506",
@@ -448,7 +475,7 @@
   "locations": [
    "77:25:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -456,6 +483,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص281",
     "text": "أي واعية، يقال: هذا النحى كفت، وهذا كفيت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص411",
+    "text": "أوعية . وقال بعضهم ظاهرها للأحياء وباطنها للموتى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -526,10 +560,17 @@
   "locations": [
    "77:27:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص411",
+    "text": "طوال .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص506",
@@ -567,7 +608,7 @@
   "locations": [
    "77:27:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -575,6 +616,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص281",
     "text": "عذبا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص411",
+    "text": "عذبا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -701,7 +749,7 @@
    "77:33:2",
    "77:33:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -709,6 +757,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص281",
     "text": "سود، جمل أصفر أسود..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص411",
+    "text": "سود وقالوا إبل وقالوا قلوس سفن البحر يضمّ بعضها إلى بعض .",
     "voice": "own",
     "verified": "auto"
    },

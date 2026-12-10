@@ -68,7 +68,7 @@
   "locations": [
    "63:4:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -76,6 +76,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص259",
     "text": "جماعة خشب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص382",
+    "text": "من خفّفها فواحدها خشبة مثل بدنة وبدن وقال بعضهم جمع خشباء ، وبعضهم يقول : خشب فيثقلها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -175,7 +182,7 @@
   "locations": [
    "63:7:12"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -183,6 +190,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص259",
     "text": "حتى يتفرقوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص382",
+    "text": "يتفرقوا .",
     "voice": "own",
     "verified": "auto"
    }
@@ -218,16 +232,13 @@
   ]
  },
  {
-  "id": "63-10-11",
-  "lafz": "فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ",
-  "root": "ق-و-ل",
+  "id": "63-10-14",
+  "lafz": "أَخَّرۡتَنِيٓ",
+  "root": "أ-خ-ر",
   "locations": [
-   "63:10:11",
-   "63:10:12",
-   "63:10:13",
    "63:10:14"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -235,6 +246,22 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص259",
     "text": "مجازها: هلا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص382",
+    "text": "هلّا .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص68",
+    "text": "آخر يقابل به الأول، وآخر يقابل به الواحد",
     "voice": "own",
     "verified": "auto"
    }

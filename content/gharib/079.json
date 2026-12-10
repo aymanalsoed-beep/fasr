@@ -6,7 +6,7 @@
   "locations": [
    "79:1:1"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص284",
     "text": "النجوم تنزع تطلع ثم تغيب فيه وهى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص414",
+    "text": "تنزع يعني النّجوم تطلع ثمّ تغرق أي تغيب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -64,7 +71,7 @@
    "79:2:1",
    "79:2:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -80,6 +87,13 @@
       "n": "هميان بن قحافة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص414",
+    "text": "كالحمار ينشط من بلد إلى بلد . أي يحور ، والهموم تنشط صاحبها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -106,13 +120,12 @@
  },
  {
   "id": "79-3-1",
-  "lafz": "وَٱلسَّٰبِحَٰتِ سَبۡحࣰا",
+  "lafz": "وَٱلسَّٰبِحَٰتِ",
   "root": "س-ب-ح",
   "locations": [
-   "79:3:1",
-   "79:3:2"
+   "79:3:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -120,6 +133,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص284",
     "text": "هى أيضا النجوم «والشمس والقمر كل في فلك يسبحون» (21/ 33)..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص415",
+    "text": "النجوم والشمس والقمر كل في فلك يسبحون .",
     "voice": "own",
     "verified": "auto"
    },
@@ -299,7 +319,7 @@
   "locations": [
    "79:7:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -307,6 +327,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص284",
     "text": "كل شىء بعد شىء يردفه فهو الرادفة الصيحة الثانية..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص415",
+    "text": "كلّ شيء جاء بعد شيء فهو يردفه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -392,7 +419,7 @@
   "locations": [
    "79:10:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -400,6 +427,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص284",
     "text": "من حيث [جئنا]، كما قال: رجع فلان فى حافرته من حيث جاء وعلى حافرته من حيث جاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص415",
+    "text": "قالوا : إلى الأرض وقالوا إلى الدنيا ويقال : رجع فلان في حافرته أي من حيث جاء على حافرته . وقالوا « النقد عند الحافرة » أي عند أوّل الكلام وعند أوّل المنطق والبيع .",
     "voice": "own",
     "verified": "auto"
    },
@@ -433,10 +467,17 @@
   "locations": [
    "79:11:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص415",
+    "text": "وناخرة بالية وقد يكون أن تنخر فيها الريح نخيرا بالأرض .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص513",
@@ -494,7 +535,7 @@
   "locations": [
    "79:14:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -510,6 +551,13 @@
       "n": "أمية بن أبى الصلت"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص416",
+    "text": "الفلاة ووجه الأرض .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -631,7 +679,7 @@
   "locations": [
    "79:29:1"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -639,6 +687,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص285",
     "text": "أظلم وكل أغطش لا يبصر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص416",
+    "text": "أظلم وكل أغطش لا يبصر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -687,7 +742,7 @@
    "79:29:3",
    "79:29:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -695,6 +750,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص285",
     "text": "ضوءها بالنهار..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص416",
+    "text": "ضوؤها بالنهار .",
     "voice": "own",
     "verified": "auto"
    }
@@ -753,10 +815,17 @@
   "locations": [
    "79:30:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص416",
+    "text": "بسطها . يقال دحوت ودحيت والرجل يدحو بالكرة يقذفها . و طحاها مثلها .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص335",
@@ -830,7 +899,7 @@
   "locations": [
    "79:42:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -838,6 +907,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص285–286",
     "text": "مرساها منتهاها، مرسى السفينة حيث تنتهى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص416",
+    "text": "متى قيامها إذا أرست .",
     "voice": "own",
     "verified": "auto"
    },

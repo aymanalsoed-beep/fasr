@@ -1,14 +1,12 @@
 [
  {
   "id": "76-1-2",
-  "lafz": "أَتَىٰ عَلَى ٱلۡإِنسَٰنِ",
+  "lafz": "أَتَىٰ",
   "root": "أ-ت-ي",
   "locations": [
-   "76:1:2",
-   "76:1:3",
-   "76:1:4"
+   "76:1:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -16,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص279",
     "text": "مجازها: قد أتى على الإنسان، ليس باستفهام ويحقق ذلك قول أبى بكر: ليتها كانت تمت فلم نبتل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص408",
+    "text": "قد أتى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -93,7 +98,7 @@
   "locations": [
    "76:2:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -109,6 +114,13 @@
       "n": "أبو ذؤيب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص408",
+    "text": "أخلاط واحدها مشج ومشيج .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -256,10 +268,17 @@
   "locations": [
    "76:10:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص408",
+    "text": "العبوس المقبّض ما بين العينين . والقمطرير والعصيب أشدّ ما يكون من الأيام وأطوله في البلاء .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص502",
@@ -609,7 +628,7 @@
   "locations": [
    "76:28:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -617,6 +636,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص280",
     "text": "شدة الخلق، يقال للفرس: شديد الأسر شديد الخلق وكل شىء شددته من قتب أو من غبيط فهو مأسور..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص409",
+    "text": "شدّة الخلق ، يقال للفرس إذا كان شديد الخلق شديد الأسر ، وكلّ شيء شددته من قتب أو خيط فهو مأسور . والترس مأسورة بالعقب .",
     "voice": "own",
     "verified": "auto"
    },

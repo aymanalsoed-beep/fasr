@@ -6,7 +6,7 @@
   "locations": [
    "81:1:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص287",
     "text": "مثل تكوير العمامة، تلف فتمحى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص419",
+    "text": "مثل تكوير العمامة ، تلفّ فتمحى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -56,10 +63,17 @@
   "locations": [
    "81:2:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص419",
+    "text": "تساقطت وانصبّت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص516",
@@ -106,10 +120,17 @@
   "locations": [
    "81:4:2"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص419",
+    "text": "تخلت أي تخلى منها أهلها فلم تحلب ولم تضرر واحدها عشراء .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص516",
@@ -222,7 +243,7 @@
   "locations": [
    "81:8:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -238,6 +259,21 @@
       "n": "الفرزدق"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص420",
+    "text": "كانوا في الجاهليّة إذا ولدت لهم البنت دفنوها حيّة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص420",
+    "text": "قالوا طلبت ممّن وأدها وقالوا يجوز أن يكون من السؤال .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سُئِلَتۡ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -298,10 +334,17 @@
   "locations": [
    "81:11:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص420",
+    "text": "وقشطت واحد .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص516–517",
@@ -339,10 +382,17 @@
   "locations": [
    "81:12:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص420",
+    "text": "أوقدت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص278",
@@ -375,7 +425,7 @@
   "locations": [
    "81:13:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -383,6 +433,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص287",
     "text": "أدنيت..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص420",
+    "text": "وقرّبت ، يقال تزلّفوا تقرّبوا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -448,10 +505,17 @@
   "locations": [
    "81:15:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص421",
+    "text": "واحدها كانس وخانس . النجوم : يقال كنس وخنس إذا اختفى يخنس بالنهار ويظهر بالّليل . وقال بعضهم هي بقر الوحش .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص213",
@@ -489,10 +553,17 @@
   "locations": [
    "81:17:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص421",
+    "text": "قال بعضهم إذا أقبلت ظلماؤه وقال آخرون إذا ولّى . ألا تراه قال والصبح إذا تنفس .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص517",
@@ -592,10 +663,17 @@
   "locations": [
    "81:24:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص421",
+    "text": "بمتّهم وضنين بخيل .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص517–518",

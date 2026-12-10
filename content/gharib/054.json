@@ -36,7 +36,7 @@
   "locations": [
    "54:2:7"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -44,6 +44,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص240",
     "text": "شديد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص362",
+    "text": "ذاهب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -254,10 +261,17 @@
   "locations": [
    "54:8:1"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص362",
+    "text": "الإهطاع أن يديم النظر فلا يطرف .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج4/ص253",
@@ -412,7 +426,7 @@
   "locations": [
    "54:13:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -420,6 +434,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص240",
     "text": "الدسر المسامير والخرز واحدها دسار، ي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص362",
+    "text": "واحدها دسير ودسار وهي المسامير .",
     "voice": "own",
     "verified": "auto"
    },
@@ -694,7 +715,7 @@
    "54:19:8",
    "54:19:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -702,6 +723,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص240–241",
     "text": "شديد قد استمر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص362",
+    "text": "قال بعضهم ذاهب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -772,7 +800,7 @@
   "locations": [
    "54:20:6"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -780,6 +808,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص241",
     "text": "أسافل نخل منقلع من أصله، يقال: هى النخل وهو النخل فمجازها هاهنا: لغة من ذكر وفى آية أخرى «أعجاز نخل خاوية» (69/ 7) فى لغة من أنث.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص363",
+    "text": "أسافل نخل منقلع .",
     "voice": "own",
     "verified": "auto"
    },
@@ -903,10 +938,17 @@
   "locations": [
    "54:25:9"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص363",
+    "text": "المرح .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص306",
@@ -1134,10 +1176,17 @@
   "locations": [
    "54:31:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص363",
+    "text": "الهشيم ما يبس من الشجر أجمع والمحتظر صاحب الحظيرة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص434",
@@ -1431,10 +1480,17 @@
   "locations": [
    "54:47:5"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص363",
+    "text": "يقال ناقة مسعورة كأنّها مجنونة من نشاطها .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص306",
@@ -1520,7 +1576,7 @@
   "locations": [
    "54:53:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1528,6 +1584,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص241",
     "text": "أي مفتعل مكتوب، مجازها مجاز مسطور..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص363",
+    "text": "مكتوب .",
     "voice": "own",
     "verified": "auto"
    },

@@ -6,7 +6,7 @@
   "locations": [
    "49:1:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -17,6 +17,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص347",
+    "text": "العرب تقول فلان يقدم بين يدي أبيه أي يعجّل بالأمر والنهي دونه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -146,16 +153,13 @@
   ]
  },
  {
-  "id": "49-4-3",
-  "lafz": "يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ",
-  "root": "ن-د-ي",
+  "id": "49-4-6",
+  "lafz": "ٱلۡحُجُرَٰتِ",
+  "root": "ح-ج-ر",
   "locations": [
-   "49:4:3",
-   "49:4:4",
-   "49:4:5",
    "49:4:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -174,6 +178,13 @@
     ]
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص347",
+    "text": "واحدها حجرة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص415",
     "text": "واحدها: \"حجرة\"؛ مثل ظلمة وظلمات.",
@@ -185,6 +196,15 @@
       "n": "غير منسوب"
      }
     ]
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص220",
+    "text": "الحجر: الجوهر الصلب المعروف",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -252,7 +272,7 @@
   "locations": [
    "49:9:17"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -260,6 +280,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص219",
     "text": "ترجع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص347",
+    "text": "ترجع",
     "voice": "own",
     "verified": "auto"
    },
@@ -471,14 +498,13 @@
   ]
  },
  {
-  "id": "49-11-27",
-  "lafz": "تَنَابَزُواْ بِٱلۡأَلۡقَٰبِۖ",
-  "root": "ن-ب-ز",
+  "id": "49-11-28",
+  "lafz": "بِٱلۡأَلۡقَٰبِۖ",
+  "root": "ل-ق-ب",
   "locations": [
-   "49:11:27",
    "49:11:28"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -486,6 +512,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص220",
     "text": "والأنباز واحد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص347",
+    "text": "والأنباز واحد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -508,7 +541,8 @@
     "loc": "ج4/ص137",
     "text": "أي: لا تداعوا به.",
     "voice": "own",
-    "verified": "auto"
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَنَابَزُواْ»."
    },
    {
     "book": "ibn_haim_tibyan",
@@ -521,8 +555,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص788",
-    "text": "النبز: التلقيب.",
+    "loc": "ص744",
+    "text": "اللقب: اسم يسمى به الإنسان سوى اسمه الأول",
     "voice": "own",
     "verified": "auto"
    }
@@ -601,13 +635,12 @@
  },
  {
   "id": "49-13-9",
-  "lafz": "شُعُوبࣰا وَقَبَآئِلَ",
+  "lafz": "شُعُوبࣰا",
   "root": "ش-ع-ب",
   "locations": [
-   "49:13:9",
-   "49:13:10"
+   "49:13:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -627,6 +660,13 @@
       "n": "الكميت بن زيد الأسدى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص347",
+    "text": "واحدهم شعب",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -710,7 +750,7 @@
   "locations": [
    "49:14:20"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -730,6 +770,13 @@
       "n": "الحطيئة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص348",
+    "text": "ولا يلتكم : بمعنى واحد . من قرأ يلتكم فهي لات يليت . أي ينقصكم أعمالكم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

@@ -42,8 +42,17 @@ def seq_recs():
             sh=poetry(B.t[r['gloss_off']:ge]+'\n'+ex) if r['book']!='ibn_haim_tibyan' or True else []
             out.append(dict(book=r['book'],s=r['s'],a=r['a'],lemma=r['lemma'],text=txt,loc=B.loc(r['gloss_off'],r['gloss_off']+max(1,len(seg[:len(txt)+20]))),shahid=sh))
     return out
+def yazidi_recs(path=__import__('os').path.join(__import__('os').path.dirname(__file__),'yazidi.tsv')):
+    out=[]
+    for ln in open(path,encoding='utf-8'):
+        ln=ln.rstrip('\n')
+        if not ln: continue
+        pg,s,a,lem,gl=ln.split('|',4)
+        gl=re.sub(r'\s+',' ',gl).strip(' :')
+        out.append(dict(book='yazidi_gharib',s=int(s),a=int(a),lemma=lem,text=trim(gl,360),loc=f'ص{pg}',shahid=[]))
+    return out
 def main():
-    recs=seq_recs()
+    recs=seq_recs()+yazidi_recs()
     secs,rg=parse_RG(); sm=parse_SM(); sj=parse_SJ()
     for r in sm: r['text']=trim(r['text'],260)
     for r in rg:

@@ -6,7 +6,7 @@
   "locations": [
    "73:1:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "مجازها: المتزمل، أدغمت التاء فثقلت. المتزمل عند العرب: الملتف بثيابه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص399",
+    "text": "المتزمّل بثيابه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -149,7 +156,7 @@
    "73:6:2",
    "73:6:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -157,6 +164,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "ساعات الليل وهى آناء الليل ناشئة بعد ناشئة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص399",
+    "text": "القيام باللّيل . يقال نشأ من نومه أي قام .",
     "voice": "own",
     "verified": "auto"
    },
@@ -199,7 +213,7 @@
   "locations": [
    "73:6:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -207,6 +221,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "عليك أشد ركوبا وكل شىء تعمله من سير أو صلاة بالليل فهو أشد وطئا عليك ويقال: وطئنا الليل وطئا فراشا أي مهادا لأنه يفترش الليل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص399",
+    "text": "يواطئ بسمعه وقلبه ، من المواطأة ، لأن القراءة بعد هدي من اللّيل أفهم له . « وقال بعضهم أشدّ ركوبا لأنّ كلّ شيء تعمله بالليل من سير أو صلاة فهو أشدّ . ومن قرأ : أشدّ وطاء : فراشا أي مهادا . انه يفترش اللّيل » .",
     "voice": "own",
     "verified": "auto"
    },
@@ -234,7 +255,7 @@
    "73:6:7",
    "73:6:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -242,6 +263,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "أسمع قولا، إن الليل أسمع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص400",
+    "text": "أثبت قراءة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -285,7 +313,7 @@
    "73:7:5",
    "73:7:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -293,6 +321,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "منقلبا طويلا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص400",
+    "text": "متقلبا طويلا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -335,10 +370,17 @@
   "locations": [
    "73:8:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص400",
+    "text": "في العبادة . ومنه العذراء البتول لتركها الزوج وانقطاعها إلى اللّه عزّ وجلّ . وقال المفسرون وتبتل إليه تبتيلا أخلص إليه إخلاصا ومنه أيضا هي لك هبة بتّة بتلة » .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص494",
@@ -385,7 +427,7 @@
   "locations": [
    "73:12:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -393,6 +435,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "النكل القيد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص401",
+    "text": "واحدها نكل ونكل وهو القيد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -499,14 +548,13 @@
   ]
  },
  {
-  "id": "73-14-7",
-  "lafz": "كَثِيبࣰا مَّهِيلًا",
-  "root": "ك-ث-ب",
+  "id": "73-14-8",
+  "lafz": "مَّهِيلًا",
+  "root": "ه-ي-ل",
   "locations": [
-   "73:14:7",
    "73:14:8"
   ],
-  "degree": 6,
+  "degree": 7,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -514,6 +562,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص273",
     "text": "من هلته تهيله..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص401",
+    "text": "يقال هلت عليه التراب أهيله .",
     "voice": "own",
     "verified": "auto"
    },
@@ -537,7 +592,8 @@
     "loc": "ص703",
     "text": "أي: رملا متراكما، وجمعه: أكثبة، وكثب، وكثبان، والكثيبة: القليل من اللبن، والقطعة من التمر، سميت بذلك لاجتماعها، وكثب: إذا اجتمع، والكاثب: الجامع، والتكثيب: الصيد إذا أمكن من نفسه، والعرب تقول: أكثبك الصيد فارمه، وهو من الكثب، أي: القرب",
     "voice": "own",
-    "verified": "auto"
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَثِيبࣰا»."
    },
    {
     "book": "samin_umda",
@@ -562,10 +618,17 @@
   "locations": [
    "73:16:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص401",
+    "text": "شديدا « يقال كلأ مستوبل أي وخيم لا يستمرا » .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص494",
@@ -635,7 +698,7 @@
   "locations": [
    "73:18:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -643,6 +706,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص274",
     "text": "قال أبو عمرو: السماء منفطرة، ألقى الهاء لأن مجازها السقف، تقول: هذا سماء البيت وقال قوم: قد تلقى العرب من المؤنث الهاءات استغناء، يقال: مهرة ضامر وامرأة طالق والمعنى متشققة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص401",
+    "text": "متشقّقة .",
     "voice": "own",
     "verified": "auto"
    },

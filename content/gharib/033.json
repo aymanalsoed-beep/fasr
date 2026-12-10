@@ -61,10 +61,17 @@
   "locations": [
    "33:5:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص306",
+    "text": "أعدل .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص348",
@@ -230,7 +237,7 @@
    "33:10:9",
    "33:10:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -238,6 +245,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص134",
     "text": "أي حارت وطمحت وعدلت وفى آية أخرى",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص306",
+    "text": "طمحت وعدلت .",
     "voice": "own",
     "verified": "auto"
    },
@@ -344,7 +358,7 @@
   "locations": [
    "33:13:8"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -360,6 +374,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص306",
+    "text": "أي لامكان لكم تقومون فيه . والمقام الإقامة .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -437,7 +458,7 @@
   "locations": [
    "33:14:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -445,6 +466,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص135",
     "text": "أي من جوانبها ونواحيها واحدها قطر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص306",
+    "text": "من جوانبها . واحدها قطر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -602,7 +630,7 @@
    "33:19:20",
    "33:19:21"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -619,6 +647,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص306",
+    "text": "بالغوا فيكم بالكلام .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -779,7 +814,7 @@
   "locations": [
    "33:23:12"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -795,6 +830,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص307",
+    "text": "نذره والنحب أيضا النفس .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -901,7 +943,7 @@
   "locations": [
    "33:26:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -917,6 +959,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص307",
+    "text": "من حصونهم واحدها صيصة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1096,7 +1145,7 @@
    "33:33:2",
    "33:33:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1112,6 +1161,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص307",
+    "text": "من الوقار",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1215,7 +1271,7 @@
   "locations": [
    "33:37:30"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1231,6 +1287,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "والأرب واحد .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -1368,14 +1431,13 @@
   ]
  },
  {
-  "id": "33-42-2",
-  "lafz": "بُكۡرَةࣰ وَأَصِيلًا",
-  "root": "ب-ك-ر",
+  "id": "33-42-3",
+  "lafz": "وَأَصِيلًا",
+  "root": "أ-ص-ل",
   "locations": [
-   "33:42:2",
    "33:42:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1385,13 +1447,20 @@
     "text": "ما بين العصر إلى الليل..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "ما بين العصر إلى اللّيل .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص140",
-    "text": "أصل الكلمة هي البكرة التي هي أول النهار",
+    "loc": "ص78",
+    "text": "بالغدو والآصال [الأعراف/ 205] أي: العشايا",
     "voice": "own",
     "verified": "auto"
    }
@@ -1596,7 +1665,7 @@
    "33:51:2",
    "33:51:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1604,6 +1673,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص139",
     "text": "أي تؤخر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "تؤخر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1630,7 +1706,7 @@
   "locations": [
    "33:51:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1638,6 +1714,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص139",
     "text": "أي تضم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "تضم إليك .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1713,12 +1796,13 @@
  },
  {
   "id": "33-53-15",
-  "lafz": "نَٰظِرِينَ",
+  "lafz": "نَٰظِرِينَ إِنَىٰهُ",
   "root": "ن-ظ-ر",
   "locations": [
-   "33:53:15"
+   "33:53:15",
+   "33:53:16"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1735,6 +1819,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "ادراكه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1762,8 +1853,7 @@
     "loc": "ص266",
     "text": "بلوغ وقته، ويقال: أني يأنى، وآن يئين، إذا انتهى بمنزلة حان يحين.",
     "voice": "own",
-    "verified": "auto",
-    "note": "تفسيرٌ لقوله: «إِنَىٰهُ»."
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1834,10 +1924,17 @@
   "locations": [
    "33:59:11"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "الخمر واحدها جلباب .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص352",
@@ -1976,7 +2073,7 @@
   "locations": [
    "33:70:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1992,6 +2089,13 @@
       "n": "أوس بن حجر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص308",
+    "text": "قصدا .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

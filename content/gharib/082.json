@@ -6,10 +6,17 @@
   "locations": [
    "82:1:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص422",
+    "text": "انشقّت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص518",
@@ -114,7 +121,7 @@
   "locations": [
    "82:4:3"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -122,6 +129,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص288",
     "text": "أثيرت، يقول الرجل للرجل: بعثرت حوضى، جعلت أسفله أعلاه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص422",
+    "text": "أثيرت . يقال بعثرت حوضي هدمته ، جعلت أسفله أعلاه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -238,7 +252,7 @@
    "82:18:5",
    "82:18:6"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -246,6 +260,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص288–289",
     "text": "توعد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص422",
+    "text": "توعّد .",
     "voice": "own",
     "verified": "auto"
    }

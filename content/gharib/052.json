@@ -6,7 +6,7 @@
   "locations": [
    "52:1:1"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص230",
     "text": "هو الجبل فى كلام العرب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص354",
+    "text": "الجبل .",
     "voice": "own",
     "verified": "auto"
    },
@@ -50,14 +57,13 @@
   ]
  },
  {
-  "id": "52-2-1",
-  "lafz": "وَكِتَٰبࣲ مَّسۡطُورࣲ",
-  "root": "ك-ت-ب",
+  "id": "52-2-2",
+  "lafz": "مَّسۡطُورࣲ",
+  "root": "س-ط-ر",
   "locations": [
-   "52:2:1",
    "52:2:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -65,6 +71,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص230",
     "text": "أي مكتوب",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص354",
+    "text": "أي مكتوب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -86,8 +99,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص699",
-    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "loc": "ص409",
+    "text": "السطر والسطر: الصف من الكتابة",
     "voice": "own",
     "verified": "auto"
    }
@@ -100,7 +113,7 @@
   "locations": [
    "52:3:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -108,6 +121,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص230",
     "text": "أي فى ورق..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص354",
+    "text": "والورق واحد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -248,10 +268,17 @@
   "locations": [
    "52:6:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص354",
+    "text": "المملوء .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص423",
@@ -306,14 +333,13 @@
  },
  {
   "id": "52-9-2",
-  "lafz": "تَمُورُ ٱلسَّمَآءُ مَوۡرࣰا",
+  "lafz": "تَمُورُ ٱلسَّمَآءُ",
   "root": "م-و-ر",
   "locations": [
    "52:9:2",
-   "52:9:3",
-   "52:9:4"
+   "52:9:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -330,6 +356,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص354",
+    "text": "أي تتكفأ .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -436,7 +469,7 @@
   "locations": [
    "52:13:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -444,6 +477,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص231",
     "text": "أي يدفعون، يقال: دعت فى قفاه أي دفعت وفى آية أخرى «يدع اليتيم» (107/ 2) وقال بعضهم: يدع اليتيم مخففة. «دعا هذه النار» (13- 14) مختصر مخرجه: فيقال: هذه النار..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص355",
+    "text": "أي يدفعون دفعا ي",
     "voice": "own",
     "verified": "auto"
    },
@@ -859,10 +899,17 @@
    "52:30:6",
    "52:30:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص355",
+    "text": "قالوا الدهر .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص425",
@@ -951,10 +998,17 @@
   "locations": [
    "52:37:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص355",
+    "text": "الأرباب ، يقال تسيطرت عليّ أي اتخذتني خولا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص303",
@@ -975,13 +1029,12 @@
  },
  {
   "id": "52-38-3",
-  "lafz": "سُلَّمࣱ يَسۡتَمِعُونَ",
+  "lafz": "سُلَّمࣱ",
   "root": "س-ل-م",
   "locations": [
-   "52:38:3",
-   "52:38:4"
+   "52:38:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -997,6 +1050,13 @@
       "n": "الشيبانى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص356",
+    "text": "السلّم تؤنث وتذكّر ، وتجمع السلاليم والسلالم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1243,6 +1303,36 @@
     "book": "raghib_mufradat",
     "loc": "ص474",
     "text": "الصبر: الإمساك في ضيق، يقال: صبرت الدابة: حبستها بلا علف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "52-49-4",
+  "lafz": "وَإِدۡبَٰرَ ٱلنُّجُومِ",
+  "root": "د-ب-ر",
+  "locations": [
+   "52:49:4",
+   "52:49:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص356",
+    "text": "من كسر الألف جعله مصدرا ومن فتحها جمع دبر .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص306",
+    "text": "دبر الشيء: خلاف القبل، وكني بهما عن",
     "voice": "own",
     "verified": "auto"
    }

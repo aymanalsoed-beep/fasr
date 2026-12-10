@@ -164,7 +164,7 @@
    "65:3:20",
    "65:3:21"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -172,6 +172,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص260",
     "text": "منتهى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص383",
+    "text": "منتهى .",
     "voice": "own",
     "verified": "auto"
    }
@@ -271,7 +278,7 @@
   "locations": [
    "65:6:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -279,6 +286,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص260",
     "text": "من سعتكم، من الجدة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص383",
+    "text": "من طاقتكم .",
     "voice": "own",
     "verified": "auto"
    },

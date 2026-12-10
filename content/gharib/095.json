@@ -49,7 +49,7 @@
   "locations": [
    "95:2:1"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -57,6 +57,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص303",
     "text": "جبل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص438",
+    "text": "جبل .",
     "voice": "own",
     "verified": "auto"
    }
@@ -153,7 +160,7 @@
    "95:5:3",
    "95:5:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -161,6 +168,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص303",
     "text": "أي أرذل العمر وبدل حالا بعد حال..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص438",
+    "text": "إلى أرذل العمر .",
     "voice": "own",
     "verified": "auto"
    },
@@ -233,7 +247,7 @@
    "95:6:8",
    "95:6:9"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -241,6 +255,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص303",
     "text": "ليس فيه من ويجوز غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص438",
+    "text": "ليس فيه منّ ، أي غير محسوب وقالوا غير مقطوع .",
     "voice": "own",
     "verified": "auto"
    },

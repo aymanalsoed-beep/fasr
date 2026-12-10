@@ -8,7 +8,7 @@
    "34:2:4",
    "34:2:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -24,6 +24,13 @@
       "n": "طرفة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص309",
+    "text": "يدخل فيها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -144,7 +151,7 @@
   "locations": [
    "34:5:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -152,6 +159,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص142",
     "text": "أي مسابقين سعوا: كذبوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص309",
+    "text": "مشاقّين",
     "voice": "own",
     "verified": "auto"
    },
@@ -328,7 +342,7 @@
   "locations": [
    "34:10:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -344,6 +358,13 @@
       "n": "سلامة بن جندل"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص309",
+    "text": "سبّحي معه وأصله من الرجوع .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -419,7 +440,7 @@
   "locations": [
    "34:11:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -427,6 +448,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص143",
     "text": "أي دروعا واسعة طويلة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص309",
+    "text": "الدروع الواسعة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -462,7 +490,7 @@
   "locations": [
    "34:11:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -478,6 +506,13 @@
       "n": "أبو ذؤيب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص309",
+    "text": "الثقب .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -577,7 +612,7 @@
   "locations": [
    "34:12:7"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -585,6 +620,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص143–144",
     "text": "أي أجرينا وأذبنا وأسلنا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص310",
+    "text": "أذبنا له .",
     "voice": "own",
     "verified": "auto"
    },
@@ -710,7 +752,7 @@
   "locations": [
    "34:13:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -726,6 +768,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص310",
+    "text": "الجابية الحوض يجبى فيه أي يجمع فيه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -758,7 +807,7 @@
   "locations": [
    "34:13:11"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -774,6 +823,13 @@
       "n": "زهير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص310",
+    "text": "ثابتات .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -812,10 +868,17 @@
   "locations": [
    "34:14:13"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص310",
+    "text": "عصاه التي ينسأ بها الغنم . يقال نسأت الغنم إذا سقتها .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص268",
@@ -936,7 +999,7 @@
   "locations": [
    "34:16:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -956,6 +1019,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص311",
+    "text": "واحدها عرمة وهي السكر للأرض المرتفعة حتى يعلوها الماء . وهي المسنّاة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1002,7 +1072,7 @@
   "locations": [
    "34:16:11"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1010,6 +1080,21 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص147",
     "text": "والخمط كل شجرة ذى شوك والأكل هو الجنى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص311",
+    "text": "كلّ ما اجتنى .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُكُلٍ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص311",
+    "text": "كلّ شجرة ذات شوك .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1355,7 +1440,7 @@
   "locations": [
    "34:23:11"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1363,6 +1448,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص147–148",
     "text": "مجازه: نفس الفزع عن قلوبهم وطير عنها الفزع وقرأه قوم: «حتى إذا فزع عن قلوبهم» أي اذهب عن قلوبهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص311",
+    "text": "",
     "voice": "own",
     "verified": "auto"
    },
@@ -1801,15 +1893,13 @@
   ]
  },
  {
-  "id": "34-37-6",
-  "lafz": "تُقَرِّبُكُمۡ عِندَنَا زُلۡفَىٰٓ",
-  "root": "ق-ر-ب",
+  "id": "34-37-8",
+  "lafz": "زُلۡفَىٰٓ",
+  "root": "ز-ل-ف",
   "locations": [
-   "34:37:6",
-   "34:37:7",
    "34:37:8"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1822,6 +1912,13 @@
     "note": "تفسيرٌ لقوله: «وَمَآ أَمۡوَٰلُكُمۡ وَلَآ أَوۡلَٰدُكُم بِٱلَّتِي تُقَرِّبُكُمۡ عِندَنَا زُلۡفَىٰٓ»."
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص312",
+    "text": "منزلة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص357",
     "text": "أي قربى ومنزلة عندنا.",
@@ -1832,8 +1929,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص663",
-    "text": "القرب والبعد يتقابلان.",
+    "loc": "ص382",
+    "text": "الزلفة: المنزلة والحظوة، وقوله تعالى: فلما رأوه زلفة [الملك/ 27]، قيل: معناه: لما رأوا زلفة المؤمنين وقد حرموها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1939,7 +2036,7 @@
   "locations": [
    "34:45:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1947,6 +2044,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص150",
     "text": "أي عشر ما أعطيناهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص312",
+    "text": "عشره .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2215,7 +2319,7 @@
   "locations": [
    "34:52:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2223,6 +2327,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص150",
     "text": "يجعله من لم يهمزه «من نشت تنوش» وهو التناول",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص312",
+    "text": "من همز فهي من نأشته أي أخذته من بعد وقالوا هو المطلب بعد الفوت .",
     "voice": "own",
     "verified": "auto"
    },

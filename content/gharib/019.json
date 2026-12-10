@@ -108,17 +108,23 @@
   ]
  },
  {
-  "id": "19-5-2",
-  "lafz": "خِفۡتُ ٱلۡمَوَٰلِيَ",
-  "root": "خ-و-ف",
+  "id": "19-5-3",
+  "lafz": "ٱلۡمَوَٰلِيَ",
+  "root": "و-ل-ي",
   "locations": [
-   "19:5:2",
    "19:5:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص240",
+    "text": "قالوا بني العمّ والعصبة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص272",
@@ -130,8 +136,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص303",
-    "text": "الخوف: توقع مكروه عن أمارة مظنونة",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
     "voice": "own",
     "verified": "auto"
    }
@@ -144,10 +150,17 @@
   "locations": [
    "19:5:5"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص240",
+    "text": "قدّامي .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص272",
@@ -287,33 +300,47 @@
   ]
  },
  {
-  "id": "19-7-8",
-  "lafz": "نَجۡعَل لَّهُۥ مِن قَبۡلُ سَمِيࣰّا",
-  "root": "ج-ع-ل",
+  "id": "19-6-8",
+  "lafz": "رَضِيࣰّا",
+  "root": "ر-ض-و",
   "locations": [
-   "19:7:8",
-   "19:7:9",
-   "19:7:10",
-   "19:7:11",
-   "19:7:12"
+   "19:6:8"
   ],
   "degree": 1,
   "status": "draft",
   "auto": true,
   "nuqul": [
    {
-    "book": "ibn_qutayba_gharib",
-    "loc": "ص272",
-    "text": "أي لم يسم أحد قبله: يحيى فأما قوله: {هل تعلم له سميا} فإنه أراد - فيما ذكر المفسرون - شبيها. ولو أراد أنه لا يسمي الله غيره، كان وجها.",
+    "book": "yazidi_gharib",
+    "loc": "ص240",
+    "text": "مرضيّا .",
     "voice": "own",
     "verified": "auto"
    }
+  ]
+ },
+ {
+  "id": "19-7-12",
+  "lafz": "سَمِيࣰّا",
+  "root": "س-م-و",
+  "locations": [
+   "19:7:12"
   ],
-  "ishtiqaq": [
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
    {
-    "book": "raghib_mufradat",
-    "loc": "ص196",
-    "text": "جعل: لفظ عام في الأفعال كلها",
+    "book": "yazidi_gharib",
+    "loc": "ص240",
+    "text": "قالوا لم يسمّ أحد قبله يحيى .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص272",
+    "text": "أي لم يسم أحد قبله: يحيى فأما قوله: {هل تعلم له سميا} فإنه أراد - فيما ذكر المفسرون - شبيها. ولو أراد أنه لا يسمي الله غيره، كان وجها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -326,10 +353,17 @@
   "locations": [
    "19:8:14"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص240",
+    "text": "كلّ مبالغ في شرّ أو كفر فقد عتا عتيّا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص272–273",
@@ -460,7 +494,7 @@
   "locations": [
    "19:13:1"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -476,6 +510,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "رحمة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -534,10 +575,17 @@
   "locations": [
    "19:16:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "اعتزلت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص273",
@@ -577,10 +625,17 @@
   "locations": [
    "19:16:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "ممّا يلي الشرق والغربيّ ممّا يلي الغرب .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص273",
@@ -649,7 +704,7 @@
   "locations": [
    "19:22:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -665,6 +720,13 @@
       "n": "زهير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "بعيدا .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "samin_umda",
@@ -689,10 +751,17 @@
   "locations": [
    "19:23:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "أي اضطرّها وجاء بها .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص273",
@@ -730,7 +799,7 @@
   "locations": [
    "19:23:12"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -750,6 +819,13 @@
       "n": "الكميت"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص241",
+    "text": "النسي ما أغفل من شيء حقير ونسي .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -794,10 +870,17 @@
   "locations": [
    "19:24:10"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص242",
+    "text": "جدولا صغيرا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص224",
@@ -901,7 +984,7 @@
   "locations": [
    "19:26:14"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -917,6 +1000,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص242",
+    "text": "أي صمتا . يقال لكلّ ممسك عن كلام أو غيره صائم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -950,7 +1040,7 @@
   "locations": [
    "19:27:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -965,6 +1055,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص10",
     "text": "وهو ما ظهر عليه ورأيته عليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص242",
+    "text": "مصنوعا . ي",
     "voice": "own",
     "verified": "auto"
    },
@@ -1154,10 +1251,17 @@
   "locations": [
    "19:46:10"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص243",
+    "text": "لأشتمنّك ، ألا ترى أنّك تقول رميتني بكذا وكذا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص274",
@@ -1190,10 +1294,17 @@
   "locations": [
    "19:46:12"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص243",
+    "text": "أي دهرا ومنه أمليت له وأمليت للدابة في رسنه .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص274",
@@ -1224,7 +1335,7 @@
   "locations": [
    "19:47:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1232,6 +1343,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص8",
     "text": "أي متحفيا، يقال: تحفيت بفلان.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص243",
+    "text": "أي يتحفّى به .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1348,7 +1466,7 @@
   "locations": [
    "19:58:21"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1356,6 +1474,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص8",
     "text": "أي اخترنا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص243",
+    "text": "اخترنا .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1368,7 +1493,7 @@
   "locations": [
    "19:58:29"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1376,6 +1501,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص8",
     "text": "جمع باك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص243",
+    "text": "جمع باك وقد يكون مصدرا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1428,15 +1560,13 @@
   ]
  },
  {
-  "id": "19-62-2",
-  "lafz": "يَسۡمَعُونَ فِيهَا لَغۡوًا",
-  "root": "س-م-ع",
+  "id": "19-62-4",
+  "lafz": "لَغۡوًا",
+  "root": "ل-غ-و",
   "locations": [
-   "19:62:2",
-   "19:62:3",
    "19:62:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1454,18 +1584,16 @@
     ]
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص244",
+    "text": "باطلا .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص274",
     "text": "أي باطلا من الكلام.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص425",
-    "text": "السمع: قوة في الأذن به يدرك الأصوات، وفعله يقال له السمع أيضا، وقد سمع سمعا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1566,7 +1694,7 @@
   "locations": [
    "19:65:12"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1574,6 +1702,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص9",
     "text": "هل تعرف له نظيرا ومثلا، إذا كان بعد هل تاء ففيها لغتان فبعضهم يبين لام «هل» وبعضهم يخمدها فيقول: «هتعلم»، كأنها أدغمت اللام فى التاء فثقلوا التاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص244",
+    "text": "لم يسمّ أحد الرحمن غيره في التفسير . وقالوا : هل تعرف له مثلا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1629,7 +1764,7 @@
   "locations": [
    "19:68:8"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1637,6 +1772,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص9–10",
     "text": "جميع جاث، خرج مخرج فاعل والجميع فعول، غير أنهم لا يدخلون الواو فى المعتل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص244",
+    "text": "جمع جاث .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1679,6 +1821,26 @@
   ]
  },
  {
+  "id": "19-70-8",
+  "lafz": "صِلِيࣰّا",
+  "root": "ص-ل-ي",
+  "locations": [
+   "19:70:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "من صلى يصلى .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "19-73-13",
   "lafz": "خَيۡرࣱ مَّقَامࣰا",
   "root": "خ-ي-ر",
@@ -1709,14 +1871,13 @@
   ]
  },
  {
-  "id": "19-73-15",
-  "lafz": "وَأَحۡسَنُ نَدِيࣰّا",
-  "root": "ح-س-ن",
+  "id": "19-73-16",
+  "lafz": "نَدِيࣰّا",
+  "root": "ن-د-ي",
   "locations": [
-   "19:73:15",
    "19:73:16"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1738,18 +1899,16 @@
     ]
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "مجلسا والنّديّ والنادي واحد .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص275",
     "text": "أي مجلسا. يقال للمجلس: ندي ونادي. ومنه قيل: دار الندوة، للدار التي كان المشركون يجلسون فيها ويتشاورون في رسول الله صلى الله عليه وسلم.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص235",
-    "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1762,7 +1921,7 @@
   "locations": [
    "19:74:8"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1770,6 +1929,33 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص10",
     "text": "أي متاعا وهو جيد المتاع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "متاعا .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "19-74-9",
+  "lafz": "وَرِءۡيࣰا",
+  "root": "ر-أ-ي",
+  "locations": [
+   "19:74:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "منظرا .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1919,7 +2105,7 @@
   "locations": [
    "19:83:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1935,6 +2121,13 @@
       "n": "رؤبة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "أي تقوّيهم وتهيّجهم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1988,7 +2181,7 @@
   "locations": [
    "19:85:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1996,6 +2189,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص11",
     "text": "جمع وافد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "واحدهم وافد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2031,7 +2231,7 @@
   "locations": [
    "19:86:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2039,6 +2239,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص11",
     "text": "مصدر «ورد يرد».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "من وردت شيئا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2102,7 +2309,7 @@
   "locations": [
    "19:89:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2118,6 +2325,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص245",
+    "text": "شديدا عظيما . يقال هذا أمر إدّ أي عظيم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -2142,7 +2356,7 @@
   "locations": [
    "19:90:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2150,6 +2364,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص12",
     "text": "أي يتشققن كما يتفطر الزجاجة والحجر ويقال: فطر نابه إذا شق نابه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص246",
+    "text": "يتشقّقن .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2192,7 +2413,7 @@
   "locations": [
    "19:90:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2200,6 +2421,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص12",
     "text": "مصدر «هددت، أي سقطت فجاء مصدره صفة للجبال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص246",
+    "text": "سقوطا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2408,7 +2636,7 @@
   "locations": [
    "19:98:14"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2424,6 +2652,13 @@
       "n": "لبيد"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص246",
+    "text": "الذي لا تفهمه من الأصوات والحركة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",

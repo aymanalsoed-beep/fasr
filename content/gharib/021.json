@@ -98,7 +98,7 @@
    "21:5:3",
    "21:5:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -106,6 +106,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص35",
     "text": "واحدها ضغث وهو ما لم يكن له تأويل ولا تفسير",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص257",
+    "text": "واحدها ضغث وهو ما لم يكن له تأويل .",
     "voice": "own",
     "verified": "auto"
    }
@@ -248,7 +255,7 @@
   "locations": [
    "21:11:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -256,6 +263,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص35",
     "text": "أهلكنا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص257",
+    "text": "أهلكنا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -326,7 +340,7 @@
   "locations": [
    "21:12:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -342,6 +356,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص257",
+    "text": "يعدون",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -419,7 +440,7 @@
    "21:15:7",
    "21:15:8"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -427,6 +448,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص36",
     "text": "مجاز الخامد مجاز الهامد كما يقال للنار إذا طفئت: خمدت النار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص257",
+    "text": "مستأصلين",
     "voice": "own",
     "verified": "auto"
    },
@@ -643,7 +671,7 @@
   "locations": [
    "21:19:13"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -651,6 +679,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص36",
     "text": "أي لا يفترون ولا يعيون ولا يملون، وي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص258",
+    "text": "لا يعيون ولا يملّون",
     "voice": "own",
     "verified": "auto"
    },
@@ -962,7 +997,7 @@
   "locations": [
    "21:30:9"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -983,6 +1018,21 @@
       "n": "الراعي"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص258",
+    "text": "مسدودا والأنثى فيه والذكر والجميع سواء",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص258",
+    "text": "فتق اللّه السّماء بالمطر والأرض بالنبات .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَفَتَقۡنَٰهُمَاۖ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1067,10 +1117,17 @@
   "locations": [
    "21:31:10"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص258",
+    "text": "المسالك واحدها فجّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص232",
@@ -1191,16 +1248,13 @@
   ]
  },
  {
-  "id": "21-37-1",
-  "lafz": "خُلِقَ ٱلۡإِنسَٰنُ مِنۡ عَجَلࣲۚ",
-  "root": "خ-ل-ق",
+  "id": "21-37-4",
+  "lafz": "عَجَلࣲۚ",
+  "root": "ع-ج-ل",
   "locations": [
-   "21:37:1",
-   "21:37:2",
-   "21:37:3",
    "21:37:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1218,6 +1272,13 @@
     ]
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص258",
+    "text": "روي عن ابن عبّاس أنّه قال : العجل : الطين .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص286",
     "text": "أي خلقت العجلة في الإنسان، وهذا من المقدم والمؤخر، وقد بينت ذلك في كتاب \"المشكل\".",
@@ -1228,8 +1289,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص296",
-    "text": "الخلق أصله: التقدير المستقيم",
+    "loc": "ص548",
+    "text": "العجلة: طلب الشيء وتحريه قبل أوانه، وهو من مقتضى الشهوة، فلذلك صارت مذمومة في عامة القرآن حتى قيل: «العجلة من الشيطان».",
     "voice": "own",
     "verified": "auto"
    }
@@ -1278,7 +1339,7 @@
   "locations": [
    "21:42:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1294,6 +1355,13 @@
       "n": "ابن هرمة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص259",
+    "text": "يحفظكم ويحرسكم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "sijistani_nuzha",
@@ -1504,7 +1572,7 @@
    "21:47:12",
    "21:47:13"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1512,6 +1580,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص40",
     "text": "مجازه وزن حبة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص259",
+    "text": "وزن حبّة .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1651,7 +1726,7 @@
   "locations": [
    "21:58:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1667,6 +1742,13 @@
       "n": "جرير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص259",
+    "text": "أي استأصلهم . وي",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1736,7 +1818,7 @@
   "locations": [
    "21:61:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1744,6 +1826,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص40",
     "text": "أي أظهروه تقول العرب، إذا أظهر الأمر وشهر، كان ذلك على أعين الناس. أي بأعين الناس، ويقول بعضهم جاؤوا به على رؤوس الخلق..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص259",
+    "text": "أي أظهروه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1897,7 +1986,7 @@
   "locations": [
    "21:72:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1905,6 +1994,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص40",
     "text": "أي غنيمة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص259",
+    "text": "غنيمة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1979,15 +2075,12 @@
  },
  {
   "id": "21-78-8",
-  "lafz": "نَفَشَتۡ فِيهِ غَنَمُ ٱلۡقَوۡمِ",
+  "lafz": "نَفَشَتۡ",
   "root": "ن-ف-ش",
   "locations": [
-   "21:78:8",
-   "21:78:9",
-   "21:78:10",
-   "21:78:11"
+   "21:78:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1995,6 +2088,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص41",
     "text": "النفش أن تدخل فى زرع ليلا فتأكله وقالت: نفشت فى جدادى، الجداد من نسج الثوب تعنى الغنم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص260",
+    "text": "النفش أن تدخل باللّيل في زرع أو غيره فتأكله وهي نافشة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2428,14 +2528,13 @@
  },
  {
   "id": "21-93-1",
-  "lafz": "وَتَقَطَّعُوٓاْ أَمۡرَهُم بَيۡنَهُمۡۖ",
+  "lafz": "وَتَقَطَّعُوٓاْ أَمۡرَهُم",
   "root": "ق-ط-ع",
   "locations": [
    "21:93:1",
-   "21:93:2",
-   "21:93:3"
+   "21:93:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2443,6 +2542,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص42",
     "text": "مجازه واختلفوا وتفرقوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص260",
+    "text": "إذا اختلفوا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2649,10 +2755,17 @@
   "locations": [
    "21:96:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص260",
+    "text": "الحدب بلغة أهل الحجاز القبر وهو الجدث أيضا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص288",
@@ -2683,7 +2796,7 @@
   "locations": [
    "21:96:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2699,6 +2812,13 @@
       "n": "الجعدى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص260",
+    "text": "يخرجون والنسلان والنسول مشي سريع في استخفاء مثل نسلان الذئب .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -2813,7 +2933,7 @@
   "locations": [
    "21:98:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2821,6 +2941,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص42",
     "text": "كل شىء ألقيته فى نار فقد حصبتها، ويقال: حصب فى الأرض أي ذهب فيها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص260",
+    "text": "كلّما ألقيته في نار فقد حصبتها به ، من حطب أو غيره",
     "voice": "own",
     "verified": "auto"
    },
@@ -2889,10 +3016,17 @@
   "locations": [
    "21:102:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص261",
+    "text": "الحسّ والحسيس وهو الصوت الخفي .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص235",
@@ -3159,10 +3293,17 @@
    "21:109:5",
    "21:109:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص261",
+    "text": "إذا أنذرته وأعلمته فأنت وهو سواء .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص289–290",

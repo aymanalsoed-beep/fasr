@@ -63,7 +63,7 @@
    "66:4:6",
    "66:4:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -71,6 +71,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص261",
     "text": "قد عدلت ومالت «والملائكة بعد ذلك ظهير» العرب قد تجعل فعل الجميع على لفظ الواحد",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص384",
+    "text": "عدلت ومالت .",
     "voice": "own",
     "verified": "auto"
    },
@@ -163,6 +170,36 @@
   ]
  },
  {
+  "id": "66-4-18",
+  "lafz": "وَٱلۡمَلَٰٓئِكَةُ بَعۡدَ",
+  "root": "م-ل-ك",
+  "locations": [
+   "66:4:18",
+   "66:4:19"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص384",
+    "text": "الظهير العون .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص774",
+    "text": "الملك: هو المتصرف بالأمر والنهي في الجمهور",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "66-4-21",
   "lafz": "ظَهِيرٌ",
   "root": "ظ-ه-ر",
@@ -234,7 +271,7 @@
   "locations": [
    "66:5:15"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -242,6 +279,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص261",
     "text": "صائمات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص384",
+    "text": "صائمات .",
     "voice": "own",
     "verified": "auto"
    },
@@ -413,15 +457,13 @@
   ]
  },
  {
-  "id": "66-12-15",
-  "lafz": "وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ",
-  "root": "ك-و-ن",
+  "id": "66-12-17",
+  "lafz": "ٱلۡقَٰنِتِينَ",
+  "root": "ق-ن-ت",
   "locations": [
-   "66:12:15",
-   "66:12:16",
    "66:12:17"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -433,9 +475,25 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص384",
+    "text": "المطيعين .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص473–474",
     "text": "المطيعين لله عز وجل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "القنوت: لزوم الطاعة مع الخضوع",
     "voice": "own",
     "verified": "auto"
    }
