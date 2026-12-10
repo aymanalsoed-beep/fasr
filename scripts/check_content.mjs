@@ -24,6 +24,14 @@ for (const [f, l] of readDir('content/lexicon')) {
   if (l.word && !quran.words[l.word]) errors.push(`${f}: الكلمة ${l.word} غير موجودة`);
   for (const e of l.entries ?? []) if (!books[e.book]) errors.push(`${f}: الكتاب «${e.book}» غير معرّف في books.json`);
 }
+const qroots = new Set(Object.values(quran.words).map((w) => w.root).filter(Boolean));
+for (const [f, m] of readDir('content/mawad')) {
+  if (!qroots.has(m.root)) errors.push(`${f}: الجذر «${m.root}» ليس من جذور القرآن`);
+  for (const [b, items] of Object.entries(m.books ?? {})) {
+    if (!books[b]) errors.push(`${f}: الكتاب «${b}» غير معرّف في books.json`);
+    for (const it of items) if (!it.loc || !it.paras?.length) errors.push(`${f}: مادة ${b} بلا موضع أو نص`);
+  }
+}
 for (const [f, s] of readDir('content/irab')) {
   for (const a of s.ayat ?? []) {
     if (!quran.ayat[a.id]) errors.push(`${f}: الآية ${a.id} غير موجودة`);

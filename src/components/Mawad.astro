@@ -1,0 +1,26 @@
+---
+// المادة كاملة في معجم واحد: فقراتها كما في النسخة الرقمية، والشعر (الشطران بينهما «...») بيتًا.
+import { bookLabel, ar, url, books } from '../lib/data';
+import type { Madda } from '../lib/data';
+interface Props { book: string; items: Madda[]; open?: boolean }
+const { book, items, open } = Astro.props;
+const b = bookLabel(book);
+const locs = items.map((m) => m.loc);
+const chars = items.reduce((n, m) => n + m.paras.reduce((k, p) => k + p.length, 0), 0);
+const words = Math.round(chars / 5.5);
+const split = (p: string) => p.replace(/^\(|\)$/g, '').split(/\s*\.\.\.\s*/);
+---
+<details class="card madda" open={open}>
+  <summary>
+    <h3>{books[book] ? <a href={url.book(book)}>{b.title}</a> : b.title}</h3>
+    <span class="meta">{b.author}{b.death ? ` (ت ${ar(b.death)}هـ)` : ''} · {ar(locs.join('، '))} · نحو {ar(words)} كلمة</span>
+  </summary>
+  {items.map((m, i) => (
+    <div class="madda-part">
+      {items.length > 1 && <p class="meta">الموضع {ar(i + 1)}: {ar(m.loc)}</p>}
+      {m.paras.map((p) => p.includes('...') && p.length < 160
+        ? <div class="bayt">{split(p).map((h) => <span>{h}</span>)}</div>
+        : <p class="naql-text">{p}</p>)}
+    </div>
+  ))}
+</details>

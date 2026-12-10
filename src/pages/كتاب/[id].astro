@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
-import { books, gharib, lexicon, wordById, url, ar, rootDisplay } from '../../lib/data';
+import { books, gharib, lexicon, wordById, url, ar, rootDisplay, mawadByBook } from '../../lib/data';
 export function getStaticPaths() {
   return Object.keys(books).map((id) => ({ params: { id } }));
 }
@@ -9,6 +9,7 @@ const id = Astro.params.id!;
 const b = books[id];
 const ARR: Record<string, string> = { surah: 'على السور', alpha: 'على حروف اللفظ', root: 'على الجذور' };
 const fromGharib = gharib.flatMap((g) => g.nuqul.filter((n) => n.book === id).map((n) => ({ g, n })));
+const mawadHere = (mawadByBook().get(id) ?? []).sort((a, c) => a.localeCompare(c, 'ar'));
 const fromLex = lexicon.flatMap((l) => l.entries.filter((e) => e.book === id).map((e) => ({ l, e })));
 ---
 <Base title={b.title} section="library">
@@ -30,4 +31,11 @@ const fromLex = lexicon.flatMap((l) => l.entries.filter((e) => e.book === id).ma
       {fromLex.map(({ l, e }) => <li>مادة <a href={url.root(l.root)}>{rootDisplay(l.root)}</a> <span class="meta">{ar(e.loc)}</span></li>)}
     </ul>
   </section>
+  {mawadHere.length > 0 && (
+    <section class="card">
+      <h2>مواده في صفحات الجذور</h2>
+      <p class="meta">نص المادة كاملًا في {ar(mawadHere.length)} جذرًا من جذور القرآن.</p>
+      <div class="tags">{mawadHere.map((r) => <a class="tag muted" href={url.root(r) + '#mawad'}>{rootDisplay(r)}</a>)}</div>
+    </section>
+  )}
 </Base>

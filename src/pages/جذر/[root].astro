@@ -2,13 +2,15 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Naql from '../../components/Naql.astro';
-import { roots, wordsByRoot, lexiconByRoot, surahByNum, deathOf, url, ar, rootDisplay, counted, TIMES, FORMS } from '../../lib/data';
+import Mawad from '../../components/Mawad.astro';
+import { roots, wordsByRoot, lexiconByRoot, surahByNum, deathOf, url, ar, rootDisplay, counted, TIMES, FORMS, mawadFor } from '../../lib/data';
 export function getStaticPaths() {
   return roots.map((r) => ({ params: { root: r } }));
 }
 const root = Astro.params.root!;
 const list = wordsByRoot.get(root)!;
 const lex = lexiconByRoot.get(root);
+const mawad = mawadFor(root);
 // الصيغ: تجميع الكلمات بلفظها المجرد
 const forms = new Map<string, typeof list>();
 for (const w of list) {
@@ -40,8 +42,16 @@ const entries = lex ? [...lex.entries].sort((a, b) => (a.book === 'ibn_faris_maq
             ))}
             {lex.editor_note && <p class="notice" style="margin-top:var(--space-3)"><b>لفتة:</b> {lex.editor_note}</p>}
           </>
-        ) : <p class="card-empty">تُعرض هنا نصوص العين، والصحاح، والمقاييس، والمفردات، ولسان العرب، وغيرها، مرتبة زمنيًا.</p>}
+        ) : <p class="card-empty">لم تُختر بعد من المعاجم نقول محررة لهذا الجذر؛ ونص المادة كاملًا في كل معجم أدناه.</p>}
       </details>
+
+      {mawad.length > 0 && (
+        <section id="mawad" style="margin-top:var(--space-6)">
+          <h2 style="margin-bottom:var(--space-1)">المادة في المعاجم وكتب الاشتقاق</h2>
+          <p class="meta" style="margin-bottom:var(--space-3)">نص المادة كاملًا في {mawad.length === 1 ? 'كتاب واحد' : mawad.length === 2 ? 'كتابين' : `${ar(mawad.length)} ${mawad.length > 10 ? 'كتابًا' : 'كتب'}`}، المقاييس أولًا ثم بوفيات المؤلفين. منقول من النسخة الرقمية للطبعة نفسها بأجزائها وصفحاتها، بلا ضبط بالشكل، ولم يُقابَل كله بالمطبوع.</p>
+          {mawad.map(([book, items], i) => <Mawad book={book} items={items} open={i === 0} />)}
+        </section>
+      )}
     </div>
     <aside class="side">
       <div class="card">
