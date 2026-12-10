@@ -2,6 +2,8 @@
 // التفسير بالمأثور: آثار النبي ﷺ والصحابة والتابعين وأتباعهم في الآية، من «موسوعة التفسير المأثور».
 // تُحمَّل على جهة العميل من /data/athar/<سورة>/<أول آية في المقطع>.json
 import index from '../data/athar-index.json';
+import durrIndex from '../data/durr-index.json';
+import Durr from './Durr.astro';
 import { url, ar } from '../lib/data';
 interface Props { s: number; a: number }
 const { s, a } = Astro.props;
@@ -10,10 +12,16 @@ const groups = spans.filter(([x, y]) => (x <= a && a <= y) || (x === 0 && a === 
 const files = groups.map(([x]) => `${url.home()}data/athar/${s}/${x}.json`);
 const total = groups.reduce((t, g) => t + g[2], 0);
 const span = groups.find(([x]) => x > 0);
+const dg = ((durrIndex as Record<string, number[][]>)[String(s)] ?? []).find(([x, y]) => x <= a && a <= y);
+const durrN = dg ? dg[2] : 0;
 ---
-<div class="athar" id="athar" data-files={JSON.stringify(files)} data-a={a}>
+<div class="athar-src" role="tablist" aria-label="مصدر المأثور" data-default={!total && durrN ? 'durr' : 'mawsua'}>
+  <button type="button" role="tab" data-src="mawsua" aria-selected="true">موسوعة التفسير المأثور <span class="meta">{ar(total)}</span></button>
+  <button type="button" role="tab" data-src="durr" aria-selected="false">الدر المنثور للسيوطي <span class="meta">{ar(durrN)}</span></button>
+</div>
+<div data-src-panel="durr" hidden><Durr s={s} a={a} /></div>
+<div class="athar" id="athar" data-src-panel="mawsua" data-files={JSON.stringify(files)} data-a={a}>
   <div class="athar-head">
-    <h3 style="margin:0">التفسير بالمأثور</h3>
     <span class="meta">{total ? `${ar(total)} أثرًا` : 'لا آثار مُدخلة لهذه الآية'}{span && span[0] !== span[1] ? ` · للآيات ${ar(span[0])}–${ar(span[1])} مجتمعة` : ''} · من «موسوعة التفسير المأثور» (معهد الإمام الشاطبي)</span>
   </div>
   {total > 0 && (
@@ -24,6 +32,7 @@ const span = groups.find(([x]) => x > 0);
           <button type="button" data-view="sayer" aria-pressed="true">بحسب القائل</button>
           <button type="button" data-view="order" aria-pressed="false">بترتيب الموسوعة</button>
         </div>
+        <div class="athar-open"><button type="button" data-act="open" aria-pressed="false">افتح الآثار كلها</button></div>
       </div>
       <div class="athar-body"><p class="card-empty">جارٍ التحميل…</p></div>
     </>
@@ -31,11 +40,19 @@ const span = groups.find(([x]) => x > 0);
 </div>
 
 <style is:global>
+  .athar-src { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
+  .athar-src button { font: inherit; font-size: 16px; min-height: 38px; padding: 0 var(--space-4); border-radius: var(--radius-sm); border: 1px solid var(--line); background: transparent; color: var(--ink-muted); cursor: pointer; }
+  .athar-src button[aria-selected="true"] { border-color: var(--accent-text); color: var(--accent-text); font-weight: 700; background: var(--surface-sunk); }
+  .athar-x.fold { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; white-space: normal; }
+  .unfold .athar-x.fold { display: block; -webkit-line-clamp: unset; white-space: pre-line; }
+  .unfold button[data-unfold] { display: none; }
+  .athar .athar-more, .durr .athar-more { font: inherit; font-size: 14px; min-height: 0; border-radius: 0; background: none; border: 0; padding: 2px 0; color: var(--accent-text); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  .durr .athar-bar, .athar-bar { align-items: center; }
   .athar-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2) var(--space-4); }
   .athar-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); margin: var(--space-3) 0; padding-bottom: var(--space-3); border-bottom: 1px solid var(--line); }
   .athar-tabs, .athar-view { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-  .athar button { font: inherit; font-size: 15px; min-height: 36px; padding: 0 var(--space-3); border-radius: var(--radius-pill); border: 1px solid var(--line); background: transparent; color: var(--ink-muted); cursor: pointer; }
-  .athar button[aria-pressed="true"], .athar button[aria-selected="true"] { border-color: var(--accent-text); color: var(--accent-text); font-weight: 700; }
+  .athar button, .durr button { font: inherit; font-size: 15px; min-height: 36px; padding: 0 var(--space-3); border-radius: var(--radius-pill); border: 1px solid var(--line); background: transparent; color: var(--ink-muted); cursor: pointer; }
+  .athar button[aria-pressed="true"], .athar button[aria-selected="true"], .durr button[aria-pressed="true"] { border-color: var(--accent-text); color: var(--accent-text); font-weight: 700; }
   .athar-gen { margin: var(--space-6) 0 var(--space-2); font-size: 20px; display: flex; gap: var(--space-2); align-items: baseline; }
   .athar-gen:first-child { margin-top: 0; }
   .athar-sayer { border-inline-start: 3px solid var(--line); padding-inline-start: var(--space-4); margin: var(--space-3) 0 var(--space-4); }
@@ -50,22 +67,34 @@ const span = groups.find(([x]) => x > 0);
   .athar-fn summary { cursor: pointer; color: var(--accent-text); font-size: 14px; }
   .athar-grade { font-size: 15px; margin: var(--space-1) 0 0; }
   .athar-grade b { color: var(--ink); }
+  .athar-grade.one { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .unfold .athar-grade.one { white-space: normal; }
   .athar-note { border: 1px solid var(--accent-text); border-radius: var(--radius-sm); padding: var(--space-3) var(--space-4); margin: var(--space-3) 0; font-size: 16px; line-height: 1.9; white-space: pre-line; }
   .athar-note > p:first-child { margin-top: 0; font-weight: 700; color: var(--accent-text); }
 </style>
 
 <script>
+  import { ar, esc, quran, foldify, groupBySayer } from '../lib/athar-ui';
   const root = document.getElementById('athar');
   if (root && root.querySelector('.athar-body')) init(root);
 
-  const AR = '٠١٢٣٤٥٦٧٨٩';
-  function ar(x: unknown) { return String(x).replace(/\d/g, (d) => AR[+d]); }
-  function esc(x: unknown) { return String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' } as Record<string, string>)[c]); }
-  function quran(x: string) { return esc(x).replace(/﴿[^﴾]*﴾/g, (m) => `<span class="q">${m}</span>`); }
+  // التبديل بين المصدرين: الموسوعة والدر المنثور (?src=durr أو آخر اختيار للقارئ)
+  const srcTabs = [...document.querySelectorAll<HTMLButtonElement>('.athar-src [data-src]')];
+  const showSrc = (id: string) => {
+    for (const t of srcTabs) t.setAttribute('aria-selected', String(t.dataset.src === id));
+    for (const p of document.querySelectorAll<HTMLElement>('[data-src-panel]')) {
+      p.hidden = p.dataset.srcPanel !== id;
+    }
+  };
+  if (srcTabs.length) {
+    const want = new URLSearchParams(location.search).get('src') ?? localStorage.getItem('fasr-athar-src');
+    const def = (document.querySelector<HTMLElement>('.athar-src')?.dataset.default) ?? 'mawsua';
+    showSrc(want === 'durr' || want === 'mawsua' ? want : def);
+    for (const t of srcTabs) t.addEventListener('click', () => { showSrc(t.dataset.src!); localStorage.setItem('fasr-athar-src', t.dataset.src!); });
+  }
 
   const KINDS: Record<string, string> = { intro: 'مقدمة السورة', tafsir: 'التفسير', nuzul: 'النزول', qiraat: 'القراءات', naskh: 'النسخ', ahkam: 'الأحكام', related: 'آثار متعلقة', fadail: 'الفضائل', other: 'أخرى' };
   const ORDER = ['tafsir', 'nuzul', 'qiraat', 'naskh', 'ahkam', 'related', 'fadail', 'other', 'intro'];
-  const GENS: [string, string][] = [['nabi', 'المرفوع إلى النبي ﷺ'], ['sahabi', 'الصحابة'], ['tabii', 'التابعون'], ['atba', 'أتباع التابعين ومن بعدهم'], ['x', 'آخرون']];
 
   type Item = { t?: string; n: number; s?: string; g?: string; d?: number; x: string; m?: number; tq?: string; w?: string[]; src?: string[]; fk?: string; fn?: string; gr?: { by: string; text: string }[]; du?: string; z?: number; nr?: number; gl?: string[] };
   type Sec = { k: string; title: string; items: Item[] };
@@ -84,6 +113,11 @@ const span = groups.find(([x]) => x > 0);
     const count = (k: string) => byKind.get(k)!.reduce((t, sc) => t + sc.items.filter((i) => i.t !== 'n').length, 0);
     tabs.innerHTML = kinds.map((k) => `<button type="button" role="tab" data-k="${k}" aria-selected="${k === kind}">${KINDS[k]} <span class="meta">${ar(count(k))}</span></button>`).join('');
     tabs.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest('button'); if (!b) return; kind = b.dataset.k!; tabs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b))); render(); });
+    el.querySelector<HTMLButtonElement>('[data-act="open"]')?.addEventListener('click', (e) => {
+      const b = e.currentTarget as HTMLButtonElement; const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'اطوِ الآثار' : 'افتح الآثار كلها';
+      body.classList.toggle('unfold', on);
+    });
     el.querySelectorAll<HTMLButtonElement>('.athar-view button').forEach((b) => b.addEventListener('click', () => { view = b.dataset.view!; el.querySelectorAll('.athar-view button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render(); }));
     function render() {
       const list = byKind.get(kind)!;
@@ -95,21 +129,13 @@ const span = groups.find(([x]) => x > 0);
       if (view === 'order' || !['tafsir'].includes(kind) && items.length < 6) {
         html += items.map((i) => `<div class="athar-item">${sayerLine(i)}${itemHtml(i)}</div>`).join('');
       } else {
-        for (const [g, label] of GENS) {
-          const its = items.filter((i) => genOf(i) === g);
-          if (!its.length) continue;
-          const sayers = new Map<string, Item[]>();
-          for (const i of its) { const k = i.s || '—'; if (!sayers.has(k)) sayers.set(k, []); sayers.get(k)!.push(i); }
-          const sorted = [...sayers.entries()].sort((p, q) => (p[1][0].d ?? 999) - (q[1][0].d ?? 999));
-          html += `<h4 class="athar-gen">${label} <span class="meta">${ar(its.length)}</span></h4>`;
-          html += sorted.map(([name, xs]) => `<div class="athar-sayer"><header><b>${esc(name)}</b>${xs[0].d ? `<span class="meta">ت ${ar(xs[0].d)}هـ</span>` : ''}<span class="meta">${ar(xs.length)} ${xs.length > 2 && xs.length < 11 ? 'آثار' : 'أثر'}</span></header>${xs.map((i) => `<div class="athar-item">${itemHtml(i)}</div>`).join('')}</div>`).join('');
-        }
+        html += groupBySayer(items, itemHtml);
       }
       body.innerHTML = html || '<p class="card-empty">لا شيء هنا.</p>';
+      foldify(body);
     }
     render();
   }
-  function genOf(i: Item) { return i.m ? 'nabi' : (i.g || 'x'); }
   function sayerLine(i: Item) { return `<div class="athar-meta"><b style="color:var(--ink);font-size:16px">${esc(i.s || '—')}</b>${i.d ? `<span>ت ${ar(i.d)}هـ</span>` : ''}${i.m ? '<span class="tag">مرفوع</span>' : ''}</div>`; }
   function itemHtml(i: Item) {
     const meta: string[] = [];
@@ -118,11 +144,13 @@ const span = groups.find(([x]) => x > 0);
     if (i.src?.length) meta.push(`${i.fk === 'ikhraj' ? 'أخرجه' : i.fk === 'azw' ? 'عزاه السيوطي إلى' : 'نقله'} ${i.src.map(esc).join('، ')}`);
     meta.push(i.du ? `الدر المنثور ${ar(i.du)}` : i.z ? 'من زوائد الموسوعة على الدر' : '');
     meta.push(`<span title="رقم الأثر في الموسوعة">#${ar(i.n)}</span>`);
-    const grades = (i.gr ?? []).slice(0, 3).map((g) => `<p class="athar-grade"><b>${esc(g.by)}:</b> «${esc(g.text)}»</p>`).join('');
+    // أول حكم ظاهر في سطر واحد، والباقي مع التخريج في المطوي
+    const gr = (i.gr ?? []).map((g) => `<p class="athar-grade"><b>${esc(g.by)}:</b> «${esc(g.text)}»</p>`);
+    const grades = gr.length ? gr[0].replace('class="athar-grade"', 'class="athar-grade one"') : '';
     return `<p class="athar-x">${quran(i.x)}</p>`
       + `<div class="athar-meta">${i.m ? '<span class="tag">مرفوع</span>' : ''}${meta.filter(Boolean).map((m) => `<span>${m}</span>`).join('<span aria-hidden="true">·</span>')}</div>`
       + grades
-      + (i.fn ? `<details class="athar-fn-wrap"><summary class="meta" style="cursor:pointer;color:var(--accent-text)">التخريج والحكم كما في الموسوعة</summary><div class="athar-fn">${esc(i.fn)}</div></details>` : '')
+      + (i.fn ? `<details class="athar-fn-wrap"><summary class="meta" style="cursor:pointer;color:var(--accent-text)">التخريج والحكم كما في الموسوعة${gr.length > 1 ? ` (${ar(gr.length)} أحكام)` : ''}</summary>${gr.slice(1).join('')}<div class="athar-fn">${esc(i.fn)}</div></details>` : gr.slice(1).join(''))
       + (i.gl?.length ? `<p class="meta" style="margin:0">${i.gl.map(esc).join(' · ')}</p>` : '');
   }
   function noteHtml(i: Item) {

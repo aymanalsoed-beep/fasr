@@ -1,0 +1,87 @@
+---
+// «الدر المنثور في التفسير بالمأثور» للسيوطي (ت ٩١١هـ)، ط. هجر، لكل القرآن.
+// يُحمَّل على جهة العميل عند فتح تبويبه فقط، من /data/durr/<سورة>/<أول آية في المقطع>.json
+import index from '../data/durr-index.json';
+import { url, ar } from '../lib/data';
+interface Props { s: number; a: number }
+const { s, a } = Astro.props;
+const g = ((index as Record<string, number[][]>)[String(s)] ?? []).find(([x, y]) => x <= a && a <= y);
+const file = g ? `${url.home()}data/durr/${s}/${g[0]}.json` : '';
+---
+<div class="durr" data-file={file}>
+  <p class="meta" style="margin:0">
+    {g ? `${ar(g[2])} ${g[2] > 2 && g[2] < 11 ? 'آثار' : 'أثرًا'}` : 'ليس للسيوطي في «الدر المنثور» كلام على هذه الآية'}{g && g[0] !== g[1] ? ` · ساقها للآيات ${ar(g[0])}–${ar(g[1])} مجتمعة` : ''} · «الدر المنثور في التفسير بالمأثور» لجلال الدين السيوطي (ت ٩١١هـ)، ط. هجر، والجزء والصفحة منها
+  </p>
+  {g && g[2] > 0 && (
+    <>
+      <div class="athar-bar">
+        <div class="athar-view" role="group" aria-label="طريقة العرض">
+          <button type="button" data-view="order" aria-pressed="true">بترتيب السيوطي</button>
+          <button type="button" data-view="sayer" aria-pressed="false">بحسب القائل</button>
+        </div>
+        <div class="athar-view"><button type="button" data-act="open" aria-pressed="false">افتح الآثار كلها</button></div>
+      </div>
+      <div class="athar-body"><p class="card-empty">جارٍ التحميل…</p></div>
+    </>
+  )}
+</div>
+
+<style is:global>
+  .durr-h { font-family: var(--font-naql); font-size: 20px; font-weight: 700; margin: var(--space-5) 0 var(--space-2); }
+  .durr-h:first-child { margin-top: 0; }
+  .durr-h .q, .durr-x .q { color: var(--accent-text); }
+  .durr-pre { font-size: 15px; line-height: 1.9; color: var(--ink-muted); margin: 0; }
+  .durr-x { font-family: var(--font-naql); font-size: 19px; line-height: 2; margin: 0; white-space: pre-line; }
+</style>
+
+<script>
+  import { ar, esc, quran, foldify, groupBySayer } from '../lib/athar-ui';
+  type It = { t?: string; x: string; k?: number; s?: string; g?: string; d?: number; m?: number; p?: string; p2?: string };
+  for (const el of document.querySelectorAll<HTMLElement>('.durr')) {
+    const body = el.querySelector<HTMLElement>('.athar-body');
+    if (!body || !el.dataset.file) continue;
+    let loaded = false;
+    const load = async () => {
+      if (loaded) return; loaded = true;
+      const d = await fetch(el.dataset.file!).then((r) => r.ok ? r.json() : null).catch(() => null);
+      if (!d) { body.innerHTML = '<p class="card-empty">تعذّر تحميل الدر المنثور.</p>'; return; }
+      const items: It[] = d.items;
+      let view = 'order';
+      const render = () => {
+        const html = view === 'order'
+          ? items.map((i) => i.t === 'h' ? `<p class="durr-h">${quran(i.x)}</p>`
+            : `<div class="athar-item">${i.t ? '' : sayerLine(i)}${itemHtml(i)}</div>`).join('')
+          : groupBySayer(items.filter((i) => !i.t), (i) => itemHtml(i) + `<div class="athar-meta">${page(i)}</div>`);
+        body.innerHTML = html || '<p class="card-empty">لا شيء هنا.</p>';
+        foldify(body);
+      };
+      el.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((b) => b.addEventListener('click', () => {
+        view = b.dataset.view!; el.querySelectorAll('[data-view]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render();
+      }));
+      render();
+    };
+    el.querySelector<HTMLButtonElement>('[data-act="open"]')?.addEventListener('click', (e) => {
+      const b = e.currentTarget as HTMLButtonElement; const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'اطوِ الآثار' : 'افتح الآثار كلها';
+      body.classList.toggle('unfold', on);
+    });
+    // لا يُنزَّل الملف إلا حين يظهر الدر المنثور للقارئ
+    // يظهر للقارئ = يتقاطع مع الشاشة (العنصر المخفي لا يتقاطع)
+    new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); load(); } }, { rootMargin: '400px' }).observe(el);
+  }
+  function page(i: It) {
+    if (!i.p) return '';
+    const [v, p] = i.p.split('/'); const p2 = i.p2?.split('/');
+    return `<span title="ط. هجر: الجزء/الصفحة">ج${ar(v)} ص${ar(p)}${p2 ? (p2[0] === v ? `–${ar(p2[1])}` : `–ج${ar(p2[0])} ص${ar(p2[1])}`) : ''}</span>`;
+  }
+  function sayerLine(i: It) {
+    return `<div class="athar-meta"><b style="color:var(--ink);font-size:16px">${esc(i.s || '—')}</b>${i.d ? `<span>ت ${ar(i.d)}هـ</span>` : ''}${i.m ? '<span class="tag">مرفوع</span>' : ''}${page(i)}</div>`;
+  }
+  function itemHtml(i: It) {
+    const k = i.k ?? 0;
+    const head = k ? i.x.slice(0, k) : '';
+    const pre = head.replace(/[«(\s]+$/, '');
+    const open = /[«(]\s*$/.test(head) ? head.trimEnd().slice(-1) : '';
+    return (pre ? `<p class="durr-pre">${esc(pre)}</p>` : '') + `<p class="durr-x athar-x">${quran(open + (k ? i.x.slice(k) : i.x))}</p>`;
+  }
+</script>
