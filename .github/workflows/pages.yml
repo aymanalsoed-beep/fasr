@@ -31,7 +31,8 @@ jobs:
           ls public/fonts/pages | wc -l
       - run: npm run build
         env:
-          BASE: /fasr/
+          BASE: /
+          SITE: https://fasr.aaas.sa
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
