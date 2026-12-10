@@ -95,6 +95,30 @@
   "arrangement": "root",
   "core": false
  },
+ "azhari_tahdhib": {
+  "title": "تهذيب اللغة",
+  "author": "أبو منصور الأزهري",
+  "death": 370,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "ibn_sida_muhkam": {
+  "title": "المحكم والمحيط الأعظم",
+  "author": "ابن سيده",
+  "death": 458,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
+ "firuzabadi_qamus": {
+  "title": "القاموس المحيط",
+  "author": "الفيروزآبادي",
+  "death": 817,
+  "kind": "lexicon",
+  "arrangement": "root",
+  "core": false
+ },
  "makhluf_kalimat": {
   "title": "كلمات القرآن: تفسير وبيان",
   "author": "حسنين محمد مخلوف",

@@ -201,3 +201,8 @@ main.wide { max-width: 1320px; }
 .frame .w:hover, .frame .w.hl { background: var(--mark); }
 .frame .mk { color: var(--ink); }
 @media (max-width: 640px) { .pg { padding: 8px 8px 6px; } .frame { padding: 4px; } }
+/* المادة كاملة في المعاجم */
+details.madda { margin-bottom: var(--space-3); }
+details.madda > summary h3 { font-size: 20px; }
+.madda-part + .madda-part { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px dashed var(--line); }
+details.madda .naql-text { margin: var(--space-2) 0; }

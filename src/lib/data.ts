@@ -90,6 +90,30 @@ export const lexicon: LexiconEntry[] = Object.values(lexiconFiles).map((e: any) 
 }));
 export const lexiconByRoot = new Map(lexicon.map((l) => [l.root, l]));
 
+// نص المادة كاملًا في المعاجم وكتب الاشتقاق: content/mawad/<الجذر>.json (يولّده scripts/lexicon)
+// يُقرأ عند بناء صفحة الجذر وحدها، لأن مجموعه كبير.
+export type Madda = { loc: string; paras: string[] };
+const MAWAD = path.join(CONTENT, 'mawad');
+export const mawadRoots = new Set(fs.existsSync(MAWAD) ? fs.readdirSync(MAWAD).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)) : []);
+let _mawadByBook: Map<string, string[]> | undefined;
+/** الجذور التي لكل كتاب فيها مادة (لصفحة الكتاب). */
+export function mawadByBook() {
+  if (_mawadByBook) return _mawadByBook;
+  _mawadByBook = new Map();
+  for (const r of mawadRoots) {
+    const d = JSON.parse(fs.readFileSync(path.join(MAWAD, `${r}.json`), 'utf8')) as { books: Record<string, unknown> };
+    for (const b of Object.keys(d.books)) _mawadByBook.set(b, [...(_mawadByBook.get(b) ?? []), r]);
+  }
+  return _mawadByBook;
+}
+export function mawadFor(root: string): [string, Madda[]][] {
+  if (!mawadRoots.has(root)) return [];
+  const d = JSON.parse(fs.readFileSync(path.join(MAWAD, `${root}.json`), 'utf8')) as { books: Record<string, Madda[]> };
+  // المقاييس أولًا (لأنه كتاب الأصول والاشتقاق)، ثم بوفيات المؤلفين
+  return Object.entries(d.books).sort(([a], [b]) =>
+    a === 'ibn_faris_maqayis' ? -1 : b === 'ibn_faris_maqayis' ? 1 : (books[a]?.death ?? 9999) - (books[b]?.death ?? 9999));
+}
+
 // الإعراب: ملف لكل سورة بصيغة مسار الإعراب (ayat[].words[].i3rab ...)
 export type IrabWord = { id: string; i3rab?: { fn: string; text: string }[] };
 export type IrabAyah = {
