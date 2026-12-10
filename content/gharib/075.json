@@ -18,6 +18,14 @@
     "text": "؛ \"لا\" صلة، أريد بها تكذيب الكفار؛ لأنهم قالوا: لا قيامة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "أقسم، و (لا): تاكيد للقسم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَآ أُقۡسِمُ»."
    }
   ],
   "ishtiqaq": [
@@ -59,6 +67,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص328",
     "text": "ليس من نفس برة ولا فاجرة إلا وهي تلوم نفسها يوم القيامة إن كانت عملت خيرا هلا ازدادت منه، وإن كانت عملت سوءا لم عملته؟",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "النفس التي تلوم صاحبها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -121,6 +136,13 @@
     "text": "أطرافه حتّى يكون كحافر حمار أو كخفّ بعير مصمتة .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "نجعل أصابع يديه ورجليه شيئا مستويا؛ كخف البعير، أو نعيد خلقها كما كانت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -180,6 +202,14 @@
     "text": "أي متى يوم القيامة ؟.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "متى؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَيَّانَ»."
    }
   ]
  },
@@ -233,6 +263,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص328–329",
     "text": "شق، وبرق بفتح الراء من البريق: إذا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "تحير البصر ودهش لأهوال القيامة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -338,6 +375,13 @@
     "text": "أي جمع بينهما في ذهاب الضوء.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "قرن بينهما في الطلوع من المغرب مظلمين.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -401,6 +445,14 @@
     "text": "لا ملجأ.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "لا ملجأ ولا منجى له من الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا وَزَرَ»."
    }
   ],
   "ishtiqaq": [
@@ -408,6 +460,26 @@
     "book": "raghib_mufradat",
     "loc": "ص867",
     "text": "الوزر: الملجأ الذي يلتجأ إليه من الجبل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-12-4",
+  "lafz": "ٱلۡمُسۡتَقَرُّ",
+  "root": "ق-ر-ر",
+  "locations": [
+   "75:12:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "المرجع، والمصير.",
     "voice": "own",
     "verified": "auto"
    }
@@ -522,6 +594,14 @@
     "text": "أي: تبصره فتشهد له، وعليه من جوارحه بصيرة تبصره فتشهد له وعليه يوم القيامة، كما قال تعالى: تشهد عليهم ألسنتهم وأيديهم",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "شاهد تنطق جوارحه بعمله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَلَىٰ نَفۡسِهِۦ بَصِيرَةࣱ»."
    }
   ],
   "ishtiqaq": [
@@ -551,6 +631,14 @@
     "text": "معاذيره: ما اعتذر به.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "لو جاء بكل معذرة يعتذر بها، ما قبلت.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَوۡ أَلۡقَىٰ مَعَاذِيرَهُۥ»."
    }
   ],
   "ishtiqaq": [
@@ -558,6 +646,36 @@
     "book": "raghib_mufradat",
     "loc": "ص555",
     "text": "العذر: تحري الإنسان ما يمحو به ذنوبه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-16-5",
+  "lafz": "لِتَعۡجَلَ",
+  "root": "ع-ج-ل",
+  "locations": [
+   "75:16:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "لتستعجل حفظ ما يوحى إليك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِتَعۡجَلَ بِهِۦٓ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص548",
+    "text": "العجلة: طلب الشيء وتحريه قبل أوانه، وهو من مقتضى الشهوة، فلذلك صارت مذمومة في عامة القرآن حتى قيل: «العجلة من الشيطان».",
     "voice": "own",
     "verified": "auto"
    }
@@ -581,6 +699,14 @@
     "text": "أي ضمه وجمعه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "في صدرك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَمۡعَهُۥ»."
    }
   ],
   "ishtiqaq": [
@@ -647,6 +773,13 @@
     "text": "أي جمعه. و \"القراءة\" و \"القرآن\" مصدران.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "استمع لقراءته من جبريل، ثم اقراه كما أقرأك.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -654,6 +787,35 @@
     "book": "raghib_mufradat",
     "loc": "ص162",
     "text": "يقال: تبعه واتبعه: قفا أثره",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-19-4",
+  "lafz": "بَيَانَهُۥ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "75:19:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "تفسير ما أشكل عليك فهمه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
     "voice": "own",
     "verified": "auto"
    }
@@ -690,6 +852,13 @@
     "text": "أي مسرورة حسنة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص376",
+    "text": "مشرقة، حسنة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -717,6 +886,13 @@
     "book": "samin_umda",
     "loc": "ج4/ص194",
     "text": "أي مشاهدة تليق بجلالة من غير تكيف ولا تحييز، كما صرح بذلك في الأخبار الصريحة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "ترى ربها في الجنة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -760,6 +936,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص329",
     "text": "متكرهة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "عابسة، كالحة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -819,6 +1002,13 @@
     "text": "أي داهية، ويقال إنها من فقار الظهر كأنها تكسره، تقول: فقرت الرجل إذا كسرت فقاره، كما تقول: رأسته إذا ضربت رأسه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "مصيبة عظيمة تقصم فقار الظهر.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -826,6 +1016,26 @@
     "book": "raghib_mufradat",
     "loc": "ص641",
     "text": "الفقر يستعمل على أربعة أوجه: الأول: وجود الحاجة الضرورية",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-26-1",
+  "lafz": "كَلَّآ",
+  "root": null,
+  "locations": [
+   "75:26:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "حقا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -876,6 +1086,14 @@
     "text": "جمع ترقوة وهي العظم المشرف على الصدر- هما ترقوتان-: أي إذا بلغ الروح.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "وصلت الروح إلى أعالي الصدر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَلَغَتِ ٱلتَّرَاقِيَ»."
    }
   ],
   "ishtiqaq": [
@@ -910,6 +1128,34 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص501",
     "text": "؟ أي هل أحد يرقي؟",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "هل من راق يرقيه، ويشفيه؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَنۡۜ رَاقࣲ»."
+   }
+  ]
+ },
+ {
+  "id": "75-28-1",
+  "lafz": "وَظَنَّ",
+  "root": "ظ-ن-ن",
+  "locations": [
+   "75:28:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "أيقن المحتضر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -991,6 +1237,13 @@
     "text": "أي آخر شدة الدنيا بأول شدة الآخرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "اتصلت شدة آخر الدنيا بشدة أول الآخرة، والتفت إحدى ساقيه بالأخرى عند الموت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -998,6 +1251,26 @@
     "book": "raghib_mufradat",
     "loc": "ص743",
     "text": "قال تعالى: فإذا جاء وعد الآخرة جئنا بكم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-30-4",
+  "lafz": "ٱلۡمَسَاقُ",
+  "root": "س-و-ق",
+  "locations": [
+   "75:30:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "سوق العباد للجزاء.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1048,6 +1321,35 @@
   ]
  },
  {
+  "id": "75-32-3",
+  "lafz": "وَتَوَلَّىٰ",
+  "root": "و-ل-ي",
+  "locations": [
+   "75:32:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "أعرض عن الإيمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "75-33-5",
   "lafz": "يَتَمَطَّىٰٓ",
   "root": "م-ط-و",
@@ -1092,6 +1394,13 @@
     "text": "يتبختر، يقال جاء يمشي المطيطاء وهي مشية تبختر وهي أن يلقي بيده ويتكفأ، وكان الأصل: يتمطط فقلبت إحدى الطاءين ياء، كما قيل: يتظنى فيما أصله يتظنن. وقيل: يتمطى: يتبختر ويمد مطاه في مشيته. ويقال: يلوي مطاه تبخترا. والمطا: الظهر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "يتبختر في مشيته مختالا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -1119,6 +1428,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص330",
     "text": "تهدد ووعيد، أي قد وليك شر فاحذره.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "كلمة وعيد، أي: هلاك لك فهلاك.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1214,6 +1530,82 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص330",
     "text": "مهملا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "هملا لا يؤمر، ولا يحاسب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-37-6",
+  "lafz": "يُمۡنَىٰ",
+  "root": "م-ن-ي",
+  "locations": [
+   "75:37:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "يصب في الرحم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-38-3",
+  "lafz": "عَلَقَةࣰ",
+  "root": "ع-ل-ق",
+  "locations": [
+   "75:38:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "قطعة من دم جامد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص579",
+    "text": "مضنة لما يتعلق به، والمعقل: جبل أو حصن يعتقل به، والعقال: داء يعرض في قوائم الخيل، والعقل: اصطكاك فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-38-5",
+  "lafz": "فَسَوَّىٰ",
+  "root": "س-و-ي",
+  "locations": [
+   "75:38:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص377",
+    "text": "عدل خلقه، وأعضاءه.",
     "voice": "own",
     "verified": "auto"
    }

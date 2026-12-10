@@ -1,5 +1,83 @@
 [
  {
+  "id": "62-1-1",
+  "lafz": "يُسَبِّحُ",
+  "root": "س-ب-ح",
+  "locations": [
+   "62:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "ينزه الله عن كل ما لا يليق به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-1-10",
+  "lafz": "ٱلۡقُدُّوسِ",
+  "root": "ق-د-س",
+  "locations": [
+   "62:1:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "المنزه عن كل نقص.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص660",
+    "text": "التقديس: التطهير الإلهي المذكور في قوله: ويطهركم تطهيرا [الأحزاب/ 33]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-1-11",
+  "lafz": "ٱلۡعَزِيزِ",
+  "root": "ع-ز-ز",
+  "locations": [
+   "62:1:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "القوي الغالب الذي لا يغالب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "62-2-5",
   "lafz": "ٱلۡأُمِّيِّـۧنَ",
   "root": "أ-م-م",
@@ -23,6 +101,14 @@
     "text": "الذين لا يكتبون .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "العرب الذين لا يقرؤون، ولا كتاب عندهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡأُمِّيِّـۧنَ»."
    }
   ]
  },
@@ -43,6 +129,123 @@
     "text": "يطهرهم..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "يطهرهم من العقائد الفاسدة، والأخلاق السيئة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-2-13",
+  "lafz": "ٱلۡكِتَٰبَ",
+  "root": "ك-ت-ب",
+  "locations": [
+   "62:2:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "القرآن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡكِتَٰبَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص699",
+    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-2-14",
+  "lafz": "وَٱلۡحِكۡمَةَ",
+  "root": "ح-ك-م",
+  "locations": [
+   "62:2:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "السنة، وإذا جاءت الحكمة مع الكتاب فالمراد بها: السنة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص248",
+    "text": "حكم أصله: منع منعا لإصلاح",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-3-1",
+  "lafz": "وَءَاخَرِينَ",
+  "root": "أ-خ-ر",
+  "locations": [
+   "62:3:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "وبعثه إلى قوم آخرين من العرب، وغيرهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَءَاخَرِينَ مِنۡهُمۡ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص68",
+    "text": "آخر يقابل به الأول، وآخر يقابل به الواحد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-3-4",
+  "lafz": "يَلۡحَقُواْ",
+  "root": "ل-ح-ق",
+  "locations": [
+   "62:3:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "لم يجيئوا بعد، وسيجيئون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَمَّا يَلۡحَقُواْ بِهِمۡۚ»."
    }
   ]
  },
@@ -156,6 +359,13 @@
     "text": "كتبا، واحدها: سفر [زه] بلغة كنانة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "كتبا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -163,6 +373,66 @@
     "book": "raghib_mufradat",
     "loc": "ص412",
     "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-5-12",
+  "lafz": "بِئۡسَ مَثَلُ ٱلۡقَوۡمِ",
+  "root": "ب-أ-س",
+  "locations": [
+   "62:5:12",
+   "62:5:13",
+   "62:5:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "قبح مثلهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص153",
+    "text": "البؤس والبأس والبأساء: الشدة والمكروه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-6-4",
+  "lafz": "هَادُوٓاْ",
+  "root": "ه-و-د",
+  "locations": [
+   "62:6:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "تدينوا باليهودية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص846",
+    "text": "الهود: الرجوع برفق، ومنه: التهويد، وهو مشي كالدبيب، وصار الهود في التعارف التوبة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -240,6 +510,34 @@
     "text": "بادروا بالنية والجد، ولم يرد العدو والإسراع في المشي.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "فامضوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَٱسۡعَوۡاْ»."
+   }
+  ]
+ },
+ {
+  "id": "62-9-14",
+  "lafz": "وَذَرُواْ",
+  "root": "و-ذ-ر",
+  "locations": [
+   "62:9:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "اتركوا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -259,6 +557,36 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص466",
     "text": "أي فرغ منها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-10-9",
+  "lafz": "فَضۡلِ",
+  "root": "ف-ض-ل",
+  "locations": [
+   "62:10:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "رزق الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَضۡلِ ٱللَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص639",
+    "text": "الفضل: الزيادة عن الاقتصاد، وذلك ضربان: محمود: كفضل العلم والحلم، ومذموم: كفضل الغضب على ما يجب أن يكون عليه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -298,6 +626,14 @@
     "text": "يقال: \"قدم دحية الكلبي -رضي الله عنه- بتجارة له من الشام، فضرب بالطبل: ليؤذن الناس بقدومه\".",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص343",
+    "text": "ما يلهي من غناء، وزينة، ونحوهما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَهۡوًا»."
    }
   ]
  },
@@ -346,6 +682,14 @@
     "text": "ذهبوا، بلغة الخزرج.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص344",
+    "text": "تفرقوا عنك قاصدين إليها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱنفَضُّوٓاْ إِلَيۡهَا»."
    }
   ]
  },
@@ -367,6 +711,14 @@
     "text": "تخطب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص344",
+    "text": "تخطب على المنبر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَآئِمࣰاۚ»."
    }
   ],
   "ishtiqaq": [

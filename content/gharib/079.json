@@ -51,6 +51,14 @@
     "text": "الملائكة تنزع أرواح الكفار إغراقا كما يغرق النازع في القوس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "قسم بالملائكة تنزع أرواح الكفار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلنَّٰزِعَٰتِ»."
    }
   ],
   "ishtiqaq": [
@@ -58,6 +66,26 @@
     "book": "raghib_mufradat",
     "loc": "ص798",
     "text": "نزع الشيء: جذبه من مقره كنزع القوس عن كبده، ويستعمل ذلك في الأعراض، ومنه: نزع العداوة والمحبة من القلب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-1-2",
+  "lafz": "غَرۡقࣰا",
+  "root": "غ-ر-ق",
+  "locations": [
+   "79:1:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "نزعا شديدا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -115,6 +143,14 @@
     "text": "الملائكة تنشط أرواح المؤمنين، أي تحل حلا رفيقا كما ينشط العقال من يد البعير أي يحل حلا برفق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "قسم بالملائكة تسل أرواح المؤمنين برفق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلنَّٰشِطَٰتِ»."
    }
   ]
  },
@@ -156,6 +192,14 @@
     "text": "الملائكة- عليهم السلام- جعل نزولها كالسباحة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "قسم بالملائكة التي تسبح في نزولها من السماء، وصعودها إليها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلسَّٰبِحَٰتِ»."
    }
   ],
   "ishtiqaq": [
@@ -193,6 +237,14 @@
     "text": "الملائكة تسبق الشياطين بالوحي إلى الأنبياء- صلوات الله عليهم- إذ كانت الشياطين تسترق السمع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "قسم بالملائكة التي تسبق الشياطين بالوحي إلى الأنبياء؛ لئلا تسترقه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَٱلسَّٰبِقَٰتِ»."
    }
   ],
   "ishtiqaq": [
@@ -243,6 +295,14 @@
     "text": "الملائكة تنزل بالتدبير من عند الله عز وجل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "قسم بالملائكة المنفذات أمر الله، وجواب القسم محذوف، وتقديره: لتبعثن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَٱلۡمُدَبِّرَٰتِ أَمۡرࣰا»."
    }
   ],
   "ishtiqaq": [
@@ -300,6 +360,14 @@
     "text": "النفخة الأولى.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "تضطرب الأرض بالنفخة الأولى: نفخة الصعق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَرۡجُفُ ٱلرَّاجِفَةُ»."
    }
   ],
   "ishtiqaq": [
@@ -357,6 +425,14 @@
     "text": "النفخة الثانية.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "تليها نفخة أخرى للبعث.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَتۡبَعُهَا ٱلرَّادِفَةُ»."
    }
   ],
   "ishtiqaq": [
@@ -400,6 +476,13 @@
     "text": "خافقة أي شديدة الاضطراب. أو خائفة، بلغة همدان، وإنما سمي الوجيف في السير لشدة هزه واضطرابه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "خائفة، مضطربة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -407,6 +490,36 @@
     "book": "raghib_mufradat",
     "loc": "ص857",
     "text": "الوجيف: سرعة السير، وأوجفت البعير: أسرعته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-9-2",
+  "lafz": "خَٰشِعَةࣱ",
+  "root": "خ-ش-ع",
+  "locations": [
+   "79:9:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "ذليلة من هول ما تشاهد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «خَٰشِعَةࣱ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص283",
+    "text": "الخشوع: الضراعة، وأكثر ما يستعمل الخشوع فيما يوجد على الجوارح.",
     "voice": "own",
     "verified": "auto"
    }
@@ -457,6 +570,13 @@
     "text": "أي الرجوع إلى أول الأمر. يقال: رجع فلان في حافرته، إذا رجع من حيث جاء، والمعنى: أئنا نعود بعد الموت أحياء.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "الحالة التي كنا عليها في الأرض.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -504,6 +624,13 @@
     "text": "وناخرة: بالية. ويقال: نخرة: بالية. وناخرة",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "بالية.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -523,6 +650,42 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص513",
     "text": "أي رجعة يخسر فيها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "رجعة خائبة ذات خسران.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-13-3",
+  "lafz": "زَجۡرَةࣱ",
+  "root": "ز-ج-ر",
+  "locations": [
+   "79:13:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص386",
+    "text": "نفخة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص378",
+    "text": "الزجر: طرد بصوت، يقال: زجرته فانزجر، قال: فإنما هي زجرة واحدة [النازعات/ 13]، ثم يستعمل في الطرد تارة، وفي الصوت أخرى.",
     "voice": "own",
     "verified": "auto"
    }
@@ -572,6 +735,13 @@
     "text": "أي وجه الأرض. وسميت ساهرة لأن فيها سهرهم ونومهم. وأصلها مسهورة ومسهور فيها، فصرفت من «مفعولة» [72/ أ] إلى «فاعلة» كما قيل عيشة راضية أي مرضية. ويقال: الساهرة: أرض القيامة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "بوجه الأرض أحياء بعد أن كانوا في بطنها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -599,6 +769,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص285",
     "text": "المبارك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "المطهر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -636,6 +813,123 @@
       "n": "عدى بن زيد العبادى"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "اسم الوادي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-18-6",
+  "lafz": "تَزَكَّىٰ",
+  "root": "ز-ك-و",
+  "locations": [
+   "79:18:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "تتطهر من الكفر، وتتحلى بالإيمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-19-1",
+  "lafz": "وَأَهۡدِيَكَ",
+  "root": "ه-د-ي",
+  "locations": [
+   "79:19:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أرشدك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-20-2",
+  "lafz": "ٱلۡأٓيَةَ ٱلۡكُبۡرَىٰ",
+  "root": "أ-ي-ي",
+  "locations": [
+   "79:20:2",
+   "79:20:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "معجزة العصا، واليد البيضاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-22-3",
+  "lafz": "يَسۡعَىٰ",
+  "root": "س-ع-ي",
+  "locations": [
+   "79:22:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "يجتهد في معارضة موسى عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-23-1",
+  "lafz": "فَحَشَرَ",
+  "root": "ح-ش-ر",
+  "locations": [
+   "79:23:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "جمع أهل مملكته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص237",
+    "text": "الحشر: إخراج الجماعة عن مقرهم وإزعاجهم عنه إلى الحرب ونحوها",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -669,6 +963,44 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلۡأٓخِرَةِ وَٱلۡأُولَىٰٓ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "عقوبة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نَكَالَ»."
+   }
+  ]
+ },
+ {
+  "id": "79-28-1",
+  "lafz": "رَفَعَ سَمۡكَهَا",
+  "root": "ر-ف-ع",
+  "locations": [
+   "79:28:1",
+   "79:28:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أعلى سقفها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص360",
+    "text": "الرفع يقال تارة في الأجسام الموضوعة إذا أعليتها عن مقرها",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -731,6 +1063,14 @@
     "text": "أظلم [زه] بلغة أنمار وأشعر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أظلم ليلها بغروب شمسها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأَغۡطَشَ لَيۡلَهَا»."
    }
   ]
  },
@@ -759,6 +1099,14 @@
     "text": "ضوؤها بالنهار .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أبرز نهارها بشروق شمسها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأَخۡرَجَ ضُحَىٰهَا»."
    }
   ],
   "ishtiqaq": [
@@ -832,6 +1180,56 @@
     "text": "بسطها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "بسطها، وأودع فيها منافعها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «دَحَىٰهَآ»."
+   }
+  ]
+ },
+ {
+  "id": "79-31-4",
+  "lafz": "وَمَرۡعَىٰهَا",
+  "root": "ر-ع-ي",
+  "locations": [
+   "79:31:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "ما يرعى من النبات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَرۡعَىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "79-32-2",
+  "lafz": "أَرۡسَىٰهَا",
+  "root": "ر-س-و",
+  "locations": [
+   "79:32:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أثبتها على الأرض؛ كالأوتاد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَرۡسَىٰهَا»."
    }
   ]
  },
@@ -889,6 +1287,93 @@
     "text": "يعني يوم القيامة. والطامة: الداهية لأنها تطم على كل شيء، أي تعلوه وتغطيه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "القيامة، وهي النفخة الثانية.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلطَّآمَّةُ»."
+   }
+  ]
+ },
+ {
+  "id": "79-36-1",
+  "lafz": "وَبُرِّزَتِ",
+  "root": "ب-ر-ز",
+  "locations": [
+   "79:36:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "أظهرت إظهارا بينا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص118",
+    "text": "البراز: الفضاء، وبرز: حصل في براز",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-39-4",
+  "lafz": "ٱلۡمَأۡوَىٰ",
+  "root": "أ-و-ي",
+  "locations": [
+   "79:39:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص387",
+    "text": "المصير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-40-4",
+  "lafz": "مَقَامَ رَبِّهِۦ",
+  "root": "ق-و-م",
+  "locations": [
+   "79:40:4",
+   "79:40:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص388",
+    "text": "القيام بين يدي ربه للحساب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص690",
+    "text": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -923,6 +1408,14 @@
     "text": "أي متى تأتي فتستقر؟ لأن الأشراط تتقدمها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص388",
+    "text": "متى وقت حلولها؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَيَّانَ مُرۡسَىٰهَا»."
    }
   ]
  },
@@ -943,6 +1436,14 @@
     "text": "أي ليس علم ذلك عندك.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص388",
+    "text": "ليس عندك علمها؛ حتى تذكرها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فِيمَ أَنتَ مِن ذِكۡرَىٰهَآ»."
    }
   ],
   "ishtiqaq": [
@@ -952,6 +1453,47 @@
     "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-46-7",
+  "lafz": "عَشِيَّةً",
+  "root": "ع-ش-و",
+  "locations": [
+   "79:46:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص388",
+    "text": "ما بين الظهر إلى غروب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-46-9",
+  "lafz": "ضُحَىٰهَا",
+  "root": "ض-ح-و",
+  "locations": [
+   "79:46:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص388",
+    "text": "ما بين طلوع الشمس إلى نصف النهار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ضُحَىٰهَا»."
    }
   ]
  }

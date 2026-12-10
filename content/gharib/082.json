@@ -37,6 +37,13 @@
     "text": "انشقت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "انشقت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -64,6 +71,13 @@
     "book": "samin_umda",
     "loc": "ج4/ص140",
     "text": "أي تفرقت ورمي بها من مقارها، ونثر الشيء: نشره.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "تساقطت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -100,6 +114,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص338",
     "text": "أي فجر بعضها إلى بعض، أي فتح وصارت كلها بحرا واحدا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "امتلأت، وفاضت، فانفجرت، وسالت مياهها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -166,6 +187,13 @@
     "text": "أي بحثرت وأثيرت فأخرج ما فيها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "قلبت ببعث من كان مقبورا فيها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -175,6 +203,58 @@
     "text": "قال الله تعالى: وإذا القبور بعثرت [الانفطار/ 4]",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-6-4",
+  "lafz": "غَرَّكَ بِرَبِّكَ",
+  "root": "غ-ر-ر",
+  "locations": [
+   "82:6:4",
+   "82:6:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "ما خدعك، وجرأك على الكفر به، وعصيانه؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَا غَرَّكَ بِرَبِّكَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص603",
+    "text": "يقال: غررت فلانا: أصبت غرته ونلت منه ما أريده",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-7-3",
+  "lafz": "فَسَوَّىٰكَ",
+  "root": "س-و-ي",
+  "locations": [
+   "82:7:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "جعلك مستوي الخلقة سالم الأعضاء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَسَوَّىٰكَ»."
    }
   ]
  },
@@ -209,6 +289,13 @@
     "text": "بالتشديد: قوم خلقك، وبالتخفيف صرفك إلى ما شاء من الصور في الحسن والقبح.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "جعلك معتدل الخلق متناسب الأعضاء.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -237,6 +324,73 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص518–519",
     "text": "أي بالجزاء والحساب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "يوم الجزاء، والحساب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِٱلدِّينِ»."
+   }
+  ]
+ },
+ {
+  "id": "82-10-3",
+  "lafz": "لَحَٰفِظِينَ",
+  "root": "ح-ف-ظ",
+  "locations": [
+   "82:10:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "لملائكة رقباء يكتبون أعمالكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَحَٰفِظِينَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص244",
+    "text": "الحفظ يقال تارة لهيئة النفس التي بها يثبت ما يؤدي إليه الفهم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-16-4",
+  "lafz": "بِغَآئِبِينَ",
+  "root": "غ-ي-ب",
+  "locations": [
+   "82:16:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص393",
+    "text": "فلا يخرجون من جهنم، ولا يموتون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص616",
+    "text": "الغيب: مصدر غابت الشمس وغيرها: إذا استترت عن العين، يقال: غاب عني كذا.",
     "voice": "own",
     "verified": "auto"
    }

@@ -52,6 +52,164 @@
     "text": "أي بين لكم ما تنحل به عقد أيمانكم من الكفارة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "تحليل أيمانكم بأداء الكفارة عنها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَحِلَّةَ أَيۡمَٰنِكُمۡۚ»."
+   }
+  ]
+ },
+ {
+  "id": "66-2-8",
+  "lafz": "مَوۡلَىٰكُمۡۖ",
+  "root": "و-ل-ي",
+  "locations": [
+   "66:2:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "ناصركم، ومتولي أموركم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَوۡلَىٰكُمۡۖ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-3-5",
+  "lafz": "بَعۡضِ أَزۡوَٰجِهِۦ",
+  "root": "ب-ع-ض",
+  "locations": [
+   "66:3:5",
+   "66:3:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "هي: حفصة بنت عمر رضي الله عنهما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَعۡضِ أَزۡوَٰجِهِۦ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص134",
+    "text": "بعض الشيء: جزء منه، ويقال ذلك بمراعاة كل، ولذلك يقابل به كل، فيقال: بعضه وكله، وجمعه أبعاض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-3-11",
+  "lafz": "وَأَظۡهَرَهُ",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "66:3:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "أطلعه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-3-14",
+  "lafz": "عَرَّفَ بَعۡضَهُۥ",
+  "root": "ع-ر-ف",
+  "locations": [
+   "66:3:14",
+   "66:3:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "أعلم حفصة رضي الله عنها بعض ما أخبرت به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص560",
+    "text": "المعرفة والعرفان: إدراك الشيء بتفكر وتدبر لأثره",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-4-2",
+  "lafz": "تَتُوبَآ",
+  "root": "ت-و-ب",
+  "locations": [
+   "66:4:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "ترجعا - يا حفصة، ويا عائشة - إلى الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَتُوبَآ إِلَى ٱللَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص169",
+    "text": "التوب: ترك الذنب على أجمل الوجوه",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -101,6 +259,13 @@
     "text": "أي مالت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "مالت إلى محبة ما كرهه الرسول ﷺ من إفشاء سره.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -128,6 +293,14 @@
     "text": "أي: تعاونا، تظاهرون عليهم بالإثم والعدوان",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "وإن تتعاونا عليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِن تَظَٰهَرَا عَلَيۡهِ»."
    }
   ],
   "ishtiqaq": [
@@ -214,6 +387,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص318",
     "text": "أي عون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "أعوان، وأنصار.",
     "voice": "own",
     "verified": "auto"
    }
@@ -309,6 +489,14 @@
     "text": "أي صائمات. والسياحة في هذه الأمة: الصوم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "صائمات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَٰٓئِحَٰتࣲ»."
    }
   ]
  },
@@ -386,6 +574,14 @@
     "text": "النصوح: فعول من النصح. والنصوح، بالضم",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "صادقة لا يعود صاحبها إلى الذنب، ولا يريد العود إليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَوۡبَةࣰ نَّصُوحًا»."
    }
   ],
   "ishtiqaq": [
@@ -395,6 +591,198 @@
     "text": "النصح: تحري فعل أو قول فيه صلاح صاحبه.",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-8-23",
+  "lafz": "يُخۡزِي",
+  "root": "خ-ز-ي",
+  "locations": [
+   "66:8:23"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "لا يذل، ولا يعذب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يُخۡزِي»."
+   }
+  ]
+ },
+ {
+  "id": "66-8-30",
+  "lafz": "يَسۡعَىٰ",
+  "root": "س-ع-ي",
+  "locations": [
+   "66:8:30"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "يسير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-8-31",
+  "lafz": "بَيۡنَ أَيۡدِيهِمۡ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "66:8:31",
+   "66:8:32"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص351",
+    "text": "أمامهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-9-6",
+  "lafz": "وَٱغۡلُظۡ",
+  "root": "غ-ل-ظ",
+  "locations": [
+   "66:9:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "استعمل الخشونة والشدة في جهادهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱغۡلُظۡ عَلَيۡهِمۡۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص612",
+    "text": "الغلظة ضد الرقة، ويقال: غلظة وغلظة، وأصله أن يستعمل في الأجسام لكن قد يستعار للمعاني كالكبير والكثير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-9-8",
+  "lafz": "وَمَأۡوَىٰهُمۡ",
+  "root": "أ-و-ي",
+  "locations": [
+   "66:9:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "مسكنهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَأۡوَىٰهُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "66-9-11",
+  "lafz": "ٱلۡمَصِيرُ",
+  "root": "ص-ي-ر",
+  "locations": [
+   "66:9:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "المرجع، والمآل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-10-16",
+  "lafz": "فَخَانَتَاهُمَا",
+  "root": "خ-و-ن",
+  "locations": [
+   "66:10:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "بالكفر، والمخالفة في الدين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص305",
+    "text": "الخيانة والنفاق واحد، إلا أن الخيانة تقال اعتبارا بالعهد والأمانة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-10-18",
+  "lafz": "يُغۡنِيَا",
+  "root": "غ-ن-ي",
+  "locations": [
+   "66:10:18"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "فلم يدفعا ويمنعا عنهما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَمۡ يُغۡنِيَا»."
    }
   ]
  },
@@ -428,6 +816,35 @@
   ]
  },
  {
+  "id": "66-12-5",
+  "lafz": "أَحۡصَنَتۡ",
+  "root": "ح-ص-ن",
+  "locations": [
+   "66:12:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "حفظت وصانت عن الزنى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص239",
+    "text": "الحصن جمعه حصون، قال الله تعالى: مانعتهم حصونهم من الله [الحشر/ 2]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "66-12-6",
   "lafz": "فَرۡجَهَا",
   "root": "ف-ر-ج",
@@ -451,6 +868,38 @@
     "book": "raghib_mufradat",
     "loc": "ص628",
     "text": "الفرج والفرجة: الشق بين الشيئين كفرجة الحائط، والفرج: ما بين الرجلين، وكني به عن السوأة، وكثر حتى صار كالصريح فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-12-7",
+  "lafz": "فَنَفَخۡنَا فِيهِ مِن رُّوحِنَا",
+  "root": "ن-ف-خ",
+  "locations": [
+   "66:12:7",
+   "66:12:8",
+   "66:12:9",
+   "66:12:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "جبريل عليه السلام، حيث نفخ في جيب قميصها؛ فوصلت النفخة إلى رحمها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص816",
+    "text": "النفخ: نفخ الريح في الشيء.",
     "voice": "own",
     "verified": "auto"
    }
@@ -487,6 +936,14 @@
     "text": "المطيعين لله عز وجل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص352",
+    "text": "المطيعين لربهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡقَٰنِتِينَ»."
    }
   ],
   "ishtiqaq": [

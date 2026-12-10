@@ -30,6 +30,43 @@
     "text": "قال المفسرون: \"أراد: قد أتى على الإنسان\".",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "قد مضى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «هَلۡ أَتَىٰ»."
+   }
+  ]
+ },
+ {
+  "id": "76-1-5",
+  "lafz": "حِينࣱ",
+  "root": "ح-ي-ن",
+  "locations": [
+   "76:1:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "زمن طويل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص267",
+    "text": "الحين: وقت بلوغ الشيء وحصوله",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -149,6 +186,13 @@
     "text": "أخلاط، واحدها مشج ومشيج، وهو هاهنا اختلاط النطفة بالدم (زه) وقيل واحده مشج، بفتحتين مشتق من: مشجت الشيء، إذا خلطته.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "مختلطة من ماء الرجل وماء المرأة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -176,6 +220,244 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص502",
     "text": "نختبره. أي إنا جعلناه سميعا بصيرا، لنبتليه بذلك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "نختبره بالأوامر، والنواهي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-3-2",
+  "lafz": "هَدَيۡنَٰهُ ٱلسَّبِيلَ",
+  "root": "ه-د-ي",
+  "locations": [
+   "76:3:2",
+   "76:3:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "بينا له طريق الخير، والشر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «هَدَيۡنَٰهُ ٱلسَّبِيلَ»."
+   }
+  ]
+ },
+ {
+  "id": "76-4-4",
+  "lafz": "سَلَٰسِلَاْ",
+  "root": "س-ل-س-ل",
+  "locations": [
+   "76:4:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "قيودا من حديد تشد بها أرجلهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَلَٰسِلَاْ»."
+   }
+  ]
+ },
+ {
+  "id": "76-4-5",
+  "lafz": "وَأَغۡلَٰلࣰا",
+  "root": "غ-ل-ل",
+  "locations": [
+   "76:4:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "تغل وتجمع بها أيديهم إلى أعناقهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأَغۡلَٰلࣰا»."
+   }
+  ]
+ },
+ {
+  "id": "76-4-6",
+  "lafz": "وَسَعِيرًا",
+  "root": "س-ع-ر",
+  "locations": [
+   "76:4:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "نارا يحرقون بها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص411",
+    "text": "السعر: التهاب النار، وقد سعرتها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-5-5",
+  "lafz": "كَأۡسࣲ",
+  "root": "ك-أ-س",
+  "locations": [
+   "76:5:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "إناء شرب الخمر، وفيها خمر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-5-7",
+  "lafz": "مِزَاجُهَا كَافُورًا",
+  "root": "م-ز-ج",
+  "locations": [
+   "76:5:7",
+   "76:5:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "مخلوطة بأحسن أنواع الطيب، وهو ماء الكافور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص766",
+    "text": "مزج الشراب: خلطه، والمزاج: ما يمزج به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-6-2",
+  "lafz": "يَشۡرَبُ",
+  "root": "ش-ر-ب",
+  "locations": [
+   "76:6:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "يشربون متلذذين بها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَشۡرَبُ بِهَا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص448",
+    "text": "الشرب: تناول كل مائع، ماء كان أو غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-6-6",
+  "lafz": "يُفَجِّرُونَهَا",
+  "root": "ف-ج-ر",
+  "locations": [
+   "76:6:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "يجرونها إجراء سهلا حيث شاؤوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفجر: شق الشيء شقا واسعا كفجر الإنسان السكر، يقال: فجرته فانفجر وفجرته فتفجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-7-2",
+  "lafz": "بِٱلنَّذۡرِ",
+  "root": "ن-ذ-ر",
+  "locations": [
+   "76:7:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "بما أوجبوا على أنفسهم من الطاعات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص797",
+    "text": "النذر: أن توجب على نفسك ما ليس بواجب لحدوث أمر",
     "voice": "own",
     "verified": "auto"
    }
@@ -219,6 +501,13 @@
     "text": "فاشيا منتشرا. يقال: استطار الحريق، إذا انتشر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "فاشيا منتشرا على الناس.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -256,6 +545,75 @@
     "book": "raghib_mufradat",
     "loc": "ص519",
     "text": "الطعم: تناول الغذاء، ويسمى ما يتناول منه طعم وطعام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-8-6",
+  "lafz": "وَيَتِيمࣰا",
+  "root": "ي-ت-م",
+  "locations": [
+   "76:8:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "طفلا مات والده قبل بلوغه، ولا مال له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-8-7",
+  "lafz": "وَأَسِيرًا",
+  "root": "أ-س-ر",
+  "locations": [
+   "76:8:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص378",
+    "text": "الماخوذ في الحرب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص76",
+    "text": "الأسر: الشد بالقيد، من قولهم: أسرت القتب، وسمي الأسير بذلك، ثم قيل لكل مأخوذ ومقيد وإن لم يكن مشدودا ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-10-6",
+  "lafz": "عَبُوسࣰا",
+  "root": "ع-ب-س",
+  "locations": [
+   "76:10:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "تكلح فيه الوجوه لهوله.",
     "voice": "own",
     "verified": "auto"
    }
@@ -322,6 +680,13 @@
     "text": "أي [71/ أ] شديدا وكذلك القماطر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "شديد العبوس.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -329,6 +694,116 @@
     "book": "raghib_mufradat",
     "loc": "ص684",
     "text": "قوله تعالى: عبوسا قمطريرا [الإنسان/ 10] أي: شديدا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-11-6",
+  "lafz": "وَلَقَّىٰهُمۡ",
+  "root": "ل-ق-ي",
+  "locations": [
+   "76:11:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "أعطاهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَقَّىٰهُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "76-11-7",
+  "lafz": "نَضۡرَةࣰ",
+  "root": "ن-ض-ر",
+  "locations": [
+   "76:11:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "حسنا ونورا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص810",
+    "text": "النضرة: الحسن كالنضارة، قال تعالى: نضرة النعيم [المطففين/ 24] أي: رونقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-13-4",
+  "lafz": "ٱلۡأَرَآئِكِۖ",
+  "root": "أ-ر-ك",
+  "locations": [
+   "76:13:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "الأسرة المزينة بفاخر الثياب، والستور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-13-10",
+  "lafz": "زَمۡهَرِيرࣰا",
+  "root": "ز-م-ه-ر",
+  "locations": [
+   "76:13:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "شدة برد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-14-1",
+  "lafz": "وَدَانِيَةً",
+  "root": "د-ن-و",
+  "locations": [
+   "76:14:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "قريبة أشجارها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -365,6 +840,14 @@
     "text": ". و \"القطوف\": الثمر؛ واحدها: \"قطف\".",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "سهل لهم أخذ ثمارها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَذُلِّلَتۡ قُطُوفُهَا»."
    }
   ],
   "ishtiqaq": [
@@ -372,6 +855,26 @@
     "book": "raghib_mufradat",
     "loc": "ص678",
     "text": "يقال: قطفت الثمرة قطفا، والقطف: المقطوف منه، وجمعه قطوف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-15-8",
+  "lafz": "قَوَارِيرَا۠",
+  "root": "ق-ر-ر",
+  "locations": [
+   "76:15:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "من الزجاج.",
     "voice": "own",
     "verified": "auto"
    }
@@ -431,6 +934,14 @@
     "text": "على قدر الري.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "قدرها السقاة على مقدار ما يشتهي الشاربون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَدَّرُوهَا»."
    }
   ],
   "ishtiqaq": [
@@ -438,6 +949,26 @@
     "book": "raghib_mufradat",
     "loc": "ص657",
     "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-17-3",
+  "lafz": "كَأۡسࣰا",
+  "root": "ك-أ-س",
+  "locations": [
+   "76:17:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "إناء مملوءا خمرا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -473,6 +1004,27 @@
   ]
  },
  {
+  "id": "76-18-3",
+  "lafz": "تُسَمَّىٰ",
+  "root": "س-م-و",
+  "locations": [
+   "76:18:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "سميت بذلك؛ لسلاسة شربها، وسهولة مساغه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تُسَمَّىٰ سَلۡسَبِيلࣰا»."
+   }
+  ]
+ },
+ {
   "id": "76-19-3",
   "lafz": "وِلۡدَٰنࣱ",
   "root": "و-ل-د",
@@ -489,6 +1041,14 @@
     "text": "صبيان، واحدهم وليد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "غلمان للخدمة دائمون على حالهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وِلۡدَٰنࣱ مُّخَلَّدُونَ»."
    }
   ],
   "ishtiqaq": [
@@ -518,6 +1078,14 @@
     "text": "مقيمون. ويروى: مبقون ولدانا لا يهرمون ولا",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "غلمان للخدمة دائمون على حالهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وِلۡدَٰنࣱ مُّخَلَّدُونَ»."
    }
   ],
   "ishtiqaq": [
@@ -525,6 +1093,156 @@
     "book": "raghib_mufradat",
     "loc": "ص291",
     "text": "الخلود: هو تبري الشيء من اعتراض الفساد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-19-8",
+  "lafz": "لُؤۡلُؤࣰا",
+  "root": "ل-ؤ-ل-ؤ",
+  "locations": [
+   "76:19:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "كاللؤلؤ المفرق المضيء؛ لحسنهم، وصفاء ألوانهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص752",
+    "text": "قال تعالى: يخرج منهما اللؤلؤ [الرحمن/ 22]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-20-2",
+  "lafz": "رَأَيۡتَ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "76:20:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "وإذا أبصرت أي مكان في الجنة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِذَا رَأَيۡتَ ثَمَّ»."
+   }
+  ]
+ },
+ {
+  "id": "76-21-1",
+  "lafz": "عَٰلِيَهُمۡ",
+  "root": "ع-ل-و",
+  "locations": [
+   "76:21:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "يعلوهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَٰلِيَهُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "76-21-2",
+  "lafz": "ثِيَابُ",
+  "root": "ث-و-ب",
+  "locations": [
+   "76:21:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "الحرير الرقيق الأخضر؛ وهذا باطن الثياب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ثِيَابُ سُندُسٍ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص179",
+    "text": "أصل الثوب: رجوع الشيء إلى حالته الأولى التي كان عليها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-21-5",
+  "lafz": "وَإِسۡتَبۡرَقࣱۖ",
+  "root": null,
+  "locations": [
+   "76:21:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص379",
+    "text": "الحرير الغليظ؛ وهذا ظاهر الثياب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-21-13",
+  "lafz": "طَهُورًا",
+  "root": "ط-ه-ر",
+  "locations": [
+   "76:21:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "لا رجس فيه، ولا دنس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص525",
+    "text": "يقال: طهرت المرأة طهرا وطهارة",
     "voice": "own",
     "verified": "auto"
    }
@@ -546,6 +1264,44 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص280",
     "text": "عملكم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "عملكم الصالح في الدنيا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَعۡيُكُم»."
+   }
+  ]
+ },
+ {
+  "id": "76-24-2",
+  "lafz": "لِحُكۡمِ رَبِّكَ",
+  "root": "ح-ك-م",
+  "locations": [
+   "76:24:2",
+   "76:24:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "لأمره القدري فتقبله، ولأمره الشرعي فتمضي عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص248",
+    "text": "حكم أصله: منع منعا لإصلاح",
     "voice": "own",
     "verified": "auto"
    }
@@ -579,6 +1335,65 @@
     "book": "raghib_mufradat",
     "loc": "ص529",
     "text": "الطوع: الانقياد، ويضاده الكره قال عز وجل: ائتيا طوعا أو كرها [فصلت/ 11]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-25-4",
+  "lafz": "بُكۡرَةࣰ وَأَصِيلࣰا",
+  "root": "ب-ك-ر",
+  "locations": [
+   "76:25:4",
+   "76:25:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "أول النهار، وآخره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص140",
+    "text": "أصل الكلمة هي البكرة التي هي أول النهار",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-26-5",
+  "lafz": "وَسَبِّحۡهُ",
+  "root": "س-ب-ح",
+  "locations": [
+   "76:26:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "صل له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
     "voice": "own",
     "verified": "auto"
    }
@@ -666,6 +1481,14 @@
     "text": "خلقهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "أحكمنا خلقهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَشَدَدۡنَآ أَسۡرَهُمۡۖ»."
    }
   ],
   "ishtiqaq": [
@@ -713,6 +1536,64 @@
     "book": "sijistani_nuzha",
     "loc": "ص142",
     "text": "تبديل: تغيير الشيء عن حاله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-29-3",
+  "lafz": "تَذۡكِرَةࣱۖ",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "76:29:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "عظة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-29-9",
+  "lafz": "سَبِيلࣰا",
+  "root": "س-ب-ل",
+  "locations": [
+   "76:29:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص380",
+    "text": "طريقا إلى الله بطاعته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص395",
+    "text": "السبيل: الطريق الذي فيه سهولة",
     "voice": "own",
     "verified": "auto"
    }

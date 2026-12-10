@@ -1,5 +1,34 @@
 [
  {
+  "id": "89-1-1",
+  "lafz": "وَٱلۡفَجۡرِ",
+  "root": "ف-ج-ر",
+  "locations": [
+   "89:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "قسم بالوقت المعروف أول النهار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفجر: شق الشيء شقا واسعا كفجر الإنسان السكر، يقال: فجرته فانفجر وفجرته فتفجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "89-2-1",
   "lafz": "وَلَيَالٍ عَشۡرࣲ",
   "root": "ل-ي-ل",
@@ -29,6 +58,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص343",
     "text": "عشر الأضحى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "قسم بليالي عشر ذي الحجة الأول، وما شرفت به من أعمال.",
     "voice": "own",
     "verified": "auto"
    }
@@ -125,6 +161,14 @@
     "text": "واحد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "قسم بكل زوج، وفرد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلشَّفۡعِ وَٱلۡوَتۡرِ»."
    }
   ],
   "ishtiqaq": [
@@ -163,6 +207,14 @@
     "text": "أي يسرى فيه. كما يقال: ليل نائم؛ أي ينام فيه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "يسري بظلامه، وجواب القسم محذوف، تقديره: لتبعثن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَسۡرِ»."
    }
   ],
   "ishtiqaq": [
@@ -206,6 +258,14 @@
     "text": "أي لذي عقل والحجر يقع على ستة أوجه: الحرام، وديار ثمود، والعقل وقد ذكرت الثلاثة. وحجر الكعبة، والفرس الأنثى، وحجر القميص وحجره لغتان، لكن الفتح أفصح.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "لصاحب عقل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِّذِي حِجۡرٍ»."
    }
   ],
   "ishtiqaq": [
@@ -248,6 +308,26 @@
   ]
  },
  {
+  "id": "89-7-1",
+  "lafz": "إِرَمَ",
+  "root": null,
+  "locations": [
+   "89:7:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "قبيلة إرم؛ نسبة إلى جدهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "89-7-3",
   "lafz": "ٱلۡعِمَادِ",
   "root": "ع-م-د",
@@ -278,6 +358,14 @@
     "text": "أي: الذي كانوا يعتمدونه، يقال: عمدت الشيء: إذا أسندته، وعمدت الحائط مثله",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "صاحبة القوة، والأبنية المرفوعة على الأعمدة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَاتِ ٱلۡعِمَادِ»."
    }
   ],
   "ishtiqaq": [
@@ -336,6 +424,14 @@
     "text": "خرقوا الصخر فاتخذوا فيه بيوتا. وي",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "قطعوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَابُواْ»."
    }
   ],
   "ishtiqaq": [
@@ -343,6 +439,26 @@
     "book": "raghib_mufradat",
     "loc": "ص210",
     "text": "الجوب: قطع الجوبة، وهي كالغائط من الأرض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-9-5",
+  "lafz": "بِٱلۡوَادِ",
+  "root": "و-د-ي",
+  "locations": [
+   "89:9:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "وادي القرى شمال غرب الجزيرة العربية.",
     "voice": "own",
     "verified": "auto"
    }
@@ -365,6 +481,14 @@
     "text": "فرعون ذي الأوتاد: كان يمد الرجل بين أربعة أوتاد حتى يموت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "صاحب الجنود الذين ثبتوا ملكه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذِي ٱلۡأَوۡتَادِ»."
    }
   ],
   "ishtiqaq": [
@@ -372,6 +496,26 @@
     "book": "raghib_mufradat",
     "loc": "ص853",
     "text": "الوتد والوتد، وقد وتدته أتده وتدا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-11-2",
+  "lafz": "طَغَوۡاْ",
+  "root": "ط-غ-ي",
+  "locations": [
+   "89:11:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "تجاوزوا الحد في الإفساد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -393,6 +537,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص343",
     "text": "السوط: اسم للعذاب وإن لم يكن ثمة ضرب بسوط.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "عذابا شديدا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -424,6 +575,13 @@
     "text": "أي لبالطريق المعلم الذي يرتصدون به. والمرصاد",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "يرقب العاصين، ويمهلهم، ثم ياخذهم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -433,6 +591,27 @@
     "text": "الرصد: الاستعداد للترقب، يقال: رصد له، وترصد، وأرصدته له.",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-15-5",
+  "lafz": "ٱبۡتَلَىٰهُ",
+  "root": "ب-ل-و",
+  "locations": [
+   "89:15:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "اختبره بالنعمة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱبۡتَلَىٰهُ»."
    }
   ]
  },
@@ -455,6 +634,14 @@
     "text": "أي ضيق عليه. يقال: قدرت عليه رزقه، وقترته.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص402",
+    "text": "ضيق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَقَدَرَ»."
    }
   ],
   "ishtiqaq": [
@@ -464,6 +651,47 @@
     "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-17-5",
+  "lafz": "ٱلۡيَتِيمَ",
+  "root": "ي-ت-م",
+  "locations": [
+   "89:17:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "الذي مات أبوه قبل بلوغه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-18-2",
+  "lafz": "تَحَٰٓضُّونَ",
+  "root": "ح-ض-ض",
+  "locations": [
+   "89:18:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "لا يحث بعضكم بعضا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَحَٰٓضُّونَ»."
    }
   ]
  },
@@ -495,6 +723,13 @@
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص344",
+    "text": "الميراث.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
     "text": "الميراث.",
     "voice": "own",
     "verified": "auto"
@@ -549,6 +784,14 @@
     "text": "يعني أكلا شديدا، يقال: لممت الشيء، إذا أتيت على آخره.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "شديدا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَّمࣰّا»."
    }
   ],
   "ishtiqaq": [
@@ -592,6 +835,13 @@
     "text": "أي كثيرا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "مفرطا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -618,6 +868,115 @@
     "book": "sijistani_nuzha",
     "loc": "ص225",
     "text": "دكت الأرض دكا: أي دقت جبالها وأنشازها حتى / استوت مع وجه الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "زلزلت.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «دُكَّتِ»."
+   }
+  ]
+ },
+ {
+  "id": "89-22-1",
+  "lafz": "وَجَآءَ رَبُّكَ",
+  "root": "ج-ي-أ",
+  "locations": [
+   "89:22:1",
+   "89:22:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "جاء ربك لفصل القضاء بين العباد مجيئا يليق بجلاله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-22-3",
+  "lafz": "وَٱلۡمَلَكُ",
+  "root": "م-ل-ك",
+  "locations": [
+   "89:22:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "الملائكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص774",
+    "text": "الملك: هو المتصرف بالأمر والنهي في الجمهور",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-22-4",
+  "lafz": "صَفࣰّا صَفࣰّا",
+  "root": "ص-ف-ف",
+  "locations": [
+   "89:22:4",
+   "89:22:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "صفوفا كثيرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-23-9",
+  "lafz": "ٱلذِّكۡرَىٰ",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "89:23:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "لا ينفعه التذكر؛ فقد فات أوانه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأَنَّىٰ لَهُ ٱلذِّكۡرَىٰ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
     "voice": "own",
     "verified": "auto"
    }
@@ -672,6 +1031,65 @@
     "book": "raghib_mufradat",
     "loc": "ص894",
     "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-26-2",
+  "lafz": "يُوثِقُ",
+  "root": "و-ث-ق",
+  "locations": [
+   "89:26:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "لا يشد بالسلاسل، والأغلال.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا يُوثِقُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص853",
+    "text": "وثقت به أثق ثقة: سكنت إليه واعتمدت عليه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-26-3",
+  "lafz": "وَثَاقَهُۥٓ",
+  "root": "و-ث-ق",
+  "locations": [
+   "89:26:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص403",
+    "text": "مثل إيثاقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص853",
+    "text": "وثقت به أثق ثقة: سكنت إليه واعتمدت عليه",
     "voice": "own",
     "verified": "auto"
    }

@@ -66,6 +66,14 @@
     "text": "جبل .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "جبل طور سيناء الذي كلم الله عليه موسى عليه السلام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَطُورِ سِينِينَ»."
    }
   ],
   "ishtiqaq": [
@@ -110,6 +118,14 @@
     "text": "أي الآمن، يعني مكة وكان آمنا قبل مبعث النبي صلى الله عليه وسلم لا يغار عليه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "مكة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَهَٰذَا ٱلۡبَلَدِ»."
    }
   ],
   "ishtiqaq": [
@@ -140,6 +156,14 @@
     "text": "فى أحسن صورة..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "صورة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَقۡوِيمࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -198,6 +222,14 @@
     "text": "أي بالضعف والهرم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "النار؛ إن لم يطع الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَسۡفَلَ سَٰفِلِينَ»."
    }
   ],
   "ishtiqaq": [
@@ -271,6 +303,13 @@
     "text": "أي غير مقطوع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "غير مقطوع، ولا منقوص.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -278,6 +317,35 @@
     "book": "raghib_mufradat",
     "loc": "ص618",
     "text": "غير يقال على أوجه: الأول: أن تكون للنفي المجرد من غير إثبات معنى به، نحو: مررت برجل غير قائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-7-4",
+  "lafz": "بِٱلدِّينِ",
+  "root": "د-ي-ن",
+  "locations": [
+   "95:7:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص411",
+    "text": "بالبعث، والجزاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص323",
+    "text": "يقال: دنت الرجل: أخذت منه دينا، وأدنته: جعلته دائنا، وذلك بأن تعطيه دينا.",
     "voice": "own",
     "verified": "auto"
    }

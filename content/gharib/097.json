@@ -16,6 +16,14 @@
     "text": "أي القرآن، وقيل: جبريل، وقيل: أول القرآن.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص413",
+    "text": "أنزلنا القرآن جملة واحدة من اللوح المحفوظ إلى بيت العزة في السماء الدنيا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَنزَلۡنَٰهُ»."
    }
   ],
   "ishtiqaq": [
@@ -23,6 +31,36 @@
     "book": "raghib_mufradat",
     "loc": "ص799",
     "text": "النزول في الأصل هو انحطاط من علو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "97-1-4",
+  "lafz": "لَيۡلَةِ ٱلۡقَدۡرِ",
+  "root": "ل-ي-ل",
+  "locations": [
+   "97:1:4",
+   "97:1:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص413",
+    "text": "ليلة الشرف، والعظمة، وكتاب المقادير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص751",
+    "text": "يقال: ليل وليلة، وجمعها: ليال وليائل وليلات، وقيل: ليل أليل، وليلة ليلاء.",
     "voice": "own",
     "verified": "auto"
    }
@@ -43,6 +81,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص348",
     "text": "هو جبريل عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص413",
+    "text": "جبريل عليه السلام.",
     "voice": "own",
     "verified": "auto"
    }
@@ -66,6 +111,14 @@
     "text": "أي لكل أمر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص413",
+    "text": "قضاء قدره الله في تلك السنة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَمۡرࣲ»."
    }
   ]
  },
@@ -100,6 +153,14 @@
     "text": "أي ليلة القدر ذات سلامة من الآفات، ولذلك لم يستطع شيطان أن يفتن فيها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص413",
+    "text": "أمن، وسلامة، وتسليم من الملائكة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَلَٰمٌ»."
    }
   ],
   "ishtiqaq": [

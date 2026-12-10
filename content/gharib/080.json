@@ -1,5 +1,96 @@
 [
  {
+  "id": "80-1-1",
+  "lafz": "عَبَسَ",
+  "root": "ع-ب-س",
+  "locations": [
+   "80:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "قطب وجهه، وظهر أثر التغير عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-1-2",
+  "lafz": "وَتَوَلَّىٰٓ",
+  "root": "و-ل-ي",
+  "locations": [
+   "80:1:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "أعرض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-2-2",
+  "lafz": "جَآءَهُ ٱلۡأَعۡمَىٰ",
+  "root": "ج-ي-أ",
+  "locations": [
+   "80:2:2",
+   "80:2:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "لأجل مجيء عبد الله بن أم مكتوم رضي الله عنه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن جَآءَهُ ٱلۡأَعۡمَىٰ»."
+   }
+  ]
+ },
+ {
+  "id": "80-3-4",
+  "lafz": "يَزَّكَّىٰٓ",
+  "root": "ز-ك-و",
+  "locations": [
+   "80:3:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "يتطهر من ذنوبه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "80-6-3",
   "lafz": "تَصَدَّىٰ",
   "root": "ص-د-ي",
@@ -44,6 +135,13 @@
     "text": "تعرض، يقال: تصدى له إذا تعرض له.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "تتعرض له.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -85,6 +183,33 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص335",
     "text": "تشاغل، يقال: تلهيت عن الشيء ولهيت عنه إذا شغلت عنه فتركته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "تتشاغل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-11-1",
+  "lafz": "كَلَّآ",
+  "root": null,
+  "locations": [
+   "80:11:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "ليس الأمر كما فعلت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -194,6 +319,13 @@
     "text": "يعني الملائكة- عليهم السلام- الذين يسفرون بين الله- عز وجل- وبين أنبيائه- صلى الله عليهم- واحدهم سافر. يقال: سفرت بين القوم، إذا مشيت بينهم بالصلح، فجعلت الملائكة- عليهم السلام- إذا نزلت بوحي الله- جل",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "ملائكة كتبة يقومون بالسفارة بين الله وخلقه.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -201,6 +333,26 @@
     "book": "raghib_mufradat",
     "loc": "ص412",
     "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-16-2",
+  "lafz": "بَرَرَةࣲ",
+  "root": "ب-ر-ر",
+  "locations": [
+   "80:16:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "مطيعين لله لا يعصونه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -231,6 +383,14 @@
     "text": "أي لعن.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "لعن الكافر، وعذب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قُتِلَ ٱلۡإِنسَٰنُ»."
    }
   ],
   "ishtiqaq": [
@@ -238,6 +398,94 @@
     "book": "raghib_mufradat",
     "loc": "ص655",
     "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-17-4",
+  "lafz": "أَكۡفَرَهُۥ",
+  "root": "ك-ف-ر",
+  "locations": [
+   "80:17:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "ما أشد كفره!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَآ أَكۡفَرَهُۥ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص714",
+    "text": "الكفر في اللغة: ستر الشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-19-2",
+  "lafz": "نُّطۡفَةٍ",
+  "root": "ن-ط-ف",
+  "locations": [
+   "80:19:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "ماء قليل مهين؛ وهو المني.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص811",
+    "text": "النطفة: الماء الصافي، ويعبر بها عن ماء الرجل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-19-4",
+  "lafz": "فَقَدَّرَهُۥ",
+  "root": "ق-د-ر",
+  "locations": [
+   "80:19:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "خلقه أطوارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص657",
+    "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
     "voice": "own",
     "verified": "auto"
    }
@@ -260,6 +508,14 @@
     "text": "أي سهل خروجه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "سهل له طريق خروجه من بطن أمه، وبين له طريق الخير والشر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلسَّبِيلَ يَسَّرَهُۥ»."
    }
   ],
   "ishtiqaq": [
@@ -314,6 +570,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص336",
     "text": "جعله ذا قبر يوارى فيه وسائر الأشياء تلقى على وجه الأرض. يقال: أقبره، إذا جعل له قبرا، وقبره، إذا دفنه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "جعل له مكانا يقبر فيه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -379,6 +642,13 @@
     "text": "أحياه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص389",
+    "text": "أحياه.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -410,6 +680,14 @@
     "text": "أي لم يقض ما أمره به.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "لم يؤد الكافر ما أمره الله به من الإيمان والطاعة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَمَّا يَقۡضِ مَآ أَمَرَهُۥ»."
    }
   ]
  },
@@ -442,6 +720,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص336",
     "text": "القضب: القت، سمي بذلك لأنه يقضب مرة بعد أخرى، أي يقطع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "علفا للدواب.",
     "voice": "own",
     "verified": "auto"
    }
@@ -501,6 +786,13 @@
     "text": "بساتين نخل غلاظ الأعناق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "عظيمة الأشجار.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -544,6 +836,13 @@
     "text": "الأب: ما رعته الأنعام. ويقال: الأب للبهائم كالفاكهة للناس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "كلأ للبهائم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -578,6 +877,13 @@
     "text": "يعني يوم القيامة تصخ أي تصم، يقال: رجل أصخ وأصلخ إذا كان لا يسمع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "صيحة يوم القيامة التي تصم الآذان من هولها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -603,6 +909,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «لِكُلِّ ٱمۡرِيࣲٕ مِّنۡهُمۡ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "يشغله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُغۡنِيهِ»."
    }
   ]
  },
@@ -637,6 +951,13 @@
     "text": "مضيئة، يقال: أسفر وجهه إذا أضاء، وكذلك أسفر الصبح.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "مستنيرة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -644,6 +965,93 @@
     "book": "raghib_mufradat",
     "loc": "ص412",
     "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-39-2",
+  "lafz": "مُّسۡتَبۡشِرَةࣱ",
+  "root": "ب-ش-ر",
+  "locations": [
+   "80:39:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "فرحة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص124",
+    "text": "البشرة: ظاهر الجلد، والأدمة: باطنه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-40-4",
+  "lafz": "غَبَرَةࣱ",
+  "root": "غ-ب-ر",
+  "locations": [
+   "80:40:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "غبار، وكدورة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص601",
+    "text": "الغابر: الماكث بعد مضي ما هو معه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-41-1",
+  "lafz": "تَرۡهَقُهَا",
+  "root": "ر-ه-ق",
+  "locations": [
+   "80:41:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "تغشاها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص367",
+    "text": "رهقه الأمر: غشيه بقهر، يقال: رهقته وأرهقته",
     "voice": "own",
     "verified": "auto"
    }
@@ -708,6 +1116,13 @@
     "text": "تغشاها غبرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "ذلة، وظلمة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -715,6 +1130,64 @@
     "book": "raghib_mufradat",
     "loc": "ص655",
     "text": "القتر: تقليل النفقة، وهو بإزاء الإسراف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-42-3",
+  "lafz": "ٱلۡكَفَرَةُ",
+  "root": "ك-ف-ر",
+  "locations": [
+   "80:42:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "الجاحدون بقلوبهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص714",
+    "text": "الكفر في اللغة: ستر الشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-42-4",
+  "lafz": "ٱلۡفَجَرَةُ",
+  "root": "ف-ج-ر",
+  "locations": [
+   "80:42:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص390",
+    "text": "العصاة بأعمالهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفجر: شق الشيء شقا واسعا كفجر الإنسان السكر، يقال: فجرته فانفجر وفجرته فتفجر.",
     "voice": "own",
     "verified": "auto"
    }

@@ -39,6 +39,14 @@
     "text": "معناه لا تتقدموا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "لا تتقدموا بقول أو فعل، ولا تقضوا أمرا دون أمر الله ورسوله؛ فتبتدعوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا تُقَدِّمُواْ»."
    }
   ],
   "ishtiqaq": [
@@ -103,6 +111,34 @@
     "text": "أي لئلا تحبط أعمالكم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "كراهة أن تبطل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن تَحۡبَطَ»."
+   }
+  ]
+ },
+ {
+  "id": "49-3-3",
+  "lafz": "يَغُضُّونَ",
+  "root": "غ-ض-ض",
+  "locations": [
+   "49:3:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "يخفضون.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -140,6 +176,14 @@
     "text": "أخلصها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "اختبرها، وصفاها، وأخلصها لتقواه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -147,6 +191,26 @@
     "book": "raghib_mufradat",
     "loc": "ص762",
     "text": "المحن والامتحان نحو الابتلاء، نحو قوله تعالى: فامتحنوهن [الممتحنة/ 10] وقد تقدم الكلام في الابتلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-4-3",
+  "lafz": "يُنَادُونَكَ",
+  "root": "ن-د-ي",
+  "locations": [
+   "49:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "يناديك الأعراب بصوت مرتفع، غليظ، جاف.",
     "voice": "own",
     "verified": "auto"
    }
@@ -196,6 +260,14 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "حجرات زوجاته صلى الله عليه وسلم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡحُجُرَٰتِ»."
    }
   ],
   "ishtiqaq": [
@@ -203,6 +275,94 @@
     "book": "raghib_mufradat",
     "loc": "ص220",
     "text": "الحجر: الجوهر الصلب المعروف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-6-7",
+  "lafz": "بِنَبَإࣲ",
+  "root": "ن-ب-أ",
+  "locations": [
+   "49:6:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "بخبر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص788",
+    "text": "[النبأ]: خبر ذو فائدة عظيمة يحصل به علم أو غلبة ظن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-6-8",
+  "lafz": "فَتَبَيَّنُوٓاْ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "49:6:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "فتثبتوا من خبره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-6-10",
+  "lafz": "تُصِيبُواْ",
+  "root": "ص-و-ب",
+  "locations": [
+   "49:6:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "خشية أن تصيبوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن تُصِيبُواْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص494",
+    "text": "الصواب يقال على وجهين: أحدهما: باعتبار الشيء في نفسه",
     "voice": "own",
     "verified": "auto"
    }
@@ -233,6 +393,13 @@
     "text": "أي لهلكتم ووقعتم في العنت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "لأدى إلى مشقتكم، وعنتكم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -260,6 +427,35 @@
     "book": "samin_umda",
     "loc": "ج1/ص365",
     "text": "أي أوصل محبته إليكم فجعلكم تحبونه وتريدونه على غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-9-9",
+  "lafz": "بَغَتۡ",
+  "root": "ب-غ-ي",
+  "locations": [
+   "49:9:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "اعتدت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص136",
+    "text": "البغي: طلب تجاوز الاقتصاد فيما يتحرى",
     "voice": "own",
     "verified": "auto"
    }
@@ -310,6 +506,13 @@
     "text": "ترجع (زه).",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "ترجع إلى حكم الله ورسوله.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -336,6 +539,13 @@
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص416",
+    "text": "اعدلوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
     "text": "اعدلوا.",
     "voice": "own",
     "verified": "auto"
@@ -366,6 +576,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص298",
     "text": "العادلين في القول والفعل. والإقساط: العدل، كالقسط، بالكسر، بخلاف القاسطين، والقسط، بالفتح، فإنه ضد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "العادلين في أحكامهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -428,6 +645,14 @@
     "text": "جزم لأنه نهى.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص297",
+    "text": "لا يهزأ، وينتقص.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَسۡخَرۡ»."
    }
   ],
   "ishtiqaq": [
@@ -485,6 +710,14 @@
     "text": "أي لا تعيبوا إخوانكم من المسلمين [زه] واللمز: العيب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لا يعب، ولا يطعن بعضكم بعضا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَلۡمِزُوٓاْ»."
    }
   ],
   "ishtiqaq": [
@@ -550,6 +783,14 @@
     "text": "أي لا تداعوا بها أحدا ولا يدعوكم، أي لا تداعوا بها أحدا. والأنباز: الألقاب، واحدها نبز.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لا يدع بعضكم بعضا بما يكره من الألقاب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَنَابَزُواْ بِٱلۡأَلۡقَٰبِۖ»."
    }
   ],
   "ishtiqaq": [
@@ -559,6 +800,106 @@
     "text": "اللقب: اسم يسمى به الإنسان سوى اسمه الأول",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-11-29",
+  "lafz": "بِئۡسَ ٱلِٱسۡمُ ٱلۡفُسُوقُ",
+  "root": "ب-أ-س",
+  "locations": [
+   "49:11:29",
+   "49:11:30",
+   "49:11:31"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "قبح الاسم والصفة الفسوق؛ وهو: السخرية، واللمز، والتنابز.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص153",
+    "text": "البؤس والبأس والبأساء: الشدة والمكروه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-11-32",
+  "lafz": "بَعۡدَ ٱلۡإِيمَٰنِۚ",
+  "root": "ب-ع-د",
+  "locations": [
+   "49:11:32",
+   "49:11:33"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "بعدما دخلتم في الإسلام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَعۡدَ ٱلۡإِيمَٰنِۚ»."
+   }
+  ]
+ },
+ {
+  "id": "49-12-5",
+  "lafz": "كَثِيرࣰا مِّنَ ٱلظَّنِّ",
+  "root": "ك-ث-ر",
+  "locations": [
+   "49:12:5",
+   "49:12:6",
+   "49:12:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "هو ظن السوء بالمؤمنين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص541",
+    "text": "وأحسَِبُهُ \"فَوْعلا\" من الكثْرة",
+    "voice": "own",
+    "verified": true
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص378",
+    "text": "فالكوثر مبالغةٌ في الكثير زيدت الواو دلالةً على ذلك",
+    "voice": "own",
+    "verified": true,
+    "note": "وتمامه: «كزيادتها في الجوهر»."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص703",
+    "text": "قيل: هو نهر في الجنّة يتشعّب عنه الأنهار، وقيل: بل هو الخير العظيم الذي أعطاه النبيّ ﷺ",
+    "voice": "own",
+    "verified": true,
+    "note": "ثم: «ويقال: تكوثر الشيء: كثر كثرة متناهية»."
    }
   ]
  },
@@ -599,6 +940,14 @@
     "text": "أي لا تبحثوا عن الأخبار، ومنه سمي الجاسوس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لا تفتشوا عن عورات المسلمين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَجَسَّسُواْ»."
    }
   ]
  },
@@ -621,6 +970,14 @@
     "text": "الغيبة: أن يقال في الرجل من خلفه ما فيه، وإذا استقبل به فتلك المجاهرة. وإذا قيل ما ليس فيه فذلك البهت (زه) وظاهره أن البهت مباين للغيبة لأنه جعله قسيمها، وهو ظاهر الحديث، وأما ما يقتضيه كلامهم فهو أخص منها لأنه قسم منها، والله أعلم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لا يقل أحدكم في أخيه الغائب ما يكره.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا يَغۡتَب»."
    }
   ],
   "ishtiqaq": [
@@ -694,6 +1051,26 @@
   ]
  },
  {
+  "id": "49-13-10",
+  "lafz": "وَقَبَآئِلَ",
+  "root": "ق-ب-ل",
+  "locations": [
+   "49:13:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "القبيلة: الجماعة دون الشعب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "49-13-11",
   "lafz": "لِتَعَارَفُوٓاْۚ",
   "root": "ع-ر-ف",
@@ -717,6 +1094,35 @@
     "book": "raghib_mufradat",
     "loc": "ص560",
     "text": "المعرفة والعرفان: إدراك الشيء بتفكر وتدبر لأثره",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-14-2",
+  "lafz": "ٱلۡأَعۡرَابُ",
+  "root": "ع-ر-ب",
+  "locations": [
+   "49:14:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "البدو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص556",
+    "text": "العرب: ولد إسماعيل، والأعراب جمعه في الأصل، وصار ذلك اسما لسكان البادية.",
     "voice": "own",
     "verified": "auto"
    }
@@ -798,6 +1204,14 @@
     "text": "ويألتكم، أي ينقصكم، يقال: لات يليت، وألت يألت، لغتان.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لا ينقصكم من ثواب أعمالكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَلِتۡكُم مِّنۡ أَعۡمَٰلِكُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -827,6 +1241,14 @@
     "text": "لم يشكوا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص298",
+    "text": "لم يشكوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَمۡ يَرۡتَابُواْ»."
    }
   ],
   "ishtiqaq": [

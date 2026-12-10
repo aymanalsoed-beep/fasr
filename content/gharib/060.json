@@ -1,5 +1,34 @@
 [
  {
+  "id": "60-1-8",
+  "lafz": "أَوۡلِيَآءَ",
+  "root": "و-ل-ي",
+  "locations": [
+   "60:1:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "خلصاء وأحباء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "60-1-9",
   "lafz": "تُلۡقُونَ إِلَيۡهِم بِٱلۡمَوَدَّةِ",
   "root": "ل-ق-ي",
@@ -23,6 +52,44 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص461",
     "text": "أي تلقون إليهم المودة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "تفضون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تُلۡقُونَ»."
+   }
+  ]
+ },
+ {
+  "id": "60-1-22",
+  "lafz": "تُؤۡمِنُواْ",
+  "root": "أ-م-ن",
+  "locations": [
+   "60:1:22"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "لأجل إيمانكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن تُؤۡمِنُواْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص90",
+    "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
     "voice": "own",
     "verified": "auto"
    }
@@ -82,6 +149,14 @@
     "text": "سواء السبيل: وسط الطريق، وقصد الطريق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "أخطأ طريق الهدى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ضَلَّ سَوَآءَ ٱلسَّبِيلِ»."
    }
   ]
  },
@@ -102,6 +177,13 @@
     "text": "يثقفوكم: يظفورا بكم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "يظفروا بكم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -109,6 +191,65 @@
     "book": "raghib_mufradat",
     "loc": "ص173",
     "text": "الثقف: الحذق في إدراك الشيء وفعله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-2-6",
+  "lafz": "وَيَبۡسُطُوٓاْ",
+  "root": "ب-س-ط",
+  "locations": [
+   "60:2:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "يمدوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص122",
+    "text": "بسط الشيء: نشره وتوسيعه، فتارة يتصور منه الأمران",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-3-8",
+  "lafz": "يَفۡصِلُ بَيۡنَكُمۡۚ",
+  "root": "ف-ص-ل",
+  "locations": [
+   "60:3:8",
+   "60:3:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "يفرق بين المطيعين، والعاصين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص638",
+    "text": "الفصل: إبانة أحد الشيئين من الآخر: حتى يكون بينهما فرجة",
     "voice": "own",
     "verified": "auto"
    }
@@ -142,6 +283,44 @@
     "text": "أي عبرة وائتمام.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "قدوة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُسۡوَةٌ»."
+   }
+  ]
+ },
+ {
+  "id": "60-4-14",
+  "lafz": "بُرَءَٰٓؤُاْ",
+  "root": "ب-ر-أ",
+  "locations": [
+   "60:4:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "بريئون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بُرَءَٰٓؤُاْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص121",
+    "text": "أصل البرء والبراء والتبري: التقصي مما يكره مجاورته",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -162,6 +341,94 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص461",
     "text": "قال قتادة: \"ائتسوا بأمر إبراهيم كله إلا في استغفاره لأبيه: فلا تأتسوا به في ذلك؛ لأنه كان عن موعدة منه له \".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "لكن لا تقتدوا بإبراهيم حين قال.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «إِلَّا قَوۡلَ إِبۡرَٰهِيمَ»."
+   }
+  ]
+ },
+ {
+  "id": "60-4-50",
+  "lafz": "أَنَبۡنَا",
+  "root": "ن-و-ب",
+  "locations": [
+   "60:4:50"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "رجعنا بالتوبة، والطاعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص827",
+    "text": "النوب: رجوع الشيء مرة بعد أخرى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-4-52",
+  "lafz": "ٱلۡمَصِيرُ",
+  "root": "ص-ي-ر",
+  "locations": [
+   "60:4:52"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "المرجع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-5-4",
+  "lafz": "فِتۡنَةࣰ لِّلَّذِينَ كَفَرُواْ",
+  "root": "ف-ت-ن",
+  "locations": [
+   "60:5:4",
+   "60:5:5",
+   "60:5:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "بعذابك لنا، أو تسليط الكفار علينا، فيقولون: لو كان هؤلاء على حق، ما أصابهم العذاب، فيزدادوا كفرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص623",
+    "text": "أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار.",
     "voice": "own",
     "verified": "auto"
    }
@@ -191,6 +458,252 @@
     "book": "raghib_mufradat",
     "loc": "ص235",
     "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-6-9",
+  "lafz": "يَرۡجُواْ",
+  "root": "ر-ج-و",
+  "locations": [
+   "60:6:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "يطمع في الخير من الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَرۡجُواْ ٱللَّهَ»."
+   }
+  ]
+ },
+ {
+  "id": "60-6-14",
+  "lafz": "يَتَوَلَّ",
+  "root": "و-ل-ي",
+  "locations": [
+   "60:6:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص338",
+    "text": "يعرض عن الاقتداء بالأنبياء، ويوال أعداء الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-6-19",
+  "lafz": "ٱلۡحَمِيدُ",
+  "root": "ح-م-د",
+  "locations": [
+   "60:6:19"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "المحمود في ذاته، وصفاته، وأفعاله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص254",
+    "text": "/ 15]، إلا حميما وغساقا [عم/ 25]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-7-10",
+  "lafz": "مَّوَدَّةࣰۚ",
+  "root": "و-د-د",
+  "locations": [
+   "60:7:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "محبة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص860",
+    "text": "الود: محبة الشيء، وتمني كونه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-8-15",
+  "lafz": "تَبَرُّوهُمۡ",
+  "root": "ب-ر-ر",
+  "locations": [
+   "60:8:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "تكرموهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-8-16",
+  "lafz": "وَتُقۡسِطُوٓاْ",
+  "root": "ق-س-ط",
+  "locations": [
+   "60:8:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "تعدلوا فيهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسط: هو النصيب بالعدل كالنصف والنصفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-8-21",
+  "lafz": "ٱلۡمُقۡسِطِينَ",
+  "root": "ق-س-ط",
+  "locations": [
+   "60:8:21"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "العادلين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسط: هو النصيب بالعدل كالنصف والنصفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-9-12",
+  "lafz": "وَظَٰهَرُواْ",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "60:9:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "عاونوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَظَٰهَرُواْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-9-16",
+  "lafz": "تَوَلَّوۡهُمۡۚ",
+  "root": "و-ل-ي",
+  "locations": [
+   "60:9:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "أن تنصروهم، وتودوهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن تَوَلَّوۡهُمۡۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
     "voice": "own",
     "verified": "auto"
    }
@@ -234,6 +747,13 @@
     "text": "فاختبروهن.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "فاختبروهن؛ لتعلموا صدق إيمانهن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -241,6 +761,86 @@
     "book": "raghib_mufradat",
     "loc": "ص762",
     "text": "المحن والامتحان نحو الابتلاء، نحو قوله تعالى: فامتحنوهن [الممتحنة/ 10] وقد تقدم الكلام في الابتلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-27",
+  "lafz": "وَءَاتُوهُم مَّآ أَنفَقُواْۚ",
+  "root": "أ-ت-ي",
+  "locations": [
+   "60:10:27",
+   "60:10:28",
+   "60:10:29"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "وأعطوا أزواج اللاتي أسلمن مثل ما أنفقوا عليهن من المهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-31",
+  "lafz": "جُنَاحَ",
+  "root": "ج-ن-ح",
+  "locations": [
+   "60:10:31"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "إثم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص206",
+    "text": "الجناح: جناح الطائر، يقال: جنح الطائر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-37",
+  "lafz": "أُجُورَهُنَّۚ",
+  "root": "أ-ج-ر",
+  "locations": [
+   "60:10:37"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "مهورهن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص64",
+    "text": "الأجر والأجرة: ما يعود من ثواب العمل دنيويا كان أو أخرويا",
     "voice": "own",
     "verified": "auto"
    }
@@ -285,6 +885,13 @@
     "text": "أي بحبالهن. والعصم: الحبال، واحدها: عصمة. وكل ما أمسك شيئا، فقد عصمه، يقول: لا ترغبوا فيهن.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "بعقود نكاح زوجاتكم الكافرات.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -323,6 +930,14 @@
     "text": "أي اسألوا أهل مكة أن يردوا عليكم مهور النساء اللاتي يخرجن إليهم مرتدات.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "واطلبوا من المشركين مهور نسائكم المرتدات اللواتي لحقن بهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَسۡـَٔلُواْ مَآ أَنفَقۡتُمۡ»."
    }
   ]
  },
@@ -376,6 +991,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَإِن فَاتَكُمۡ شَيۡءࣱ مِّنۡ أَزۡوَٰجِكُمۡ إِلَى ٱلۡكُفَّارِ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "انفلتت واحدة بردة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِن فَاتَكُمۡ شَيۡءࣱ مِّنۡ أَزۡوَٰجِكُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -411,6 +1034,13 @@
     "book": "yazidi_gharib",
     "loc": "ص379",
     "text": "أصبتم عقبى منهنّ أي صار الأمر إليكم بعدهنّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "فظفرتم بالكفار، وغنمتم منهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -456,6 +1086,35 @@
   ]
  },
  {
+  "id": "60-12-6",
+  "lafz": "يُبَايِعۡنَكَ",
+  "root": "ب-ي-ع",
+  "locations": [
+   "60:12:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص339",
+    "text": "يعاهدنك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص155",
+    "text": "البيع: إعطاء المثمن وأخذ الثمن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "60-12-21",
   "lafz": "يَأۡتِينَ بِبُهۡتَٰنࣲ يَفۡتَرِينَهُۥ بَيۡنَ أَيۡدِيهِنَّ وَأَرۡجُلِهِنَّ",
   "root": "أ-ت-ي",
@@ -478,6 +1137,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَلَا يَأۡتِينَ بِبُهۡتَٰنࣲ يَفۡتَرِينَهُۥ بَيۡنَ أَيۡدِيهِنَّ وَأَرۡجُلِهِنَّ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص340",
+    "text": "بأن يلحقن بأزواجهن أولادا ليسوا منهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِبُهۡتَٰنࣲ يَفۡتَرِينَهُۥ»."
    }
   ]
  },
@@ -498,6 +1165,36 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص463",
     "text": "أي في أمر تأمرهن به. وأمر رسول الله -صلى الله عليه وعلى آله وسلم- كله معروف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-13-5",
+  "lafz": "تَتَوَلَّوۡاْ",
+  "root": "و-ل-ي",
+  "locations": [
+   "60:13:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص340",
+    "text": "لا تجعلوهم أولياء، وأخلاء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا تَتَوَلَّوۡاْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
     "voice": "own",
     "verified": "auto"
    }

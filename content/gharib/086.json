@@ -37,6 +37,13 @@
     "text": "هو النجم، سمي بذلك لأنه يطرق، أي يطلع ليلا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "النجم الذي يطلع ليلا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -94,6 +101,13 @@
     "text": "المضيء [زه] بلغة قريش.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "المضيء المتوهج.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -101,6 +115,77 @@
     "book": "raghib_mufradat",
     "loc": "ص173",
     "text": "الثاقب: المضيء الذي يثقب بنوره وإضاءته ما يقع عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "86-4-2",
+  "lafz": "كُلُّ نَفۡسࣲ",
+  "root": "ك-ل-ل",
+  "locations": [
+   "86:4:2",
+   "86:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "ما كل نفس إلا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «إِن كُلُّ نَفۡسࣲ لَّمَّا»."
+   }
+  ]
+ },
+ {
+  "id": "86-4-6",
+  "lafz": "حَافِظࣱ",
+  "root": "ح-ف-ظ",
+  "locations": [
+   "86:4:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "ملك يحفظ أعمالها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص244",
+    "text": "الحفظ يقال تارة لهيئة النفس التي بها يثبت ما يؤدي إليه الفهم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "86-6-4",
+  "lafz": "دَافِقࣲ",
+  "root": "د-ف-ق",
+  "locations": [
+   "86:6:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "منصب بسرعة في الرحم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -121,6 +206,13 @@
     "book": "samin_umda",
     "loc": "ج2/ص346",
     "text": "يعني أن الماء الذي يخلق منه الإنسان هذا مقره صلب الرجل",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "الظهر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -180,6 +272,13 @@
     "text": "جمع تريبة، وهي موضع القلادة من الصدر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "عظام الصدر.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -187,6 +286,35 @@
     "book": "raghib_mufradat",
     "loc": "ص165",
     "text": "التراب معروف، قال تعالى: أإذا كنا ترابا [الرعد/ 5]، وقال تعالى: خلقكم من تراب [فاطر/ 11]، اليتني كنت ترابا [النبأ/ 40].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "86-8-3",
+  "lafz": "رَجۡعِهِۦ",
+  "root": "ر-ج-ع",
+  "locations": [
+   "86:8:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "رده حيا بعد الموت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص342",
+    "text": "الرجوع: العود إلى ما كان منه البدء",
     "voice": "own",
     "verified": "auto"
    }
@@ -211,6 +339,14 @@
     "text": "أي تختبر سرائر القلوب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "تختبر، وتكشف ضمائر القلوب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تُبۡلَى ٱلسَّرَآئِرُ»."
    }
   ],
   "ishtiqaq": [
@@ -280,6 +416,14 @@
     "text": "أي تبتدئ بالمطر، ثم ترجع به في كل عام. وقال أبو عبيدة: الرجع: الماء، وأنشد للمتنخل يصف السيف",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "صاحبة المطر المتكرر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَاتِ ٱلرَّجۡعِ»."
    }
   ],
   "ishtiqaq": [
@@ -332,6 +476,14 @@
     "text": "الأرض ذات الصدع: [أي] تصدع بالنبات.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "ذات التشقق بالنبات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَاتِ ٱلصَّدۡعِ»."
    }
   ],
   "ishtiqaq": [
@@ -359,6 +511,13 @@
     "book": "samin_umda",
     "loc": "ج3/ص233",
     "text": "أي بين ظاهر، يفصل به بين الأشياء لا التباس ولا لبس فيه",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "فاصل بين الحق، والباطل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -495,6 +654,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص341–342",
     "text": "أي إمهالا قليلا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص399",
+    "text": "قليلا.",
     "voice": "own",
     "verified": "auto"
    }
