@@ -1,0 +1,254 @@
+[
+ {
+  "id": "82-1-3",
+  "lafz": "ٱنفَطَرَتۡ",
+  "root": "ف-ط-ر",
+  "locations": [
+   "82:1:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518",
+    "text": "انشقت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص113",
+    "text": "انفطرت: انشقت. اتسق القمر [في قوله تعالى. {والقمر إذا اتسق} ]: إذا تم وامتلأ في الليالي البيض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "انشقت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص640",
+    "text": "أصل الفطر: الشق طولا، يقال: فطر فلان كذا فطرا، وأفطر هو فطورا، وانفطر انفطارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-2-3",
+  "lafz": "ٱنتَثَرَتۡ",
+  "root": "ن-ث-ر",
+  "locations": [
+   "82:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص140",
+    "text": "أي تفرقت ورمي بها من مقارها، ونثر الشيء: نشره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص790",
+    "text": "نثر الشيء: نشره وتفريقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-3-3",
+  "lafz": "فُجِّرَتۡ",
+  "root": "ف-ج-ر",
+  "locations": [
+   "82:3:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518",
+    "text": "أي فجر بعضها إلى بعض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "أي فجر بعضها إلى بعض، أي فتح وصارت كلها بحرا واحدا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفجر: شق الشيء شقا واسعا كفجر الإنسان السكر، يقال: فجرته فانفجر وفجرته فتفجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-4-3",
+  "lafz": "بُعۡثِرَتۡ",
+  "root": "ب-ع-ث-ر",
+  "locations": [
+   "82:4:3"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص288",
+    "text": "أثيرت، يقول الرجل للرجل: بعثرت حوضى، جعلت أسفله أعلاه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518",
+    "text": "قلبت وأخرج ما فيها. يقال: بعثرت المتاع وبحثرته؛ إذا جعلت أسفله أعلاه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص130",
+    "text": "بعثرت: [أي] القبور، أي بحترت وأثيرت [أي قلبت] وأخرج ما فيها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص133",
+    "text": "أي: قلب ترابها وأثير ما فيها، ومن رأى تركيب الرباعي والخماسي من ثلاثيين",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "أي بحثرت وأثيرت فأخرج ما فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص133",
+    "text": "قال الله تعالى: وإذا القبور بعثرت [الانفطار/ 4]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-7-4",
+  "lafz": "فَعَدَلَكَ",
+  "root": "ع-د-ل",
+  "locations": [
+   "82:7:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518",
+    "text": "قوم خلقك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518",
+    "text": "بالتخفيف؛ أراد: صرفك إلى ما شاء من الصور في الحسن والقبح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "بالتشديد: قوم خلقك، وبالتخفيف صرفك إلى ما شاء من الصور في الحسن والقبح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص551",
+    "text": "العدالة والمعادلة: لفظ يقتضي معنى المساواة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-9-3",
+  "lafz": "تُكَذِّبُونَ بِٱلدِّينِ",
+  "root": "ك-ذ-ب",
+  "locations": [
+   "82:9:3",
+   "82:9:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص518–519",
+    "text": "أي بالجزاء والحساب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "82-18-3",
+  "lafz": "أَدۡرَىٰكَ مَا يَوۡمُ ٱلدِّينِ",
+  "root": "د-ر-ي",
+  "locations": [
+   "82:18:3",
+   "82:18:4",
+   "82:18:5",
+   "82:18:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص288–289",
+    "text": "توعد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

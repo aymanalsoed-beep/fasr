@@ -1,0 +1,570 @@
+[
+ {
+  "id": "70-1-1",
+  "lafz": "سَأَلَ سَآئِلُۢ",
+  "root": "س-أ-ل",
+  "locations": [
+   "70:1:1",
+   "70:1:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485",
+    "text": "سأل سائل. أي دعا داع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-1-3",
+  "lafz": "بِعَذَابࣲ وَاقِعࣲ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "70:1:3",
+   "70:1:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485",
+    "text": "يريد: معارج الملائكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-2-4",
+  "lafz": "دَافِعࣱ",
+  "root": "د-ف-ع",
+  "locations": [
+   "70:2:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص316",
+    "text": "أي: حام، والمدفع: الذي يدفعه كل أحد، والدفعة من المطر، والدفاع من السيل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص316",
+    "text": "الدفع إذا عدي بإلى اقتضى معنى الإنالة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-8-4",
+  "lafz": "كَٱلۡمُهۡلِ",
+  "root": "م-ه-ل",
+  "locations": [
+   "70:8:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485",
+    "text": "ما أذيب من الفضة والنحاس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-9-1",
+  "lafz": "وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ",
+  "root": "ك-و-ن",
+  "locations": [
+   "70:9:1",
+   "70:9:2",
+   "70:9:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485",
+    "text": "أي كالصوف. وذلك: أنها تبس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-10-2",
+  "lafz": "يَسۡـَٔلُ حَمِيمٌ حَمِيمࣰا",
+  "root": "س-أ-ل",
+  "locations": [
+   "70:10:2",
+   "70:10:3",
+   "70:10:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485",
+    "text": "أي لا يسأل ذو قرابة عن قرابته؛ ولكنهم {يبصرونهم} أي يعرفونهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-11-7",
+  "lafz": "عَذَابِ يَوۡمِئِذِۭ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "70:11:7",
+   "70:11:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص269",
+    "text": "فمن جر الميم أضاف العذاب إلى اليوم إلى إذ ومن فتح الميم جعل الميم حرفا من وسطه كلمة لا يستعنى بالإضافة إلى إذ فيجرها وينون فيها..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-13-1",
+  "lafz": "وَفَصِيلَتِهِ",
+  "root": "ف-ص-ل",
+  "locations": [
+   "70:13:1"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص269",
+    "text": "دون القبيلة، الشعوب أكثر من القبائل ثم الفصيلة، فخذه التى تؤويه..",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "قالت قتيلة ماله... قد جللت شيبا شواته",
+      "n": "الأعشى"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص485–486",
+    "text": "عشيرته الأدنون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص365",
+    "text": "فصيلته: عشيرته الأدنون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص322",
+    "text": "عشيرته الأدنون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص638",
+    "text": "الفصل: إبانة أحد الشيئين من الآخر: حتى يكون بينهما فرجة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-14-3",
+  "lafz": "ٱلۡأَرۡضِ",
+  "root": "أ-ر-ض",
+  "locations": [
+   "70:14:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص470",
+    "text": "نفر: [جماعة] ما بين الثلاثة إلى العشرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص73",
+    "text": "الأرض: الجرم المقابل للسماء، وجمعه أرضون، ولا تجيء مجموعة في القرآن، ويعبر بها عن أسفل الشيء، كما يعبر بالسماء عن أعلاه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-16-1",
+  "lafz": "نَزَّاعَةࣰ لِّلشَّوَىٰ",
+  "root": "ن-ز-ع",
+  "locations": [
+   "70:16:1",
+   "70:16:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486",
+    "text": "يريد: جلود الرءوس. واحدها: \"شواة\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص322",
+    "text": "جمع شواة، وهي فلقة الرأس [زه] أو هي جعله في الوعاء. يقال: أوعيت المتاع في الوعاء، إذا جعلته فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص798",
+    "text": "نزع الشيء: جذبه من مقره كنزع القوس عن كبده، ويستعمل ذلك في الأعراض، ومنه: نزع العداوة والمحبة من القلب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-19-4",
+  "lafz": "هَلُوعًا",
+  "root": "ه-ل-ع",
+  "locations": [
+   "70:19:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص270",
+    "text": "قد فسرها الله: لا يصبر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486",
+    "text": "الشديد الجزع. والاسم: \"الهلاع\". ومنه يقال: ناقة هلواع؛ إذا كانت ذكية حديدة النفس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص322",
+    "text": "هو كما فسر الله، عز وجل، وقيل: لا يصبر إذا مسه الخير ولا يصبر إذا مسه الشر. والهلوع: الضجور الجزوع. والهلع: أسوأ الجزع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-20-2",
+  "lafz": "مَسَّهُ ٱلشَّرُّ",
+  "root": "م-س-س",
+  "locations": [
+   "70:20:2",
+   "70:20:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص270",
+    "text": "والهلاع مصدره وهو أسوأ الجزع..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص766",
+    "text": "المس كاللمس لكن اللمس قد يقال لطلب الشيء وإن لم يوجد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-36-5",
+  "lafz": "مُهۡطِعِينَ",
+  "root": "ه-ط-ع",
+  "locations": [
+   "70:36:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص270",
+    "text": "مسرعين..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص843",
+    "text": "هطع الرجل ببصره: إذا صوبه، وبعير مهطع: إذا صوب عنقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-37-5",
+  "lafz": "عِزِينَ",
+  "root": "ع-ز-و",
+  "locations": [
+   "70:37:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص270",
+    "text": "جماع عزة مثل ثبة وثبين وهى جماعات فى تفرقة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486",
+    "text": "جماعات.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص347",
+    "text": "عزين: جماعات في تفرقة، واحدتها عزة. [العشار]: الحوامل من الإبل، واحدها عشراء، وهي التي أتى عليها في الحمل عشرة أشهر، ثم لا يزال ذلك اسمها حتى تضع، وبعدها تضع. وهي من أنفس الإبل عندهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص322–323",
+    "text": "أي جماعات في تفرقة، واحدها: عزة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-40-4",
+  "lafz": "ٱلۡمَشَٰرِقِ وَٱلۡمَغَٰرِبِ",
+  "root": "ش-ر-ق",
+  "locations": [
+   "70:40:4",
+   "70:40:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص429",
+    "text": "المشارق والمغارب: مشارق الصيف والشتاء ومغاربهما، وإنما جمع لاختلاف مشرق كل يوم ومغربه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص323",
+    "text": "يعني مشارق الصيف والشتاء ومغارها، وإنما جمع لاختلاف مشرق كل يوم ومغربه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص451",
+    "text": "شرقت الشمس شروقا: طلعت، وقيل: لا أفعل ذلك ما ذر شارق، وأشرقت: أضاءت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-42-1",
+  "lafz": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ",
+  "root": "و-ذ-ر",
+  "locations": [
+   "70:42:1",
+   "70:42:2",
+   "70:42:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص270",
+    "text": "مجازه: الوعيد..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-43-8",
+  "lafz": "نُصُبࣲ",
+  "root": "ن-ص-ب",
+  "locations": [
+   "70:43:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486",
+    "text": "و \"النصب\":. حجر ينصب ويذبح عنده؛ أو صنم يقال له: نصب ونصب ونصب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص807",
+    "text": "نصب الشيء: وضعه وضعا ناتئا كنصب الرمح",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-43-9",
+  "lafz": "يُوفِضُونَ",
+  "root": "و-ف-ض",
+  "locations": [
+   "70:43:9"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص486–487",
+    "text": "يسرعون. و\"الإيفاض\": الإسراع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص539",
+    "text": "يوفضون: يسرعون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص877",
+    "text": "أي: يسرعون، وقيل: الأوفاض الفرق من الناس المستعجلة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص323",
+    "text": "يسرعون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص877",
+    "text": "الإيفاض: الإسراع، وأصله أن يعدو من عليه الوفضة، وهي الكنانة تتخشخش عليه، وجمعها: الوفاض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

@@ -59,7 +59,7 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
         <summary><h3>المعنى في كتب الغريب</h3><span class="meta">{gh.length ? `${ar(allNuqul.length)} نقول، مرتبة بوفيات أصحابها` : 'لم يُدخل لهذه الكلمة بعد'}</span></summary>
         {gh.length ? (
           <>
-            {gh.map((g) => g.status !== 'published' && <p class="notice">مسودة: النقول مطابقة للمطبوع، ولم تمر بعد على المراجعة العلمية.</p>)}
+            {gh.slice(0, 1).map((g) => g.status !== 'published' && <p class="notice">{(g as any).auto ? 'مسودة آلية: جُمعت النقول من النسخ الرقمية لكتب الغريب بأرقام صفحات المطبوع، ولم تمر بعد على المراجعة العلمية.' : 'مسودة: النقول مطابقة للمطبوع، ولم تمر بعد على المراجعة العلمية.'}</p>)}
             {gh.some((g) => g.implicit) && <p class="naql-note">فسّرته الكتب ضمن تفسير لفظ آخر، فلا يُعد غريبًا مستقلًا.</p>}
             {nuqul.map((n) => <Naql naql={n} />)}
             {modern.length > 0 && (

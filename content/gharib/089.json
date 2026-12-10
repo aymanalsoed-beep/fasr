@@ -1,0 +1,653 @@
+[
+ {
+  "id": "89-2-1",
+  "lafz": "وَلَيَالٍ عَشۡرࣲ",
+  "root": "ل-ي-ل",
+  "locations": [
+   "89:2:1",
+   "89:2:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526",
+    "text": "يعني: عشر الأضحى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص405",
+    "text": "ليال عشر: عشر الأضحى. {والشفع}: يوم الأضحى. {والوتر}: يوم عرفة].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "عشر الأضحى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص751",
+    "text": "يقال: ليل وليلة، وجمعها: ليال وليائل وليلات، وقيل: ليل أليل، وليلة ليلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-3-2",
+  "lafz": "وَٱلۡوَتۡرِ",
+  "root": "و-ت-ر",
+  "locations": [
+   "89:3:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297",
+    "text": "الشفع الزكاة وهو الزوج والوتر الخسا وهو الفرد",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "إذا نحن فى تعداد خصلك لم نقل... خسا أو زكا أعيين منا المعددا",
+      "n": "الكميت"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526",
+    "text": "يوم الأضحى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلشَّفۡعِ»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526",
+    "text": "يوم عرفة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص290",
+    "text": "الشفع والوتر: الشفع في اللغة اثنان.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص290",
+    "text": "والوتر: واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص405",
+    "text": "{والشفع}: يوم الأضحى. {والوتر}: يوم عرفة].",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلشَّفۡعِ»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص405",
+    "text": "{والوتر}: يوم عرفة].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "هو في اللغة اثنان.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلشَّفۡعِ»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "واحد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص853",
+    "text": "الوتر في العدد خلاف الشفع، وقد تقدم الكلام فيه في قوله: والشفع والوتر [الفجر/ 3] وأوتر في الصلاة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-4-1",
+  "lafz": "وَٱلَّيۡلِ إِذَا يَسۡرِ",
+  "root": "ل-ي-ل",
+  "locations": [
+   "89:4:1",
+   "89:4:2",
+   "89:4:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297",
+    "text": "العرب تحذف هذه الياء فى هذه فى موضع الرفع ومثل ذلك «لا أدر»..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526",
+    "text": "أي يسرى فيه. كما يقال: ليل نائم؛ أي ينام فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص751",
+    "text": "يقال: ليل وليلة، وجمعها: ليال وليائل وليلات، وقيل: ليل أليل، وليلة ليلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-5-6",
+  "lafz": "حِجۡرٍ",
+  "root": "ح-ج-ر",
+  "locations": [
+   "89:5:6"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297",
+    "text": "لذى حجر وعقل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526",
+    "text": "أي لذي عقل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "أي لذي عقل والحجر يقع على ستة أوجه: الحرام، وديار ثمود، والعقل وقد ذكرت الثلاثة. وحجر الكعبة، والفرس الأنثى، وحجر القميص وحجره لغتان، لكن الفتح أفصح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص220",
+    "text": "الحجر: الجوهر الصلب المعروف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-6-6",
+  "lafz": "بِعَادٍ",
+  "root": "ع-و-د",
+  "locations": [
+   "89:6:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297",
+    "text": "يقال: هما عادان عاد الأخيرة وعاد الأولى وهى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص593",
+    "text": "العود: الرجوع إلى الشيء بعد الانصراف عنه إما انصرافا بالذات، أو بالقول والعزيمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-7-3",
+  "lafz": "ٱلۡعِمَادِ",
+  "root": "ع-م-د",
+  "locations": [
+   "89:7:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297",
+    "text": "ذات الطول ويقال: رجل معمد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص585",
+    "text": "أي: الذي كانوا يعتمدونه، يقال: عمدت الشيء: إذا أسندته، وعمدت الحائط مثله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص585",
+    "text": "العمد: قصد الشيء والاستناد إليه، والعماد: ما يعتمد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-9-3",
+  "lafz": "جَابُواْ ٱلصَّخۡرَ",
+  "root": "ج-و-ب",
+  "locations": [
+   "89:9:3",
+   "89:9:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص297–298",
+    "text": "نقبوا، ويجوب الفلاة أيضا يدخل فيها ويقطعها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص526–527",
+    "text": "نقبوه واتخذوا منه بيوتا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص177",
+    "text": "جابوا الصخر بالواد: خرقوا الصخر، فاتخذوا فيه بيوتا. ويقال: جابوا: قطعوا الصخر فابتنوه بيوتا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "خرقوا الصخر فاتخذوا فيه بيوتا. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص210",
+    "text": "الجوب: قطع الجوبة، وهي كالغائط من الأرض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-10-3",
+  "lafz": "ٱلۡأَوۡتَادِ",
+  "root": "و-ت-د",
+  "locations": [
+   "89:10:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص371",
+    "text": "فرعون ذي الأوتاد: كان يمد الرجل بين أربعة أوتاد حتى يموت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص853",
+    "text": "الوتد والوتد، وقد وتدته أتده وتدا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-13-4",
+  "lafz": "سَوۡطَ عَذَابٍ",
+  "root": "س-و-ط",
+  "locations": [
+   "89:13:4",
+   "89:13:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "السوط: اسم للعذاب وإن لم يكن ثمة ضرب بسوط.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص434",
+    "text": "السوط: الجلد المضفور الذي يضرب به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-14-3",
+  "lafz": "لَبِٱلۡمِرۡصَادِ",
+  "root": "ر-ص-د",
+  "locations": [
+   "89:14:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص343",
+    "text": "أي لبالطريق المعلم الذي يرتصدون به. والمرصاد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص355",
+    "text": "الرصد: الاستعداد للترقب، يقال: رصد له، وترصد، وأرصدته له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-16-5",
+  "lafz": "فَقَدَرَ عَلَيۡهِ رِزۡقَهُۥ",
+  "root": "ق-د-ر",
+  "locations": [
+   "89:16:5",
+   "89:16:6",
+   "89:16:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص527",
+    "text": "أي ضيق عليه. يقال: قدرت عليه رزقه، وقترته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص657",
+    "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-19-2",
+  "lafz": "ٱلتُّرَاثَ",
+  "root": "و-ر-ث",
+  "locations": [
+   "89:19:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص527",
+    "text": "الميراث. والتاء فيه منقلبة عن واو. كما قالوا: تجاه؛ والأصل: وجاه. وقالوا: تخمة؛ والأصل: وخمة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص166",
+    "text": "تراث: ميراث.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "الميراث.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص863",
+    "text": "الوراثة والإرث: انتقال قنية إليك عن غيرك من غير عقد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-19-3",
+  "lafz": "أَكۡلࣰا لَّمࣰّا",
+  "root": "أ-ك-ل",
+  "locations": [
+   "89:19:3",
+   "89:19:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص298",
+    "text": "تقول: لممته أجمع أي أتيت على آخره..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص527",
+    "text": "أي شديدا. وهو من قولك: لممت الشيء؛ إذا جمعته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "يعني أكلا شديدا، يقال: لممت الشيء، إذا أتيت على آخره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص80",
+    "text": "الأكل: تناول المطعم، وعلى طريق التشبيه قيل: أكلت النار الحطب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-20-3",
+  "lafz": "حُبࣰّا جَمࣰّا",
+  "root": "ح-ب-ب",
+  "locations": [
+   "89:20:3",
+   "89:20:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص298",
+    "text": "كثيرا شديدا:.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص527",
+    "text": "أي كثيرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-21-3",
+  "lafz": "دُكَّتِ ٱلۡأَرۡضُ",
+  "root": "د-ك-ك",
+  "locations": [
+   "89:21:3",
+   "89:21:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص527–528",
+    "text": "دقت جبالها وأنشازها، حتى استوت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص225",
+    "text": "دكت الأرض دكا: أي دقت جبالها وأنشازها حتى / استوت مع وجه الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-24-4",
+  "lafz": "لِحَيَاتِي",
+  "root": "ح-ي-ي",
+  "locations": [
+   "89:24:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص478",
+    "text": "يعني به الحياة الأخروية الدائمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "89-25-1",
+  "lafz": "فَيَوۡمَئِذࣲ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدࣱ",
+  "root": "ي-و-م",
+  "locations": [
+   "89:25:1",
+   "89:25:2",
+   "89:25:3",
+   "89:25:4",
+   "89:25:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص298–299",
+    "text": "ويومئذ لا يعذب عذاب الله أحد فى الدنيا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَيَوۡمَئِذࣲ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدࣱ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص894",
+    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

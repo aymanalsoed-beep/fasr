@@ -1,0 +1,182 @@
+[
+ {
+  "id": "98-1-2",
+  "lafz": "يَكُنِ",
+  "root": "ك-و-ن",
+  "locations": [
+   "98:1:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "يعني يزل الذين، بلغة قريش.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-1-9",
+  "lafz": "مُنفَكِّينَ",
+  "root": "ف-ك-ك",
+  "locations": [
+   "98:1:9"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص306",
+    "text": "أي زائلين «حتى تأتيهم البينة».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "زائلين. يقال: ما أنفك في كذا؛ أي لا أزال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص454",
+    "text": "منفكين: زائلين، أي من الكبر والشرك {حتى تأتيهم البينة} والبينة رسول الله - صلى الله عليه وسلم -.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص643",
+    "text": "أي: لم يكونوا متفرقين بل كانوا كلهم على الضلال، كقوله: كان الناس أمة واحدة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "زائلين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص643",
+    "text": "الفكك: التفريج، وفك الرهن: تخليصه، وفك الرقبة: عتقها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-3-2",
+  "lafz": "كُتُبࣱ قَيِّمَةࣱ",
+  "root": "ك-ت-ب",
+  "locations": [
+   "98:3:2",
+   "98:3:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص306",
+    "text": "القائمة العادلة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص535",
+    "text": "عادلة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص699",
+    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-5-15",
+  "lafz": "دِينُ ٱلۡقَيِّمَةِ",
+  "root": "د-ي-ن",
+  "locations": [
+   "98:5:15",
+   "98:5:16"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص306",
+    "text": "أضاف الدين إلى المؤنث.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص323",
+    "text": "يقال: دنت الرجل: أخذت منه دينا، وأدنته: جعلته دائنا، وذلك بأن تعطيه دينا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-6-16",
+  "lafz": "ٱلۡبَرِيَّةِ",
+  "root": "ب-ر-أ",
+  "locations": [
+   "98:6:16"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص128",
+    "text": "البرية: الخلق. مأخوذ من برأ الله الخلق أي خلقهم، فترك همزها. ومنهم من يجعلها من البرى، وهو التراب، لخلق آدم عليه السلام من التراب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "الخلق، مأخوذ من برأ الله الخلق، أي خلقهم فترك همزها ومنهم من يجعلها من البرى وهو التراب لخلق آدم عليه الصلاة والسلام من التراب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص121",
+    "text": "أصل البرء والبراء والتبري: التقصي مما يكره مجاورته",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

@@ -1,0 +1,622 @@
+[
+ {
+  "id": "81-1-3",
+  "lafz": "كُوِّرَتۡ",
+  "root": "ك-و-ر",
+  "locations": [
+   "81:1:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص287",
+    "text": "مثل تكوير العمامة، تلف فتمحى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "قال أبو عبيدة \"تكور - أي تلف - كما تكور العمامة\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص396",
+    "text": "كورت: ذهب ضوءها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "ذهب ضوؤها. وقيل: لفت كما تلف العمامة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص729",
+    "text": "كور الشيء: إدارته وضم بعضه إلى بعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-2-3",
+  "lafz": "ٱنكَدَرَتۡ",
+  "root": "ك-د-ر",
+  "locations": [
+   "81:2:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "انتثرت وانصبت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص113",
+    "text": "انكدرت: انتثرت وانصبت، ومنه قول العجاج: (أبصر خربان فضاء فانكدر... ) [وهو طائر واحده خرب، وهو ذكر الحبارى].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص379",
+    "text": "أي انتثرت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "انتشرت وانصبت، ومثله قول العجاج",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص704",
+    "text": "الكدر: ضد الصفاء، يقال: عيش كدر، والكدرة في اللون خاصة، والكدورة في الماء، وفي العيش، والانكدار: تغير من انتثار الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-4-2",
+  "lafz": "ٱلۡعِشَارُ",
+  "root": "ع-ش-ر",
+  "locations": [
+   "81:4:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "من الإبل: الحوامل. واحدتها: \"عشراء\"؛ وهي: التي أتى عليها في الحمل عشرة أشهر؛ ثم لا يزال ذلك اسمها حتى تضع وبعد ما تضع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص567",
+    "text": "العشرة والعشر والعشرون والعشر معروفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-6-3",
+  "lafz": "سُجِّرَتۡ",
+  "root": "س-ج-ر",
+  "locations": [
+   "81:6:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "ملئت. يقال: يفضي بعضها إلى بعض، فتصير شيئا واحدا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص278",
+    "text": "سجرت: ملئت ونفذ بعضها إلى بعض فصار بحرا واحدا مملوءا، كما قال جل وعز: {وإذا البحار فجرت} يعني فجر بعضها إلى بعض، أي فتح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "ملئت- أو جمعت، بلغة خثعم- ونفذ بعضها إلى بعض فصارت بحرا واحدا مملوءا. ويقال معنى سجرت: يقذف بالكواكب فيها ثم تضرم [72/ ب] فتصير نيرانا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص397",
+    "text": "السجر: تهييج النار، يقال: سجرت التنور، ومنه: والبحر المسجور [الطور/ 6]، قال الشاعر: | 227- إذا شاء طالع مسجورة...",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-7-2",
+  "lafz": "ٱلنُّفُوسُ زُوِّجَتۡ",
+  "root": "ن-ف-س",
+  "locations": [
+   "81:7:2",
+   "81:7:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "قرنت بأشكالها في الجنة والنار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص476",
+    "text": "النفوس زوجت: أي جمعت مع مقارنيها الذين كانوا على رأيها في الدنيا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "جمع معها مقارنتها التي كانت على رأيها في الدنيا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص818",
+    "text": "النفس: الروح في قوله تعالى: أخرجوا أنفسكم [الأنعام/ 93] قال: واعلموا أن الله يعلم ما في أنفسكم فاحذروه [البقرة/ 235]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-8-2",
+  "lafz": "ٱلۡمَوۡءُۥدَةُ",
+  "root": "و-أ-د",
+  "locations": [
+   "81:8:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص287",
+    "text": "وأد ولده حيا",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "ومنا الذي منع الوائدات... وأحيا الوئيد فلم يوأد",
+      "n": "الفرزدق"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516",
+    "text": "البنت تدفن حية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص503",
+    "text": "يؤوده: يثقله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "البنت تدفن حية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-10-3",
+  "lafz": "نُشِرَتۡ",
+  "root": "ن-ش-ر",
+  "locations": [
+   "81:10:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص176",
+    "text": "أي بسطت ليظهر ما فيها من أعمال العباد لهم، من: نشرت الثوب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص805",
+    "text": "النشر، نشر الثوب، والصحيفة، والسحاب، والنعمة، والحديث: بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-11-3",
+  "lafz": "كُشِطَتۡ",
+  "root": "ك-ش-ط",
+  "locations": [
+   "81:11:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص516–517",
+    "text": "أي نزعت فطويت كما يقشط الغطاء عن الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص396",
+    "text": "كشطت: نزعت، فطويت، كما يكشط الغطاء عن الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص400",
+    "text": "أي قلعت عن مقرها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "نزعت فطويت كما يكشط الغطاء عن الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-12-3",
+  "lafz": "سُعِّرَتۡ",
+  "root": "س-ع-ر",
+  "locations": [
+   "81:12:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص278",
+    "text": "سعرت: أوقدت. سطحت: بسطت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "أوقدت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص411",
+    "text": "السعر: التهاب النار، وقد سعرتها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-13-3",
+  "lafz": "أُزۡلِفَتۡ",
+  "root": "ز-ل-ف",
+  "locations": [
+   "81:13:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص287",
+    "text": "أدنيت..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص517",
+    "text": "أدنيت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص495",
+    "text": "هزل: لعب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص382",
+    "text": "الزلفة: المنزلة والحظوة، وقوله تعالى: فلما رأوه زلفة [الملك/ 27]، قيل: معناه: لما رأوا زلفة المؤمنين وقد حرموها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-14-1",
+  "lafz": "عَلِمَتۡ نَفۡسࣱ",
+  "root": "ع-ل-م",
+  "locations": [
+   "81:14:1",
+   "81:14:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص159",
+    "text": "تنفس: أي الصبح انتشر، وتتابع ضوءه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص580",
+    "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-15-3",
+  "lafz": "بِٱلۡخُنَّسِ",
+  "root": "خ-ن-س",
+  "locations": [
+   "81:15:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص213",
+    "text": "الخنس: الجواري الكنس: وهي خمسة أنجم: زحل والمشتري والمريخ والزهرة وعطارد. وسميت بذلك، لأنها تخنس في مجراها، أي ترجع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص214",
+    "text": "الخناس: الشيطان، لأنه يخنس إذا ذكر الله عز وجل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص300",
+    "text": "أي: بالكواكب التي تخنس بالنهار، وقيل: الخنس هي زحل والمشتري والمريخ لأنها تخنس في مجراها، أي: ترجع، وأخنست عنه حقه: أخرته",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "خمسة أنجم: زحل، والمشتري، والمريخ، والزهرة، وعطارد سميت بذلك لأنها تخنس في مجراها، أي ترجع وتكنس، أي تستتر كما تكنس الظباء في كنسها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-17-3",
+  "lafz": "عَسۡعَسَ",
+  "root": "ع-س-ع-س",
+  "locations": [
+   "81:17:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص517",
+    "text": "قال أبو عبيدة: إذا أقبل ظلامه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "أي: أقبل وأدبر، وذلك في مبدإ الليل ومنتهاه، فالعسعسة والعساس: رقة الظلام، وذلك في طرفي الليل، والعس والعسس: نفض الليل عن أهل الريبة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337",
+    "text": "يقال: عسعس الليل، إذا أقبل ظلامه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "قال تعالى: والليل إذا عسعس [التكوير/ 17]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-18-1",
+  "lafz": "وَٱلصُّبۡحِ إِذَا تَنَفَّسَ",
+  "root": "ص-ب-ح",
+  "locations": [
+   "81:18:1",
+   "81:18:2",
+   "81:18:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص337–338",
+    "text": "أي انتشر وتتابع ضوؤه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص473",
+    "text": "الصبح والصباح، أول النهار، وهو وقت ما احمر الأفق بحاجب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-20-6",
+  "lafz": "مَكِينࣲ",
+  "root": "م-ك-ن",
+  "locations": [
+   "81:20:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص104",
+    "text": "أي قوي متمكن عند اله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص772",
+    "text": "المكان عند أهل اللغة: الموضع الحاوي للشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-24-5",
+  "lafz": "بِضَنِينࣲ",
+  "root": "ض-ن-ن",
+  "locations": [
+   "81:24:5"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص517–518",
+    "text": "؛ أراد: ببخيل. أي ليس ببخيل عليكم؛ يعلم ما غاب عنكم: مما ينفعكم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص387",
+    "text": "أي بخيل، من الضنة وهي البخل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "أي بخيل [زه] بلغة قريش. ومن قرأ بظنين فمعناه متهم، بلغة هذيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

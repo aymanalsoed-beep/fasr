@@ -1,0 +1,605 @@
+[
+ {
+  "id": "90-2-2",
+  "lafz": "حِلُّۢ",
+  "root": "ح-ل-ل",
+  "locations": [
+   "90:2:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص446",
+    "text": "أي حلال، لأنها أحلت له ساعة من نهار كما ثبت في الصحيح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "أي حلال. ويقال: حل: حال، أي ساكن، أي لا أقسم به بعد خروجه منه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-3-1",
+  "lafz": "وَوَالِدࣲ وَمَا وَلَدَ",
+  "root": "و-ل-د",
+  "locations": [
+   "90:3:1",
+   "90:3:2",
+   "90:3:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "آدم وولده.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص883",
+    "text": "الولد: المولود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-4-5",
+  "lafz": "كَبَدٍ",
+  "root": "ك-ب-د",
+  "locations": [
+   "90:4:5"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299",
+    "text": "فى شدة",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "يا عين هلا بكيت أربد إذ... قمنا وقام الخصوم فى كبد",
+      "n": "لبيد"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي في شدة غلبة، ومكابدة لأمور الدنيا والآخرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كبد: شدة ومكابدة لأمور الدنيا والآخرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص364",
+    "text": "أي مشقة شديدة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "شدة ومكابدة لأمور الدنيا والآخرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص695",
+    "text": "الكبد معروفة، والكبد والكباد توجعها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-6-1",
+  "lafz": "يَقُولُ أَهۡلَكۡتُ",
+  "root": "ق-و-ل",
+  "locations": [
+   "90:6:1",
+   "90:6:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص304",
+    "text": "[وقوله]: {والعاديات ضبحا} الخيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-6-3",
+  "lafz": "مَالࣰا لُّبَدًا",
+  "root": "م-و-ل",
+  "locations": [
+   "90:6:3",
+   "90:6:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299",
+    "text": "فعل من التلبد وهو المال الكثير بعضه على بعض..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي كثيرا. وهو من \"التلبد\": كأن بعضه على بعض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-10-2",
+  "lafz": "ٱلنَّجۡدَيۡنِ",
+  "root": "ن-ج-د",
+  "locations": [
+   "90:10:2"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299",
+    "text": "الطريقين فى ارتفاع، نجد الخير ونجد الشر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "و\"النجد\": الطريق في ارتفاع. يريد: طريق الخير والشر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص470",
+    "text": "النجدين: [الطريقين] طريق الخير وطريق الشر. نسفعا بالناصية: نأخذن بناصيته إلى النار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص141",
+    "text": "أي عرفناه طريقي الخير والشر ك",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "الطريقين: طريق الخير، وطريق الشر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص791",
+    "text": "النجد: المكان الغليظ الرفيع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-11-2",
+  "lafz": "ٱقۡتَحَمَ",
+  "root": "ق-ح-م",
+  "locations": [
+   "90:11:2"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299",
+    "text": "فلم يقتحم العقبة فى الدنيا ثم فسر العقبة فقال:.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي فلا هو اقتحم العقبة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص115",
+    "text": "اقتحم العقبة: يقال: هي عقبة بين الجنة والنار. والاقتحام الدخول في الشيء، والمجاوزة له بشدة وصعوبة. وقوله جل وعز {فلا اقتحم العقبة} أي لم يقتحمها، [و] لم يجاوزها. و (لا) مع الماضي بمعنى (لم) مع المستقبل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص274",
+    "text": "أي لم يتجاوزها ولم يقطعها، وهو استعارة عن تحمل المشقة، ولذلك قال ابن عرفة: ولم يتحل الأمر العظيم في طاعة الله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص344",
+    "text": "يقال: هي عقبة بين الجنة والنار. والاقتحام",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "إن تغفر اللهم تغفر جما... وأي عبد لك لا ألما",
+      "n": "غير منسوب"
+     }
+    ]
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص656",
+    "text": "الاقتحام: توسط شدة مخيفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-13-1",
+  "lafz": "فَكُّ",
+  "root": "ف-ك-ك",
+  "locations": [
+   "90:13:1"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي عتقها وفكها من الرق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص366",
+    "text": "فك رقبة: أي أعتقها وفكها من الرق. فراش: شبيه بالبعوض يتهافت في النار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص247",
+    "text": "أي خلاص.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "أي أعتقها وفكها من الرق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص643",
+    "text": "الفكك: التفريج، وفك الرهن: تخليصه، وفك الرقبة: عتقها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-14-2",
+  "lafz": "إِطۡعَٰمࣱ",
+  "root": "ط-ع-م",
+  "locations": [
+   "90:14:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص404",
+    "text": "أي أعطى الطعام وجعله له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص519",
+    "text": "الطعم: تناول الغذاء، ويسمى ما يتناول منه طعم وطعام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-14-6",
+  "lafz": "مَسۡغَبَةࣲ",
+  "root": "س-غ-ب",
+  "locations": [
+   "90:14:6"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي ذي مجاعة: [و\"السغب\": الجوع؛ و\"الساغب\": الجائع]. يقال: سغب الرجل يسغب [سغبا و] سغوبا؛ إذا جاع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص430",
+    "text": "مسغبة: مجاعة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص200",
+    "text": "أي مجاعة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "أي مجاعة [زه] بلغة هذيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-15-3",
+  "lafz": "مَقۡرَبَةٍ",
+  "root": "ق-ر-ب",
+  "locations": [
+   "90:15:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي ذا قرابة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص430",
+    "text": "مقربة: قرابة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص290",
+    "text": "أي قرابة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "قرابة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص663",
+    "text": "القرب والبعد يتقابلان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-16-4",
+  "lafz": "مَتۡرَبَةࣲ",
+  "root": "ت-ر-ب",
+  "locations": [
+   "90:16:4"
+  ],
+  "degree": 6,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299",
+    "text": "قد لزق بالتراب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528",
+    "text": "أي ذا فقر، كأنه لصق بالتراب [من الفقر].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص430",
+    "text": "متربة: فقر. كأنه قد لصق بالتراب من الفقر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص165",
+    "text": "أي: ذا لصوق بالتراب لفقره",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص258",
+    "text": "أي لصق جلده بالتراب لفقره، وهو أسوأ حالا من الفقير عند قوم لهذه الآية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "فقر، كأنه قد لصق بالتراب من الفقر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص165",
+    "text": "التراب معروف، قال تعالى: أإذا كنا ترابا [الرعد/ 5]، وقال تعالى: خلقكم من تراب [فاطر/ 11]، اليتني كنت ترابا [النبأ/ 40].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-17-9",
+  "lafz": "بِٱلۡمَرۡحَمَةِ",
+  "root": "ر-ح-م",
+  "locations": [
+   "90:17:9"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص430",
+    "text": "مرحمة: رحمة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "الرحمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص347",
+    "text": "الرحم: رحم المرأة، وامرأة رحوم تشتكي رحمها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-20-3",
+  "lafz": "مُّؤۡصَدَةُۢ",
+  "root": "و-ص-د",
+  "locations": [
+   "90:20:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص299–300",
+    "text": "مطبقة، آصدت وأوصدت وهو أطبقت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص528–529",
+    "text": "أي مطبقة [مغلقة]. يقال: أوصدت الباب؛ إذا أطبقته [وأغلقته].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "مطبقة، يقال: أوصدت الباب، [74/ أ] وآصدته، إذا أطبقته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص872",
+    "text": "الوصيدة: حجرة تجعل للمال في الجبل، يقال: أوصدت الباب وآصدته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

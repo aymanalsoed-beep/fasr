@@ -1,0 +1,710 @@
+[
+ {
+  "id": "58-1-9",
+  "lafz": "وَتَشۡتَكِيٓ",
+  "root": "ش-ك-و",
+  "locations": [
+   "58:1:9"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص456",
+    "text": "أي تشكو. يقال: اشتكيت ما بي وشكوته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص157",
+    "text": "تشتكي: تشكو.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "أي تشكو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-1-14",
+  "lafz": "تَحَاوُرَكُمَآۚ",
+  "root": "ح-و-ر",
+  "locations": [
+   "58:1:14"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص157",
+    "text": "تحاوركما: محاورتكما، أي مراجعتكما القول.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "محاورتهما، أي مراجعتهما القول.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "الحور: التردد إما بالذات، وإما بالفكر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-2-5",
+  "lafz": "نِّسَآئِهِم",
+  "root": "ن-س-و",
+  "locations": [
+   "58:2:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص538",
+    "text": "من نسائهم: يحرمونهن تحريم ظهور الأمهات. ويروى أن هذا نزل في رجل ظاهر. فذكر الله جل وعز قصته، ثم تبع هذا كل ما كان من [الأم] محرما على الابن أن يراه كالبطن والفخذين وأشباه ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "يحرمونهن تحريم ظهور الأمهات. وروي أن هذه نزلت في رجل ظاهر، فذكر الله قصته، ثم تبع هذا كل ما كان من الأم محرما على الابن أن يراه كالبطن والفخذين وأشباه ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-3-2",
+  "lafz": "يُظَٰهِرُونَ مِن نِّسَآئِهِمۡ",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "58:3:2",
+   "58:3:3",
+   "58:3:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص456",
+    "text": "أي: يحرمونهم تحريم ظهور الأمهات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-3-6",
+  "lafz": "يَعُودُونَ",
+  "root": "ع-و-د",
+  "locations": [
+   "58:3:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص456",
+    "text": "؛ يتوهم قوم: أن الظهار لا يحسب ولا يقع حتى يتكرر اللفظ به؛ لقول الله تعالى: {ثم يعودون لما قالوا} وقد أجمع الناس على أن الظهار يقع بلفظ واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص456–457",
+    "text": "؛ فإن أهل الجاهلية كانوا يطلقون",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص593",
+    "text": "العود: الرجوع إلى الشيء بعد الانصراف عنه إما انصرافا بالذات، أو بالقول والعزيمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-3-9",
+  "lafz": "فَتَحۡرِيرُ",
+  "root": "ح-ر-ر",
+  "locations": [
+   "58:3:9"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص457",
+    "text": "أي عتقها",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "عتق رقبة، يقال: حررت المملوك فحر أي أعتقته فعتق. والرقبة ترجمة عن الإنسان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-3-14",
+  "lafz": "يَتَمَآسَّاۚ",
+  "root": "م-س-س",
+  "locations": [
+   "58:3:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "كناية عن الجماع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص766",
+    "text": "المس كاللمس لكن اللمس قد يقال لطلب الشيء وإن لم يوجد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-5-3",
+  "lafz": "يُحَآدُّونَ",
+  "root": "ح-د-د",
+  "locations": [
+   "58:5:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص538",
+    "text": "يحادون الله: يحاربون الله جل وعز، ويعادونه، ويخالفونه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-5-6",
+  "lafz": "كُبِتُواْ",
+  "root": "ك-ب-ت",
+  "locations": [
+   "58:5:6"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "أهلكوا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص457",
+    "text": "قال أبو عبيدة: أهلكوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص396",
+    "text": "كبتوا: أهلكوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص364",
+    "text": "أي غيظوا شدة الغيظ، وقيل: أذلوا وأخزوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "أهلكوا [زه] وقيل: لعنوا، بلغة مذحج.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص695",
+    "text": "الكبت: الرد بعنف وتذليل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-5-8",
+  "lafz": "كُبِتَ",
+  "root": "ك-ب-ت",
+  "locations": [
+   "58:5:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "كما أهلك..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص695",
+    "text": "الكبت: الرد بعنف وتذليل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-7-15",
+  "lafz": "نَّجۡوَىٰ",
+  "root": "ن-ج-و",
+  "locations": [
+   "58:7:15"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص457",
+    "text": "السرار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "أي سرار، نجوى يقال: قوم يتناجون، أي يسار بعضهم بعضا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص791",
+    "text": "م، ونجم: طلع، نجوما ونجما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-11-7",
+  "lafz": "تَفَسَّحُواْ",
+  "root": "ف-س-ح",
+  "locations": [
+   "58:11:7"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "توسعوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص457",
+    "text": "أي توسعوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص157",
+    "text": "تفسحوا: توسعوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "توسعوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص635",
+    "text": "الفسح والفسيح: الواسع من المكان، والتفسح: التوسع، يقال: فسحت مجلسه فتفسح فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-11-16",
+  "lafz": "ٱنشُزُواْ",
+  "root": "ن-ش-ز",
+  "locations": [
+   "58:11:16"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "قوموا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص457",
+    "text": "قوموا. و \"الناشز\" منه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص111",
+    "text": "انشزوا: ارتفعوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص179",
+    "text": "أي ارتفعوا عن مجالسكم فارتفعوا حتى لا تضيقوا على غيركم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "ارتفعوا، يقال: قعد على نشز من الأرض، أي مكان مرتفع، ويقال: معنى انشزوا: ارتفعوا عن مواضعكم حتى توسعوا لغيركم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص806",
+    "text": "النشز: المرتفع من الأرض، ونشز فلان: إذا قصد نشزا، ومنه: نشز فلان عن مقره: نبا، وكل ناب ناشز.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-13-1",
+  "lafz": "ءَأَشۡفَقۡتُمۡ",
+  "root": "ش-ف-ق",
+  "locations": [
+   "58:13:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص290",
+    "text": "الشفق: الحمرة بعد مغيب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص458",
+    "text": "الشفق: اختلاط ضوء النهار بسواد الليل عند غروب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-16-3",
+  "lafz": "جُنَّةࣰ",
+  "root": "ج-ن-ن",
+  "locations": [
+   "58:16:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص349",
+    "text": "أي جعلوها وقاية لهم كما يتقى بالترس، ومنه: أجنة الليل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "الجنة: الترس وما أشبهه مما يستر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-18-1",
+  "lafz": "يَوۡمَ يَبۡعَثُهُمُ جَمِيعࣰا فَيَحۡلِفُونَ يَحۡلِفُونَ",
+  "root": "ي-و-م",
+  "locations": [
+   "58:18:1",
+   "58:18:2",
+   "58:18:4",
+   "58:18:5",
+   "58:18:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص458",
+    "text": "أي يحلف المنافقون لله يوم القيامة كما حلفوا لأوليائه في الدنيا. هذا قول قتادة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَوۡمَ يَبۡعَثُهُمُ ٱللَّهُ جَمِيعࣰا فَيَحۡلِفُونَ لَهُۥ كَمَا يَحۡلِفُونَ لَكُمۡ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص894",
+    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-19-1",
+  "lafz": "ٱسۡتَحۡوَذَ عَلَيۡهِمُ ٱلشَّيۡطَٰنُ",
+  "root": "ح-و-ذ",
+  "locations": [
+   "58:19:1",
+   "58:19:2",
+   "58:19:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "غلب عليهم وحازهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص458",
+    "text": "أي غلب عليهم واستولى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص112",
+    "text": "استحوذ عليهم الشيطان: أي غلب عليهم واستولى. و (استحوذ) مما أخرج على الأصل ولم يعل، ومثله (استروح) و (استنوق الجمل) و (استصوبت رأيه).",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314",
+    "text": "غلب عليهم واستولى. واستحوذ مما أخرج على الأصل ولم يعل، ومثله: استروح واستنوق الجمل، واستصوب رأيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "الحوذ: أن يتبع السائق حاذيي البعير",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-21-1",
+  "lafz": "كَتَبَ",
+  "root": "ك-ت-ب",
+  "locations": [
+   "58:21:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "أي قضى الله..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص458",
+    "text": "أي قضى الله: {لأغلبن أنا ورسلي}",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص372",
+    "text": "أي حكم وقضى بذلك وأثبته في اللوح المحفوظ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص699",
+    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-22-10",
+  "lafz": "حَآدَّ",
+  "root": "ح-د-د",
+  "locations": [
+   "58:22:10"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255",
+    "text": "ومن شاق الله واحد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص458–459",
+    "text": "و \"شاقه\" واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص314–315",
+    "text": "عاداه وخالفه. ويقال المحادة: الممانعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "58-22-27",
+  "lafz": "وَأَيَّدَهُم",
+  "root": "أ-ي-د",
+  "locations": [
+   "58:22:27"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص255–256",
+    "text": "قواهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

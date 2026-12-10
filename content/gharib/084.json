@@ -1,0 +1,481 @@
+[
+ {
+  "id": "84-2-1",
+  "lafz": "وَأَذِنَتۡ لِرَبِّهَا",
+  "root": "أ-ذ-ن",
+  "locations": [
+   "84:2:1",
+   "84:2:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص291",
+    "text": "أذنت: استمعت",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "صم إذا سمعوا خيرا ذكرت به... وإن ذكرت بسوء عندهم أذنوا",
+      "n": "رؤبة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "استمعت؛ {وحقت} أي حق لها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص86",
+    "text": "أذنت لربها وحقت: سمعت لربها، وحق لها أن تسمع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "سمعت لربها وحق لها أن تسمع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص70",
+    "text": "الأذن: الجارحة، وشبه به من حيث الحلقة أذن القدر وغيرها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-4-4",
+  "lafz": "وَتَخَلَّتۡ",
+  "root": "خ-ل-و",
+  "locations": [
+   "84:4:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص159",
+    "text": "تخلت: تفعلت من الخلوة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "تفعلت من الخلوة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-6-4",
+  "lafz": "كَادِحٌ",
+  "root": "ك-د-ح",
+  "locations": [
+   "84:6:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي عامل ناصب في معيشتك؛ {إلى} لقاء {ربك}.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كادح: عامل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص379",
+    "text": "أي ساع، والكدح: السعي الشديد، وأنشد: [من الطويل] 1328 - وما الدهر إلا تارتان: فمنهما...",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "عامل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص704",
+    "text": "الكدح: السعي والعناء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-11-2",
+  "lafz": "يَدۡعُواْ ثُبُورࣰا",
+  "root": "د-ع-و",
+  "locations": [
+   "84:11:2",
+   "84:11:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي بالثبور، وهو: الهلكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-14-5",
+  "lafz": "يَحُورَ",
+  "root": "ح-و-ر",
+  "locations": [
+   "84:14:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص291",
+    "text": "أن لن يرجع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي لن يرجع ويبعث.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "أي: لن يبعث، وذلك",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "يرجع، أي ظن أن لن يبعث.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "الحور: التردد إما بالذات، وإما بالفكر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-16-3",
+  "lafz": "بِٱلشَّفَقِ",
+  "root": "ش-ف-ق",
+  "locations": [
+   "84:16:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "الحمرة [التي ترى] بعد مغيب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "الحمرة بعد مغيب الشمس (زه) وقيل: البياض. وقيل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص458",
+    "text": "الشفق: اختلاط ضوء النهار بسواد الليل عند غروب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-17-3",
+  "lafz": "وَسَقَ",
+  "root": "و-س-ق",
+  "locations": [
+   "84:17:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص291",
+    "text": "ما علا فلم يمتنع منه شىء فإذا جلل الليل الجبال والأشجار والبحار والأرض فأجمعت له فقد وسقها",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي جمع وحمل. ومنه: \"الوسق\"، وهو: الحمل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص486",
+    "text": "والليل وما وسق: أي وما جمع، وذاك أن الليل يضم كل شيء إلى مأواه، واستوسق الشيء، إذا اجتمع وكمل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "أي وما جمع، وذلك أن الليل يضم كل شيء إلى ما وراءه فيقال فيه: والليل وما وسق. ويقال: استوسق الشيء إذا اجتمع وكمل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص871",
+    "text": "الوسق: جمع المتفرق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-18-1",
+  "lafz": "وَٱلۡقَمَرِ إِذَا ٱتَّسَقَ",
+  "root": "ق-م-ر",
+  "locations": [
+   "84:18:1",
+   "84:18:2",
+   "84:18:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص291–292",
+    "text": "إذا تم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي امتلأ في الليالي البيض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص113",
+    "text": "[{والقمر إذا اتسق} ]: إذا تم وامتلأ في الليالي البيض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "أي تم وامتلأ في الليالي البيض. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "القمر: قمر السماء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-19-2",
+  "lafz": "طَبَقًا عَن طَبَقࣲ",
+  "root": "ط-ب-ق",
+  "locations": [
+   "84:19:2",
+   "84:19:3",
+   "84:19:4"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص292",
+    "text": "أي لتركبن سنة الأولين وسنة من كان قبلكم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي حالا بعد حال",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "كذلك المرء: إن ينسأ له أجل... يركب على طبق من بعده طبق",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص320",
+    "text": "طبقا عن طبق: حالا بعد حال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص516",
+    "text": "أي: يترقى منزلا عن منزل، وذلك إشارة إلى أحوال الإنسان من ترقيه في أحوال شتى في الدنيا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "أي حالا بعد حال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص516",
+    "text": "المطابقة من الأسماء المتضايفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-23-4",
+  "lafz": "يُوعُونَ",
+  "root": "و-ع-ي",
+  "locations": [
+   "84:23:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص292",
+    "text": "كما يوعى المتاع، ووعته أذنى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521",
+    "text": "أي يجمعون في صدورهم وقلوبهم يقال: أوعيت المتاع؛ [إذا جعلته في الوعاء].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص340",
+    "text": "يجمعون في صدورهم من التكذيب بالنبي صلى الله عليه وسلم، كما يوعى المتاع في الوعاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-25-8",
+  "lafz": "غَيۡرُ مَمۡنُونِۭ",
+  "root": "غ-ي-ر",
+  "locations": [
+   "84:25:8",
+   "84:25:9"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص292",
+    "text": "ليس فيه من ويجىء أيضا «ممنون» مقطوع والحبل المقطوع ممنون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص521–522",
+    "text": "أي غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص618",
+    "text": "غير يقال على أوجه: الأول: أن تكون للنفي المجرد من غير إثبات معنى به، نحو: مررت برجل غير قائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

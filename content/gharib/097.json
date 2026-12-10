@@ -1,0 +1,144 @@
+[
+ {
+  "id": "97-1-2",
+  "lafz": "أَنزَلۡنَٰهُ",
+  "root": "ن-ز-ل",
+  "locations": [
+   "97:1:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "أي القرآن، وقيل: جبريل، وقيل: أول القرآن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص799",
+    "text": "النزول في الأصل هو انحطاط من علو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "97-4-3",
+  "lafz": "وَٱلرُّوحُ",
+  "root": "ر-و-ح",
+  "locations": [
+   "97:4:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص348",
+    "text": "هو جبريل عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "97-4-8",
+  "lafz": "كُلِّ أَمۡرࣲ",
+  "root": "ك-ل-ل",
+  "locations": [
+   "97:4:8",
+   "97:4:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص534",
+    "text": "أي لكل أمر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "97-5-1",
+  "lafz": "سَلَٰمٌ",
+  "root": "س-ل-م",
+  "locations": [
+   "97:5:1"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص534–535",
+    "text": "أي خير هي حتى يطلع الفجر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص217",
+    "text": "يعني ليلة القدر ذات سلام لا داء فيها، ولا يستطيع شيطان أن يعمل فيها شيئا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص217",
+    "text": "أي ليلة القدر ذات سلامة من الآفات، ولذلك لم يستطع شيطان أن يفتن فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص421",
+    "text": "السلم والسلامة: التعري من الآفات الظاهرة والباطنة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "97-5-4",
+  "lafz": "مَطۡلَعِ",
+  "root": "ط-ل-ع",
+  "locations": [
+   "97:5:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص411",
+    "text": "أي إلى طلوع الفجر، فهو مصدر؛",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص522",
+    "text": "طلع الشمس طلوعا ومطلعا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

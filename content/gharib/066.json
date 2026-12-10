@@ -1,0 +1,444 @@
+[
+ {
+  "id": "66-1-4",
+  "lafz": "تُحَرِّمُ",
+  "root": "ح-ر-م",
+  "locations": [
+   "66:1:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص230",
+    "text": "أي: لم تحكم بتحريم ذلك؟ وكل تحريم ليس من قبل الله تعالى فليس بشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص229",
+    "text": "الحرام: الممنوع منه إما بتسخير إلهي وإما بشري",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-2-5",
+  "lafz": "تَحِلَّةَ",
+  "root": "ح-ل-ل",
+  "locations": [
+   "66:2:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "أي أوجب لكم الكفارة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص446",
+    "text": "أي بين لكم ما تنحل به عقد أيمانكم من الكفارة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-4-6",
+  "lafz": "صَغَتۡ قُلُوبُكُمَاۖ",
+  "root": "ص-غ-و",
+  "locations": [
+   "66:4:6",
+   "66:4:7"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص261",
+    "text": "قد عدلت ومالت «والملائكة بعد ذلك ظهير» العرب قد تجعل فعل الجميع على لفظ الواحد",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "أي عدلت ومالت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص306",
+    "text": "صغت قلوبكما: مالت قلوبكما.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "أي مالت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-4-9",
+  "lafz": "تَظَٰهَرَا",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "66:4:9"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "أي تتعاونا عليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "أي: تعاونا، تظاهرون عليهم بالإثم والعدوان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-4-14",
+  "lafz": "مَوۡلَىٰهُ",
+  "root": "و-ل-ي",
+  "locations": [
+   "66:4:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "أي وليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-4-21",
+  "lafz": "ظَهِيرٌ",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "66:4:21"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "أي عون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-5-12",
+  "lafz": "قَٰنِتَٰتࣲ",
+  "root": "ق-ن-ت",
+  "locations": [
+   "66:5:12"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص261",
+    "text": "مطيعات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "مطيعات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "القنوت: لزوم الطاعة مع الخضوع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-5-15",
+  "lafz": "سَٰٓئِحَٰتࣲ",
+  "root": "س-ي-ح",
+  "locations": [
+   "66:5:15"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص261",
+    "text": "صائمات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص472",
+    "text": "صائمات.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص270",
+    "text": "سائحات: صائمات. والسياحة في هذه الأمة الصوم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "أي صائمات. والسياحة في هذه الأمة: الصوم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-6-4",
+  "lafz": "قُوٓاْ أَنفُسَكُمۡ",
+  "root": "و-ق-ي",
+  "locations": [
+   "66:6:4",
+   "66:6:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص473",
+    "text": "أي قوا أنفسكم النار: بطاعة الله ورسوله؛ وقوا أهليكم النار: بتعليمهم وأخذهم بما ينجيهم منها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قُوٓاْ أَنفُسَكُمۡ وَأَهۡلِيكُمۡ نَارࣰا»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "أي احفظوها، والأمر منه: ق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-8-8",
+  "lafz": "نَّصُوحًا",
+  "root": "ن-ص-ح",
+  "locations": [
+   "66:8:8"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص473",
+    "text": "أي تنصحون فيها لله، ولا تدهنون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص469",
+    "text": "نصوحا: فعولا من النصح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص469",
+    "text": "ونصوحا: مصدر نصحت له نصحا ونصوحا. والتوبة النصوح المبالغة في النصح التي لا ينوي التائب معها معاودة المعصية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص182",
+    "text": "أي صادقة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "النصوح: فعول من النصح. والنصوح، بالضم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص808",
+    "text": "النصح: تحري فعل أو قول فيه صلاح صاحبه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-11-14",
+  "lafz": "بَيۡتࣰا",
+  "root": "ب-ي-ت",
+  "locations": [
+   "66:11:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص152",
+    "text": "أي: سهل لي فيها مقرا، وأوحينا إلى موسى وأخيه أن تبوءا لقومكما بمصر بيوتا واجعلوا بيوتكم قبلة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص150",
+    "text": "، وجمعه: أبواب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-12-6",
+  "lafz": "فَرۡجَهَا",
+  "root": "ف-ر-ج",
+  "locations": [
+   "66:12:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص83",
+    "text": "أرجائها: جوانبها ونواحيها. واحدها رجا، مقصور. يقال ذلك لحرف البئر، ولحرف القبر وما أشبههما. ويثنى الرجوان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص628",
+    "text": "الفرج والفرجة: الشق بين الشيئين كفرجة الحائط، والفرج: ما بين الرجلين، وكني به عن السوأة، وكثر حتى صار كالصريح فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "66-12-15",
+  "lafz": "وَكَانَتۡ مِنَ ٱلۡقَٰنِتِينَ",
+  "root": "ك-و-ن",
+  "locations": [
+   "66:12:15",
+   "66:12:16",
+   "66:12:17"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص261",
+    "text": "مجاز لفظ خبرها مجاز الذكور إذا كان مع المؤنث مذكر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص473–474",
+    "text": "المطيعين لله عز وجل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

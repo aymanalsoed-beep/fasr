@@ -1,0 +1,660 @@
+[
+ {
+  "id": "80-6-3",
+  "lafz": "تَصَدَّىٰ",
+  "root": "ص-د-ي",
+  "locations": [
+   "80:6:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "تعرض له..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "تعرض. يقال: فلان يتصدى لفلان؛ إذا تعرض له ليراه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص158",
+    "text": "تصدى: تعرض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "تعرض، يقال: تصدى له إذا تعرض له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص478",
+    "text": "ع للفجر، وصدعت الفلاة: قطعتها، وتصدع القوم أي: تفرقوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-10-3",
+  "lafz": "تَلَهَّىٰ",
+  "root": "ل-ه-و",
+  "locations": [
+   "80:10:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "تغافل بغيره..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "تشاغل، يقال: تلهيت عن الشيء ولهيت عنه إذا شغلت عنه فتركته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-11-3",
+  "lafz": "تَذۡكِرَةࣱ",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "80:11:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "يعني: السورة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص329",
+    "text": "أي: القرآن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-12-2",
+  "lafz": "شَآءَ ذَكَرَهُۥ",
+  "root": "ش-ي-أ",
+  "locations": [
+   "80:12:2",
+   "80:12:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "يعني: القرآن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص471",
+    "text": "الشيء قيل: هو الذي يصح أن يعلم ويخبر عنه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-15-2",
+  "lafz": "سَفَرَةࣲ",
+  "root": "س-ف-ر",
+  "locations": [
+   "80:15:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "أي كتبة واحدها سافر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "أي كتبة؛ وهم الملائكة. واحدهم: \"سافر\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص271",
+    "text": "سفرة: يعني الملائكة الذين يسفرون بين الله جل ثناؤه، وبين أنبيائه. واحدهم سافر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335–336",
+    "text": "يعني الملائكة- عليهم السلام- الذين يسفرون بين الله- عز وجل- وبين أنبيائه- صلى الله عليهم- واحدهم سافر. يقال: سفرت بين القوم، إذا مشيت بينهم بالصلح، فجعلت الملائكة- عليهم السلام- إذا نزلت بوحي الله- جل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص412",
+    "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-17-1",
+  "lafz": "قُتِلَ ٱلۡإِنسَٰنُ",
+  "root": "ق-ت-ل",
+  "locations": [
+   "80:17:1",
+   "80:17:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "أي لعن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-20-3",
+  "lafz": "يَسَّرَهُۥ",
+  "root": "ي-س-ر",
+  "locations": [
+   "80:20:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص356",
+    "text": "أي سهل خروجه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص891",
+    "text": "اليسر: ضد العسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-21-3",
+  "lafz": "فَأَقۡبَرَهُۥ",
+  "root": "ق-ب-ر",
+  "locations": [
+   "80:21:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "أمر بأن يقبر قالت بنو تميم لعمر بن هبيرة لما قتل صالح بن عبد الرحمن: أقبرنا صالحا قال: دونكموه، والذي يدفن بيده هو القابر",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "لو أسندت ميتا إلى نحرها... عاش ولم ينقل إلى قابر",
+      "n": "الأعشى"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "أي جعله ممن يقبر، ولم يجعله ممن يلقى بوجه الأرض كما تلقى البهائم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "جعله ذا قبر يوارى فيه وسائر الأشياء تلقى على وجه الأرض. يقال: أقبره، إذا جعل له قبرا، وقبره، إذا دفنه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص651",
+    "text": "القبر: مقر الميت، ومصدر قبرته: جعلته في القبر، وأقبرته: جعلت له مكانا يقبر فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-22-4",
+  "lafz": "أَنشَرَهُۥ",
+  "root": "ن-ش-ر",
+  "locations": [
+   "80:22:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "أحياه، ولنشر الميت حيى نفسه",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "حتى يقول الناس مما رأوا... يا عجبا للميت الناشر",
+      "n": "الأعشى"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "أحياه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص86",
+    "text": "أنشره: أحياه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "أحياه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص805",
+    "text": "النشر، نشر الثوب، والصحيفة، والسحاب، والنعمة، والحديث: بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-23-3",
+  "lafz": "يَقۡضِ مَآ أَمَرَهُۥ",
+  "root": "ق-ض-ي",
+  "locations": [
+   "80:23:3",
+   "80:23:4",
+   "80:23:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "أي لم يقض ما أمره به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-28-2",
+  "lafz": "وَقَضۡبࣰا",
+  "root": "ق-ض-ب",
+  "locations": [
+   "80:28:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص514",
+    "text": "القت. يقال: سمي بذلك: لأنه يقضب مرة بعد مرة؛ أي يقطع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص380",
+    "text": "قضبا: القضب القت، سمي بذلك لأنه يقضب مرة بعد أخرى، أي يقطع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "القضب: القت، سمي بذلك لأنه يقضب مرة بعد أخرى، أي يقطع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص674",
+    "text": "قال الله تعالى: فأنبتنا فيها حبا وعنبا وقضبا [عبس/ 27- 28] أي: رطبة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-30-2",
+  "lafz": "غُلۡبࣰا",
+  "root": "غ-ل-ب",
+  "locations": [
+   "80:30:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "يقال: نخلة وشجرة غلباء إذا كانت غليظة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص355",
+    "text": "غلبا: أي غلاظ الأعناق يعني النخل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص168",
+    "text": "أي غلاظا ممتلئة، وأصله من قولهم: رجل أغلب وامرأة غلباء، أي غليظة الرقبة، والجمع غلب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "بساتين نخل غلاظ الأعناق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص611",
+    "text": "الغلبة القهر يقال: غلبته غلبا وغلبة وغلبا، فأنا غالب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-31-2",
+  "lafz": "وَأَبࣰّا",
+  "root": "أ-ب-ب",
+  "locations": [
+   "80:31:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286",
+    "text": "وأما الأب كل مرعى للهوام..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "الأب: ما رعته الأنعام. ويقال: الأب للبهائم كالفاكهة للناس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-33-3",
+  "lafz": "ٱلصَّآخَّةُ",
+  "root": "ص-خ-خ",
+  "locations": [
+   "80:33:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص515",
+    "text": "القيامة؛ صخت تصخ صخا، أي تصم. ويقال: رجل أصخ وأصلخ؛ إذا كان لا يسمع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص308",
+    "text": "صاخة: يعني القيامة تصخ، أي تصم. [و]",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "يعني يوم القيامة تصخ أي تصم، يقال: رجل أصخ وأصلخ إذا كان لا يسمع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-37-1",
+  "lafz": "لِكُلِّ ٱمۡرِيࣲٕ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ",
+  "root": "ك-ل-ل",
+  "locations": [
+   "80:37:1",
+   "80:37:2",
+   "80:37:4",
+   "80:37:5",
+   "80:37:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص515",
+    "text": "أي يصرفه ويصده عن قرابته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِكُلِّ ٱمۡرِيࣲٕ مِّنۡهُمۡ يَوۡمَئِذࣲ شَأۡنࣱ يُغۡنِيهِ»."
+   }
+  ]
+ },
+ {
+  "id": "80-38-3",
+  "lafz": "مُّسۡفِرَةࣱ",
+  "root": "س-ف-ر",
+  "locations": [
+   "80:38:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص453",
+    "text": "مسفرة: مضيئة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "مضيئة، يقال: أسفر وجهه إذا أضاء، وكذلك أسفر الصبح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص412",
+    "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "80-41-2",
+  "lafz": "قَتَرَةٌ",
+  "root": "ق-ت-ر",
+  "locations": [
+   "80:41:2"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص286–287",
+    "text": "الغبرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص515–516",
+    "text": "أي تغشاها غبرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص159",
+    "text": "ترهقها قترة: تغشاها غبرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص375",
+    "text": "قترة: غبار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص270",
+    "text": "أي دخان يغشى وجوههم، وذلك إشارة إلى ما يرسله الله تعالى عليهم من اسوداد الوجوه وزرقة العيون",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص336",
+    "text": "تغشاها غبرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "القتر: تقليل النفقة، وهو بإزاء الإسراف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

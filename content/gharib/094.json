@@ -1,0 +1,183 @@
+[
+ {
+  "id": "94-1-2",
+  "lafz": "نَشۡرَحۡ",
+  "root": "ش-ر-ح",
+  "locations": [
+   "94:1:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532",
+    "text": "نفتح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص449",
+    "text": "أصل الشرح: بسط اللحم ونحوه، يقال: شرحت اللحم، وشرحته، ومنه: شرح الصدر أي: بسطه بنور إلهي وسكينة من جهة الله وروح منه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-2-3",
+  "lafz": "وِزۡرَكَ",
+  "root": "و-ز-ر",
+  "locations": [
+   "94:2:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "إثمك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص868",
+    "text": "أي: ما كنت فيه من أمر الجاهلية، فأعفيت بما خصصت به عن تعاطي ما كان عليه قومك، والوزير: المتحمل ثقل أميره وشغله، والوزارة على بناء الصناعة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص867",
+    "text": "الوزر: الملجأ الذي يلتجأ إليه من الجبل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-3-2",
+  "lafz": "أَنقَضَ",
+  "root": "ن-ق-ض",
+  "locations": [
+   "94:3:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532",
+    "text": "أثقله حتى سمع نقيضه، أي صوته وهذا مثل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص87",
+    "text": "أنقض ظهرك: أثقل ظهرك حتى سمع نقيضه أي صوته. وهذا مثل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص87",
+    "text": "والنقض: البعير الذي قد أتعبه السفر والعمل فنقض لحمه، فيقال له حينئذ نقض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص822",
+    "text": "أي: كسره حتى صار له نقيض، والإنقاض",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص347",
+    "text": "أثقله حتى يسمع نقيضه، أي صوته، وهذا مثل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص821",
+    "text": "النقض: انتثار العقد من البناء والحبل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-6-3",
+  "lafz": "ٱلۡعُسۡرِ يُسۡرࣰا",
+  "root": "ع-س-ر",
+  "locations": [
+   "94:6:3",
+   "94:6:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "لجعل الرجا أعظم من الخوف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "العسر: نقيض اليسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-7-2",
+  "lafz": "فَرَغۡتَ",
+  "root": "ف-ر-غ",
+  "locations": [
+   "94:7:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532",
+    "text": "من صلاتك: {فانصب} في الدعاء، وارغب إلى الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص632",
+    "text": "الفراغ: خلاف الشغل، وقد فرغ فراغا وفروغا، وهو فارغ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

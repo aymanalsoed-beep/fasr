@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { gharib, surahByNum, url, ar } from '../../lib/data';
+export function getStaticPaths() {
+  const ss = new Set(gharib.map((g) => Number(g.locations[0].split(':')[0])));
+  return [...ss].map((s) => ({ params: { s: String(s) } }));
+}
+const s = Number(Astro.params.s);
+const surah = surahByNum.get(s)!;
+const list = gharib.filter((g) => Number(g.locations[0].split(':')[0]) === s);
+const key = (id: string) => id.split(':').map(Number);
+list.sort((x, y) => { const a = key(x.locations[0]), b = key(y.locations[0]); return a[1] - b[1] || a[2] - b[2]; });
+---
+<Base title={`غريب سورة ${surah.name}`} section="gharib">
+  <Crumbs items={[['الغريب', url.page('غريب')], [`سورة ${surah.name}`]]} />
+  <h1>غريب سورة {surah.name}</h1>
+  <p class="meta">{ar(list.length)} لفظًا، مرتبة بمواضعها في السورة. <a href={url.surah(s)}>صفحة السورة</a></p>
+  <div class="grid" style="--min:170px">
+    {list.map((g) => (
+      <a class="tile" href={url.word(g.locations[0])}>
+        <div class="q">{g.lafz}</div>
+        <div class="meta">الآية {ar(key(g.locations[0])[1])} · {g.implicit && 'ضمنًا · '}<span class="deg">{Array.from({ length: 7 }, (_, i) => <i class={i < g.degree ? 'on' : ''}></i>)}</span> {ar(g.degree)} من ٧</div>
+      </a>
+    ))}
+  </div>
+</Base>

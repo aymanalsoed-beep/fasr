@@ -1,0 +1,795 @@
+[
+ {
+  "id": "49-1-5",
+  "lafz": "تُقَدِّمُواْ",
+  "root": "ق-د-م",
+  "locations": [
+   "49:1:5"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص219",
+    "text": "تقول العرب: فلان يقدم بين يدى الإمام وبين يدى أبيه يعجل بالأمر والنهى دونه..",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص415",
+    "text": "أي لا تقولوا قبل أن يقول رسول الله صلى الله عليه وسلم. يقال: \"فلا يقدم بين يدي الإمام وبين يدي أبيه\"؛ أي يعجل بالأمر والنهي دونه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا تُقَدِّمُواْ بَيۡنَ يَدَيِ ٱللَّهِ وَرَسُولِهِۦۖ»."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص282",
+    "text": "معناه لا تتقدموا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص660",
+    "text": "القدم: قدم الرجل، وجمعه أقدام",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-2-11",
+  "lafz": "تَجۡهَرُواْ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ",
+  "root": "ج-ه-ر",
+  "locations": [
+   "49:2:11",
+   "49:2:13",
+   "49:2:14",
+   "49:2:15",
+   "49:2:16"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص415",
+    "text": "أي لا ترفعوا أصواتكم عليه كما يرفع بعضكم صوته على بعض.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَجۡهَرُواْ لَهُۥ بِٱلۡقَوۡلِ كَجَهۡرِ بَعۡضِكُمۡ لِبَعۡضٍ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص208",
+    "text": "جهر يقال لظهور الشيء بإفراط حاسة البصر أو حاسة السمع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-2-18",
+  "lafz": "تَحۡبَطَ أَعۡمَٰلُكُمۡ",
+  "root": "ح-ب-ط",
+  "locations": [
+   "49:2:18",
+   "49:2:19"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص415",
+    "text": "أي لئلا تحبط أعمالكم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-3-10",
+  "lafz": "ٱمۡتَحَنَ ٱللَّهُ قُلُوبَهُمۡ لِلتَّقۡوَىٰۚ",
+  "root": "م-ح-ن",
+  "locations": [
+   "49:3:10",
+   "49:3:11",
+   "49:3:12",
+   "49:3:13"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص219",
+    "text": "من المحنة امتحنه اصطفاه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص415",
+    "text": "أي أخلصها للتقوى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "أخلصها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص762",
+    "text": "المحن والامتحان نحو الابتلاء، نحو قوله تعالى: فامتحنوهن [الممتحنة/ 10] وقد تقدم الكلام في الابتلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-4-3",
+  "lafz": "يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ",
+  "root": "ن-د-ي",
+  "locations": [
+   "49:4:3",
+   "49:4:4",
+   "49:4:5",
+   "49:4:6"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص219",
+    "text": "واحدتها حجرة",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «إِنَّ ٱلَّذِينَ يُنَادُونَكَ مِن وَرَآءِ ٱلۡحُجُرَٰتِ أَكۡثَرُهُمۡ لَا يَعۡقِلُونَ».",
+    "shahid": [
+     {
+      "v": "أما كان عباد كفيا لدارهم... بلى ولأبيات بها الحجرات",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص415",
+    "text": "واحدها: \"حجرة\"؛ مثل ظلمة وظلمات.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "ولما رأونا باديا ركباتنا... على موطن لا نخلط الجد بالهزل",
+      "n": "غير منسوب"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "49-7-12",
+  "lafz": "لَعَنِتُّمۡ",
+  "root": "ع-ن-ت",
+  "locations": [
+   "49:7:12"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "من \"العنت\" وهو: الضرر والفساد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَوۡ يُطِيعُكُمۡ فِي كَثِيرࣲ مِّنَ ٱلۡأَمۡرِ لَعَنِتُّمۡ»."
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص129",
+    "text": "أي لهلكتم ووقعتم في العنت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص589",
+    "text": "المعانتة كالمعاندة لكن المعانتة أبلغ",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-7-15",
+  "lafz": "حَبَّبَ",
+  "root": "ح-ب-ب",
+  "locations": [
+   "49:7:15"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص365",
+    "text": "أي أوصل محبته إليكم فجعلكم تحبونه وتريدونه على غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-9-17",
+  "lafz": "تَفِيٓءَ",
+  "root": "ف-ي-أ",
+  "locations": [
+   "49:9:17"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص219",
+    "text": "ترجع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "أي ترجع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص260",
+    "text": "أي ترجع؛",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "ترجع (زه).",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص650",
+    "text": "الفيء والفيئة: الرجوع إلى حالة محمودة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-9-26",
+  "lafz": "وَأَقۡسِطُوٓاْۖ",
+  "root": "ق-س-ط",
+  "locations": [
+   "49:9:26"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "اعدلوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسط: هو النصيب بالعدل كالنصف والنصفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-9-30",
+  "lafz": "ٱلۡمُقۡسِطِينَ",
+  "root": "ق-س-ط",
+  "locations": [
+   "49:9:30"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "العادلين في القول والفعل. والإقساط: العدل، كالقسط، بالكسر، بخلاف القاسطين، والقسط، بالفتح، فإنه ضد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسط: هو النصيب بالعدل كالنصف والنصفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-10-6",
+  "lafz": "أَخَوَيۡكُمۡۚ وَٱتَّقُواْ",
+  "root": "أ-خ-و",
+  "locations": [
+   "49:10:6",
+   "49:10:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص73",
+    "text": "كما تقول: فلان أوحد أي وحيد......... وإني لأوجل.......... أي وجل. وفيه قول آخر، أي وهو أهون عليه عندكم أيها المخاطبون؛ لأن الإعادة عندهم أسهل من الابتداء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص422",
+    "text": "كما تقول: مرجت الدابة إلى خليتها ترعى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-11-5",
+  "lafz": "يَسۡخَرۡ قَوۡمࣱ مِّن قَوۡمٍ",
+  "root": "س-خ-ر",
+  "locations": [
+   "49:11:5",
+   "49:11:6",
+   "49:11:7",
+   "49:11:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص219–220",
+    "text": "جزم لأنه نهى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص402",
+    "text": "التسخير: سياقة إلى الغرض المختص قهرا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-11-24",
+  "lafz": "تَلۡمِزُوٓاْ",
+  "root": "ل-م-ز",
+  "locations": [
+   "49:11:24"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص220",
+    "text": "أي لا تعيبوا أنفسكم، و «يلمزك في الصدقات» (9/ 59) يعيبك",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "أي لا تعيبوا إخوانكم من المسلمين",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص155",
+    "text": "تلمزوا: تعيبوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص747",
+    "text": "أي: لا تلمزوا الناس فيلمزونكم، فتكونوا في حكم من لمز نفسه، ورجل لماز ولمزة: كثير اللمز، قال تعالى: ويل لكل همزة لمزة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "أي لا تعيبوا إخوانكم من المسلمين [زه] واللمز: العيب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص746",
+    "text": "مل/ 5] فإشارة إلى ما حمل من النبوة والوحي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-11-27",
+  "lafz": "تَنَابَزُواْ بِٱلۡأَلۡقَٰبِۖ",
+  "root": "ن-ب-ز",
+  "locations": [
+   "49:11:27",
+   "49:11:28"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص220",
+    "text": "والأنباز واحد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "أي لا تتداعوا بها، و \"الألقاب\" و \"الأنباز\" واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص155",
+    "text": "ولا تنابزوا بالألقاب: لا تداعوا بها، والأنباز: الألقاب واحدها نبز [قال أبو عمر: نزب أيضا].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص137",
+    "text": "أي: لا تداعوا به.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "أي لا تداعوا بها أحدا ولا يدعوكم، أي لا تداعوا بها أحدا. والأنباز: الألقاب، واحدها نبز.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص788",
+    "text": "النبز: التلقيب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-12-13",
+  "lafz": "تَجَسَّسُواْ",
+  "root": "ج-س-س",
+  "locations": [
+   "49:12:13"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص220",
+    "text": "وتجسسوا سواء والتجسس التبحث ي",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "لا تمكن الخناعة الناموسا... وتحصب اللعابة الجاسوسا",
+      "n": "رؤبة"
+     }
+    ]
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص326",
+    "text": "أي لا تتبعوا عورات الناس ولا تطلعوا على سرائرهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "أي لا تبحثوا عن الأخبار، ومنه سمي الجاسوس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-12-15",
+  "lafz": "يَغۡتَب بَّعۡضُكُم بَعۡضًاۚ",
+  "root": "غ-ي-ب",
+  "locations": [
+   "49:12:15",
+   "49:12:16",
+   "49:12:17"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "الغيبة: أن يقال في الرجل من خلفه ما فيه، وإذا استقبل به فتلك المجاهرة. وإذا قيل ما ليس فيه فذلك البهت (زه) وظاهره أن البهت مباين للغيبة لأنه جعله قسيمها، وهو ظاهر الحديث، وأما ما يقتضيه كلامهم فهو أخص منها لأنه قسم منها، والله أعلم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص616",
+    "text": "الغيب: مصدر غابت الشمس وغيرها: إذا استترت عن العين، يقال: غاب عني كذا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-13-9",
+  "lafz": "شُعُوبࣰا وَقَبَآئِلَ",
+  "root": "ش-ع-ب",
+  "locations": [
+   "49:13:9",
+   "49:13:10"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص220",
+    "text": "يقال: من أي شعب أنت؟ فيقول من مضر من ربيعة، والقبائل دون ذلك",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "من شعب همدان أو سعد العشيرة أو... خولان أو مذحج هاجوا له طربا",
+      "n": "ابن أحمر"
+     },
+     {
+      "v": "جمعت نزارا وهى شتى شعوبها... كما جمعت كف إليها الأباخسا",
+      "n": "الكميت بن زيد الأسدى"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص291",
+    "text": "شعوبا وقبائل: الشعوب أعظم من القبائل، واحدها شعب، بفتح الشين [ثم] القبائل واحدتها قبيلة، ثم العماير، واحدتها عمارة، [ثم] البطون واحدها بطن، ثم الأفخاذ واحدتها فخذ، ثم الفصائل واحدتها فصيلة، ثم العشاير واحدها عشيرة. وليس بعد العشيرة حي يوصف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298",
+    "text": "الشعوب أعظم من القبائل، واحدها شعب، بفتح الشين، ثم القبائل واحدها قبيلة، ثم العمائر واحدها عمارة، ثم البطون واحدها بطن، ثم الأفخاذ واحدها فخذ، ثم الفصائل واحدها فصيلة، ثم العشائر واحدها عشيرة، وليس بعد العشيرة حي يوصف (زه) وفي تعديدها وترتيبها خلاف ذكرته مبينا فيما عملته من «شرح الأربعين النووية».",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص455",
+    "text": "الشعب: القبيلة المتشعبة من حي واحد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-13-11",
+  "lafz": "لِتَعَارَفُوٓاْۚ",
+  "root": "ع-ر-ف",
+  "locations": [
+   "49:13:11"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص221",
+    "text": "من الآية الأولى ثم ابتدأت «إن أكرمكم عند الله أتقاكم» ولو عملت لقلت أن أكرمكم عند الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص560",
+    "text": "المعرفة والعرفان: إدراك الشيء بتفكر وتدبر لأثره",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-14-8",
+  "lafz": "قُولُوٓاْ أَسۡلَمۡنَا",
+  "root": "ق-و-ل",
+  "locations": [
+   "49:14:8",
+   "49:14:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "؛ أي استسلمنا من خوف السيف وانقدنا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-14-20",
+  "lafz": "يَلِتۡكُم",
+  "root": "ل-ي-ت",
+  "locations": [
+   "49:14:20"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص221",
+    "text": "أي لا ينقصكم لا يحبس وهو من ألت يألت وقوم يقولون: لات يليت",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وليلة ذات ندى سريت... ولم يلتنى عن سراها ليت",
+      "n": "رؤبة"
+     },
+     {
+      "v": "أبلغ سراة بنى كعب مغلغلة... جهد الرسالة لا ألتا ولا كذبا",
+      "n": "الحطيئة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص416",
+    "text": "أي لا ينقصكم وهو من \"لات يليت [ويلوت] \".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص749",
+    "text": "أي: لا ينقصكم من أعمالكم، لات وألات بمعنى نقص، وأصله: رد الليت، أي: صفحة العنق",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص298–299",
+    "text": "ويألتكم، أي ينقصكم، يقال: لات يليت، وألت يألت، لغتان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص749",
+    "text": "يقال: لاته عن كذا يليته: صرفه عنه، ونقصه حقا له، ليتا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "49-15-9",
+  "lafz": "يَرۡتَابُواْ",
+  "root": "ر-ي-ب",
+  "locations": [
+   "49:15:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص221–222",
+    "text": "لم يشكوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص368",
+    "text": "يقال رابني كذا، وأرابني، فالريب: أن تتوهم بالشيء أمرا ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

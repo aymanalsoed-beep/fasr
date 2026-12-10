@@ -1,0 +1,441 @@
+[
+ {
+  "id": "1-1-1",
+  "lafz": "بِسۡمِ",
+  "root": "س-م-و",
+  "locations": [
+   "1:1:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص38",
+    "text": "اختصار كأنه قال: أبدأ باسم الله. أو بدأت باسم الله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص130",
+    "text": "بسم الله: اختصار المعنى أبدأ بسم الله أو بدأت بسم الله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "اختصار، المعنى: أبدأ باسم الله، أو بدأت باسم الله (زه) أو باسم الله أبدأ، أو ابتدأت، أو ابتدائي، أو أتلو [أو قرأت].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-1-3",
+  "lafz": "ٱلرَّحۡمَٰنِ",
+  "root": "ر-ح-م",
+  "locations": [
+   "1:1:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص234",
+    "text": "الرحمن: ذو الرحمة ولا يوصف به غير الله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص234",
+    "text": "رحيم: راحم، [عظيم الرحمة].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "ذي الرحمة ولا يوصف به غير الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص347",
+    "text": "الرحم: رحم المرأة، وامرأة رحوم تشتكي رحمها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-1-4",
+  "lafz": "ٱلرَّحِيمِ",
+  "root": "ر-ح-م",
+  "locations": [
+   "1:1:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "الراحم (زه) [والرحمة] تظهر في القلب، وهي هنا إرادة الخير بالعباد. وقيل: الإنعام على المحتاج. [2/ أ] 4- الحمد [2]: الثناء بالجميل على جهة التفضيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص347",
+    "text": "الرحم: رحم المرأة، وامرأة رحوم تشتكي رحمها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-2-3",
+  "lafz": "رَبِّ",
+  "root": "ر-ب-ب",
+  "locations": [
+   "1:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "السيد، والمالك، وزوج المرأة (زه) والمصلح، والمربي، والملك، والمعبود. ولا يستعمل معرفا بأل إلا معه تعالى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-2-4",
+  "lafz": "ٱلۡعَٰلَمِينَ",
+  "root": "ع-ل-م",
+  "locations": [
+   "1:2:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص328",
+    "text": "العالمين: أصناف الخلق، كل صنف منهم عالم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "أصناف الخلق، كل صنف منهم عالم (زه) والمشهور أنه جمع عالم، وقيل: اسم جمع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص580",
+    "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-4-3",
+  "lafz": "ٱلدِّينِ",
+  "root": "د-ي-ن",
+  "locations": [
+   "1:4:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص38",
+    "text": "يوم القيامة. سمي بذلك لأنه يوم الجزاء والحساب، ومنه يقال: دنته بما صنع. أي جازيته. ويقال في مثل: \"كما تدين تدان\" يراد كما تصنع يصنع بك، وكما تجازي تجازى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44",
+    "text": "الجزاء، ويأتي بمعنى الحساب، والطاعة، والعبادة، وما يتدين به من الإسلام وغيره، والسلطان (زه) ولغير ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص323",
+    "text": "يقال: دنت الرجل: أخذت منه دينا، وأدنته: جعلته دائنا، وذلك بأن تعطيه دينا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-5-2",
+  "lafz": "نَعۡبُدُ",
+  "root": "ع-ب-د",
+  "locations": [
+   "1:5:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص44–45",
+    "text": "لغة: التذلل، وتفسيرا: الطاعة مع الخضوع، قال ابن عيسى: خضوع ليس فوقه خضوع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص542",
+    "text": "العبودية: إظهار التذلل، والعبادة أبلغ منها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-5-4",
+  "lafz": "نَسۡتَعِينُ",
+  "root": "ع-و-ن",
+  "locations": [
+   "1:5:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص45",
+    "text": "نطلب المعونة، وهي الزيادة على القوة بما يسهل الوصول إلى البغية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص598",
+    "text": "العون: المعاونة والمظاهرة، يقال: فلان عوني، أي: معيني، وقد أعنته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-6-1",
+  "lafz": "ٱهۡدِنَا",
+  "root": "ه-د-ي",
+  "locations": [
+   "1:6:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص96",
+    "text": "اهدنا: أرشدنا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص243",
+    "text": "أي دلنا إليه وأرشدنا إليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص45",
+    "text": "أرشدنا (زه). وقيل: ثبتنا على المنهاج الواضح. وقيل غير ذلك. والهداية: الدلالة، وقال ابن عيسى: الدلالة على طريق الحق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-6-2",
+  "lafz": "ٱلصِّرَٰطَ",
+  "root": "ص-ر-ط",
+  "locations": [
+   "1:6:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص38",
+    "text": "الطريق. ومثله {وأن هذا صراطي مستقيما فاتبعوه ولا تتبعوا السبل} ومثله: {وإنك لتهدي إلى صراط مستقيم}.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص310",
+    "text": "صراط مستقيم: طريق / واضح وهو الإسلام.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص45",
+    "text": "الطريق الواضح، وهو الإسلام (زه) وقيل: القرآن، وقيل: محمد عليه الصلاة والسلام، وقيل غير ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص483",
+    "text": "الصراط: الطريق المستقيم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-7-3",
+  "lafz": "أَنۡعَمۡتَ",
+  "root": "ن-ع-م",
+  "locations": [
+   "1:7:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص38",
+    "text": "يعني الأنبياء والمؤمنين.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص198",
+    "text": "أي أوصلت الإحسان إليهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص45",
+    "text": "الإنعام: النفع الذي يستحق به الشكر، وأصله من النعمة، وهي اللين. والنعم: الخفض والدعة، وهو لين العيش ورفاهيته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص814",
+    "text": "النعمة: الحالة الحسنة، وبناء النعمة بناء الحالة التي يكون عليها الإنسان كالجلسة والركبة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-7-6",
+  "lafz": "ٱلۡمَغۡضُوبِ",
+  "root": "غ-ض-ب",
+  "locations": [
+   "1:7:6"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص38",
+    "text": "اليهود.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص408",
+    "text": "المغضوب عليهم: اليهود. {والضالين}: النصارى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص45",
+    "text": "اليهود. والضالين [7]: النصارى (زه).",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص608",
+    "text": "الغضب: ثوران دم القلب إرادة الانتقام",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "1-7-9",
+  "lafz": "ٱلضَّآلِّينَ",
+  "root": "ض-ل-ل",
+  "locations": [
+   "1:7:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص408",
+    "text": "{والضالين}: النصارى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

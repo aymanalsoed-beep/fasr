@@ -1,0 +1,282 @@
+[
+ {
+  "id": "92-2-3",
+  "lafz": "تَجَلَّىٰ",
+  "root": "ج-ل-و",
+  "locations": [
+   "92:2:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص335",
+    "text": "أي انكشف",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "ظهر وبان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-3-2",
+  "lafz": "خَلَقَ ٱلذَّكَرَ وَٱلۡأُنثَىٰٓ",
+  "root": "خ-ل-ق",
+  "locations": [
+   "92:3:2",
+   "92:3:3",
+   "92:3:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص301",
+    "text": "ومن خلق الذكر والأنثى..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص296",
+    "text": "الخلق أصله: التقدير المستقيم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-4-3",
+  "lafz": "لَشَتَّىٰ",
+  "root": "ش-ت-ت",
+  "locations": [
+   "92:4:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "أي [إن] عملكم لمختلف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص272",
+    "text": "سعيكم لشتى: عملكم لمختلف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص251",
+    "text": "أي لمتفرق من سعي مشكور وسعي مذموم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "أي عملكم لمختلف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص445",
+    "text": "الشت: تفريق الشعب، يقال: شت جمعهم شتا وشتاتا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-7-1",
+  "lafz": "فَسَنُيَسِّرُهُۥ لِلۡيُسۡرَىٰ",
+  "root": "ي-س-ر",
+  "locations": [
+   "92:7:1",
+   "92:7:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "أي للعود إلى العمل الصالح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص272",
+    "text": "سنيسره لليسرى: سنهيئه للعودة إلى العمل الصالح، و [نسهل] ذلك له.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "سنهيئه للعودة إلى العمل الصالح ونسهل ذلك عليه. ويقال: اليسرى: الجنة. والعسرى: النار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص891",
+    "text": "اليسر: ضد العسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-9-1",
+  "lafz": "وَكَذَّبَ بِٱلۡحُسۡنَىٰ",
+  "root": "ك-ذ-ب",
+  "locations": [
+   "92:9:1",
+   "92:9:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "أي بالجنة والثواب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-11-6",
+  "lafz": "تَرَدَّىٰٓ",
+  "root": "ر-د-ي",
+  "locations": [
+   "92:11:6"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "في النار، أي سقط.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "تفعل من الردى، وهو الهلاك. ويقال: تردى فلان من رأس الجبل، إذا سقط.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-12-3",
+  "lafz": "لَلۡهُدَىٰ",
+  "root": "ه-د-ي",
+  "locations": [
+   "92:12:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص244",
+    "text": "أي الدلالة على الحق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-14-3",
+  "lafz": "تَلَظَّىٰ",
+  "root": "ل-ظ-ي",
+  "locations": [
+   "92:14:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص160",
+    "text": "تلظى: تلهب، وأصله تتلظى، فأسقطت إحدى التاءين استثقالا لها في صدر الكلمة. ومثله {فأنت عنه تلهى} و {تنزل الملائكة} وما أشبهه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "تلهب، وأصله تتلظى فأسقطت إحدى التاءين استثقالا لهما في صدر الكلمة ومثله فأنت عنه تلهى وتنزل الملائكة وما أشبهه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-15-2",
+  "lafz": "يَصۡلَىٰهَآ",
+  "root": "ص-ل-ي",
+  "locations": [
+   "92:15:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص301",
+    "text": "والعرب تضع «أفعل» فى موضع «فاعل»",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "تمنى رجال أن أموت وإن أمت... فتلك سبيل لست فيها بأوحد",
+      "n": "طرفة"
+     }
+    ]
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص352",
+    "text": "أي لا يدخلها ويلاقي صلاها، وهو حرها وإيقادها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]
