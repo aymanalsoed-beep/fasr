@@ -6,7 +6,7 @@ import { tafsirMeta, tafsirSpansFor, tafsirMissingFor, tafsirPagesFor, url } fro
 interface Props { s: number; a: number; ayahCount: number }
 const { s, a, ayahCount } = Astro.props;
 const sp = Object.fromEntries(Object.entries(tafsirSpansFor(s, a)).filter(([, [f, t]]) => f !== t));
-const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, x: tafsirMissingFor(s, a), pg: Object.fromEntries(Object.entries(tafsirPagesFor(s, a)).map(([k, v]) => [tafsirMeta.books.findIndex((b) => b.slug === k), v])) };
+const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), t: url.asset('t'), sp, x: tafsirMissingFor(s, a), pg: Object.fromEntries(Object.entries(tafsirPagesFor(s, a)).map(([k, v]) => [tafsirMeta.books.findIndex((b) => b.slug === k), v])) };
 ---
 <div class="kutub" data-cfg={JSON.stringify(cfg)}>
   <div class="ku-bar">
@@ -32,7 +32,7 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
   </div>
   <div class="ku-all" hidden></div>
 
-  <p class="meta ku-src">النصوص من نسخ <a href="https://qul.tarteel.ai">QUL</a> المنشورة في <a href={`https://github.com/${tafsirMeta.source.repo}`}>tafsir_api</a>، ولم تُقابَل بالمطبوع بعد؛ وأرقام الحواشي في آخر كل مقطع.</p>
+  <p class="meta ku-src">النصوص محفوظة في فسر، وأصلها نسخ <a href="https://qul.tarteel.ai">QUL</a> المنشورة في <a href={`https://github.com/${tafsirMeta.source.repo}`}>tafsir_api</a>؛ ولم تُقابَل بالمطبوع بعد، وأرقام الحواشي في آخر كل مقطع.</p>
 </div>
 
 <script>
@@ -43,8 +43,8 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
   const HARAKAT = /[ً-ْٰ]/g;
 
   for (const root of document.querySelectorAll<HTMLElement>('.kutub')) {
-    const raw = JSON.parse(root.dataset.cfg!) as { s: number; a: number; n: number; u: string; sp: Record<string, [number, number]>; x: number[]; pg: Record<string, [number, number, number, number]> };
-    const cfg = { s: raw.s, a: raw.a, ayahCount: raw.n, ayahUrl: raw.u, version: META.source.version,
+    const raw = JSON.parse(root.dataset.cfg!) as { s: number; a: number; n: number; u: string; t: string; sp: Record<string, [number, number]>; x: number[]; pg: Record<string, [number, number, number, number]> };
+    const cfg = { s: raw.s, a: raw.a, ayahCount: raw.n, ayahUrl: raw.u,
       books: (META.books as Omit<Book, 'span' | 'none'>[]).map((b, i) => ({ ...b, span: raw.sp[b.slug] ?? [raw.a, raw.a], none: raw.x.includes(i), pg: raw.pg[i] })) as Book[] };
     const bySlug = new Map(cfg.books.map((b) => [b.slug, b]));
     const sel = root.querySelector<HTMLSelectElement>('.ku-sel')!;
@@ -68,16 +68,32 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
     };
     const cache = new Map<string, Promise<string>>();
 
+    // النصوص محفوظة مع الموقع نفسه تحت /t/: فهرس لكل كتاب، وقطع مضغوطة يفكها المتصفح
+    const idxCache = new Map<number, Promise<Record<string, number[]>>>();
+    const chunkCache = new Map<string, Promise<{ a: [number, number]; t: string }[]>>();
+    const getJSON = async (u: string, gz: boolean) => {
+      const r = await fetch(u);
+      if (!r.ok) throw new Error(String(r.status));
+      if (!gz) return r.json();
+      // بعض الخوادم تفك الضغط بنفسها (Content-Encoding)، فيُفحص توقيع gzip قبل فكه
+      const buf = new Uint8Array(await r.arrayBuffer());
+      if (buf[0] !== 0x1f || buf[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(buf));
+      return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+    };
     function fetchText(slug: string): Promise<string> {
       if (!cache.has(slug)) {
-        const p = `tafsir/${slug}/${cfg.s}/${cfg.a}.json`;
-        const urls = [`https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@${cfg.version}/${p}`, `https://raw.githubusercontent.com/spa5k/tafsir_api/${cfg.version}/${p}`];
+        const n = cfg.books.findIndex((b) => b.slug === slug);
         cache.set(slug, (async () => {
-          for (const u of urls) {
-            try { const r = await fetch(u); if (r.ok) return ((await r.json()).text ?? '') as string; if (r.status === 404) return ''; } catch {}
-          }
-          throw new Error('تعذر جلب النص');
+          if (!idxCache.has(n)) idxCache.set(n, getJSON(`${raw.t}/${n}/i.json`, false));
+          const starts = (await idxCache.get(n)!)[String(cfg.s)];
+          const st0 = starts?.filter((x) => x <= cfg.a).pop();
+          if (st0 === undefined) return '';
+          const key = `${n}/${cfg.s}-${st0}`;
+          if (!chunkCache.has(key)) chunkCache.set(key, getJSON(`${raw.t}/${key}.json.gz`, true));
+          const seg = (await chunkCache.get(key)!).find((g) => g.a[0] <= cfg.a && cfg.a <= g.a[1]);
+          return seg?.t ?? '';
         })());
+        cache.get(slug)!.catch(() => cache.delete(slug));
       }
       return cache.get(slug)!;
     }

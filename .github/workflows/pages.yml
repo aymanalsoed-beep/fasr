@@ -32,6 +32,11 @@ jobs:
       - run: npm run build
         env:
           BASE: /fasr/
+      - name: نصوص كتب التفسير (فرع tafsir-store) تحت /t/
+        run: |
+          git fetch --depth 1 origin tafsir-store
+          git archive FETCH_HEAD t | tar -x -C dist
+          du -sh dist/t && du -sh dist
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
