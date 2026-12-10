@@ -1,0 +1,731 @@
+[
+ {
+  "id": "76-1-2",
+  "lafz": "أَتَىٰ عَلَى ٱلۡإِنسَٰنِ",
+  "root": "أ-ت-ي",
+  "locations": [
+   "76:1:2",
+   "76:1:3",
+   "76:1:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص279",
+    "text": "مجازها: قد أتى على الإنسان، ليس باستفهام ويحقق ذلك قول أبى بكر: ليتها كانت تمت فلم نبتل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص502",
+    "text": "قال المفسرون: \"أراد: قد أتى على الإنسان\".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-1-7",
+  "lafz": "ٱلدَّهۡرِ",
+  "root": "د-ه-ر",
+  "locations": [
+   "76:1:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص221",
+    "text": "[الدهر]: مر السنين والأيام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص319",
+    "text": "الدهر في الأصل: اسم لمدة العالم من مبدأ وجوده إلى انقضائه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-1-11",
+  "lafz": "مَّذۡكُورًا",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "76:1:11"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص329",
+    "text": "أي: لم يكن شيئا موجودا بذاته، وإن كان موجودا في علم الله تعالى",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-2-6",
+  "lafz": "أَمۡشَاجࣲ",
+  "root": "م-ش-ج",
+  "locations": [
+   "76:2:6"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص279",
+    "text": "خلطين",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "كأن الريش والفوقين منه... خلاف النصل سيط به مشيج",
+      "n": "أبو ذؤيب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص502",
+    "text": "أخلاط؛ يقال: مشجته فهو مشيج. يريد: اختلاط ماء الرجل بماء المرأة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص85",
+    "text": "أمشاج: أخلاط. واحدها مشج ومشيج، وهو ههنا اختلاط النطفة بالدم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص94",
+    "text": "أي أخلاط لأنه خلق من ماء الرجل والمرأة جميعا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "أخلاط، واحدها مشج ومشيج، وهو هاهنا اختلاط النطفة بالدم (زه) وقيل واحده مشج، بفتحتين مشتق من: مشجت الشيء، إذا خلطته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص769",
+    "text": "قال تعالى: من نطفة أمشاج نبتليه [الإنسان/ 2].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-2-7",
+  "lafz": "نَّبۡتَلِيهِ",
+  "root": "ب-ل-و",
+  "locations": [
+   "76:2:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص502",
+    "text": "نختبره. أي إنا جعلناه سميعا بصيرا، لنبتليه بذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-7-7",
+  "lafz": "مُسۡتَطِيرࣰا",
+  "root": "ط-ي-ر",
+  "locations": [
+   "76:7:7"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص279",
+    "text": "فاشيا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص502",
+    "text": "أي فاشيا منتشرا. يقال: استطار الحريق؛ إذا انتشر. واستطار الفجر: إذا انتشر الضوء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص453",
+    "text": "مستطيرا: فاشيا منتشرا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "فاشيا منتشرا. يقال: استطار الحريق، إذا انتشر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص528",
+    "text": "الطائر: كل ذي جناح يسبح في الهواء، يقال: طار يطير طيرانا، وجمع الطائر: طير، كراكب وركب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-8-1",
+  "lafz": "وَيُطۡعِمُونَ ٱلطَّعَامَ",
+  "root": "ط-ع-م",
+  "locations": [
+   "76:8:1",
+   "76:8:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص404",
+    "text": "أي على حبهم للطعام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص519",
+    "text": "الطعم: تناول الغذاء، ويسمى ما يتناول منه طعم وطعام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-10-7",
+  "lafz": "قَمۡطَرِيرࣰا",
+  "root": "ق-م-ط-ر",
+  "locations": [
+   "76:10:7"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص502",
+    "text": "أي يوما تعبس فيه الوجوه. فجعل عبوسا من صفة اليوم؛ كما قال: (في يوم عاصف)؛ أراد: عاصف الريح.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَوۡمًا عَبُوسࣰا»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص340",
+    "text": "عبوسا قمطريرا: اليوم العبوس، الذي يعبس الوجوه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص340",
+    "text": "والقمطرير: الشديد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "أي: شديدا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "أي يعبس الوجوه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَبُوسࣰا»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "أي [71/ أ] شديدا وكذلك القماطر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "قوله تعالى: عبوسا قمطريرا [الإنسان/ 10] أي: شديدا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-14-5",
+  "lafz": "قُطُوفُهَا",
+  "root": "ق-ط-ف",
+  "locations": [
+   "76:14:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280",
+    "text": "ثمارها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص503",
+    "text": "أي أدنيت منهم. من قولك: حائط ذليل؛ إذا كان قصير السمك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص503",
+    "text": ". و \"القطوف\": الثمر؛ واحدها: \"قطف\".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص678",
+    "text": "يقال: قطفت الثمرة قطفا، والقطف: المقطوف منه، وجمعه قطوف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-16-1",
+  "lafz": "قَوَارِيرَاْ مِن فِضَّةࣲ",
+  "root": "ق-ر-ر",
+  "locations": [
+   "76:16:1",
+   "76:16:2",
+   "76:16:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص503",
+    "text": "مفسر في كتاب \"تأويل المشكل\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص380",
+    "text": "قوارير من فضة: يعني قد اجتمع فيها صفاء القوارير، وبياض الفضة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "يعني قد اجتمع فيها صفاء القوارير وبياض الفضة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-16-4",
+  "lafz": "قَدَّرُوهَا تَقۡدِيرࣰا",
+  "root": "ق-د-ر",
+  "locations": [
+   "76:16:4",
+   "76:16:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص503",
+    "text": "على قدر الري.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص657",
+    "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-17-5",
+  "lafz": "مِزَاجُهَا",
+  "root": "م-ز-ج",
+  "locations": [
+   "76:17:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص503",
+    "text": "يقال: هو اسم العين. وكذلك (السلسبيل) اسم العين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص766",
+    "text": "مزج الشراب: خلطه، والمزاج: ما يمزج به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-19-3",
+  "lafz": "وِلۡدَٰنࣱ",
+  "root": "و-ل-د",
+  "locations": [
+   "76:19:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "صبيان، واحدهم وليد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص883",
+    "text": "الولد: المولود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-19-4",
+  "lafz": "مُّخَلَّدُونَ",
+  "root": "خ-ل-د",
+  "locations": [
+   "76:19:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330–331",
+    "text": "مقيمون. ويروى: مبقون ولدانا لا يهرمون ولا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص291",
+    "text": "الخلود: هو تبري الشيء من اعتراض الفساد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-22-7",
+  "lafz": "سَعۡيُكُم مَّشۡكُورًا",
+  "root": "س-ع-ي",
+  "locations": [
+   "76:22:7",
+   "76:22:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280",
+    "text": "عملكم..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-24-5",
+  "lafz": "تُطِعۡ مِنۡهُمۡ ءَاثِمًا أَوۡ كَفُورࣰا",
+  "root": "ط-و-ع",
+  "locations": [
+   "76:24:5",
+   "76:24:6",
+   "76:24:7",
+   "76:24:8",
+   "76:24:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280",
+    "text": "ليس هاهنا تخيير أراد آثما وكفورا..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص529",
+    "text": "الطوع: الانقياد، ويضاده الكره قال عز وجل: ائتيا طوعا أو كرها [فصلت/ 11]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-27-6",
+  "lafz": "وَرَآءَهُمۡ يَوۡمࣰا ثَقِيلࣰا",
+  "root": "و-ر-ي",
+  "locations": [
+   "76:27:6",
+   "76:27:7",
+   "76:27:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280",
+    "text": "أي قدامهم",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "أترجو بنو مروان سمعى وطاعتى... وقومى تميم والفلاة ورائيا",
+      "n": "غير منسوب"
+     }
+    ]
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص865",
+    "text": "د: عرق يتصل بالكبد والقلب، وفيه مجاري الدم والروح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-28-4",
+  "lafz": "أَسۡرَهُمۡۖ",
+  "root": "أ-س-ر",
+  "locations": [
+   "76:28:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280",
+    "text": "شدة الخلق، يقال للفرس: شديد الأسر شديد الخلق وكل شىء شددته من قتب أو من غبيط فهو مأسور..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص504",
+    "text": "أي خلقهم. يقال: امرأة حسنة الأسر؛ أي حسنة الخلق: كأنها أسرت، أي شدت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص85",
+    "text": "أسرهم: خلقهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص331",
+    "text": "خلقهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص76",
+    "text": "الأسر: الشد بالقيد، من قولهم: أسرت القتب، وسمي الأسير بذلك، ثم قيل لكل مأخوذ ومقيد وإن لم يكن مشدودا ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-28-7",
+  "lafz": "بَدَّلۡنَآ",
+  "root": "ب-د-ل",
+  "locations": [
+   "76:28:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص142",
+    "text": "وإبدال: جعل شيء مكان شيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-28-9",
+  "lafz": "تَبۡدِيلًا",
+  "root": "ب-د-ل",
+  "locations": [
+   "76:28:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص142",
+    "text": "تبديل: تغيير الشيء عن حاله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "76-31-1",
+  "lafz": "يُدۡخِلُ يَشَآءُ رَحۡمَتِهِۦۚ وَٱلظَّٰلِمِينَ أَعَدَّ عَذَابًا أَلِيمَۢا",
+  "root": "د-خ-ل",
+  "locations": [
+   "76:31:1",
+   "76:31:3",
+   "76:31:5",
+   "76:31:6",
+   "76:31:7",
+   "76:31:9",
+   "76:31:10"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص280–281",
+    "text": "انتصب بالجوار ولا يدخل الظالمين فى رحمته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُدۡخِلُ مَن يَشَآءُ فِي رَحۡمَتِهِۦۚ وَٱلظَّٰلِمِينَ أَعَدَّ لَهُمۡ عَذَابًا أَلِيمَۢا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص309",
+    "text": "الدخول: نقيض الخروج، ويستعمل ذلك في المكان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

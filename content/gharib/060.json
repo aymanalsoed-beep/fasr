@@ -1,0 +1,504 @@
+[
+ {
+  "id": "60-1-9",
+  "lafz": "تُلۡقُونَ إِلَيۡهِم بِٱلۡمَوَدَّةِ",
+  "root": "ل-ق-ي",
+  "locations": [
+   "60:1:9",
+   "60:1:10",
+   "60:1:11"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "مجازها: المودة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص461",
+    "text": "أي تلقون إليهم المودة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-1-33",
+  "lafz": "تُسِرُّونَ",
+  "root": "س-ر-ر",
+  "locations": [
+   "60:1:33"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "مثلها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص404",
+    "text": "أي: يطلعونهم على ما يسرون من مودتهم، وقد ف | سر ب أن معناه: يظهرون، وهذا صحيح، فإن الإسرار إلى الغير يقتضي إظهار ذلك لمن يفضى إليه بالسر، وإن كان يقتضي إخفاءه عن غيره، فإذا قولهم أسررت إلى فلان يقتضي من وجه الإظهار، ومن وجه الإخفاء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص404",
+    "text": "الإسرار: خلاف الإعلان، قال تعالى: سرا وعلانية [إبراهيم/ 31]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-1-47",
+  "lafz": "سَوَآءَ ٱلسَّبِيلِ",
+  "root": "س-و-ي",
+  "locations": [
+   "60:1:47",
+   "60:1:48"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص258",
+    "text": "سواء السبيل: وسط الطريق، وقصد الطريق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-2-2",
+  "lafz": "يَثۡقَفُوكُمۡ",
+  "root": "ث-ق-ف",
+  "locations": [
+   "60:2:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص525",
+    "text": "يثقفوكم: يظفورا بكم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص173",
+    "text": "الثقف: الحذق في إدراك الشيء وفعله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-4-2",
+  "lafz": "كَانَتۡ لَكُمۡ أُسۡوَةٌ حَسَنَةࣱ",
+  "root": "ك-و-ن",
+  "locations": [
+   "60:4:2",
+   "60:4:3",
+   "60:4:4",
+   "60:4:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "ثم استثنى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَدۡ كَانَتۡ لَكُمۡ أُسۡوَةٌ حَسَنَةࣱ فِيٓ إِبۡرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذۡ قَالُواْ لِقَوۡمِهِمۡ»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص461",
+    "text": "أي عبرة وائتمام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-4-34",
+  "lafz": "قَوۡلَ إِبۡرَٰهِيمَ لِأَبِيهِ",
+  "root": "ق-و-ل",
+  "locations": [
+   "60:4:34",
+   "60:4:35",
+   "60:4:36"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص461",
+    "text": "قال قتادة: \"ائتسوا بأمر إبراهيم كله إلا في استغفاره لأبيه: فلا تأتسوا به في ذلك؛ لأنه كان عن موعدة منه له \".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-6-6",
+  "lafz": "حَسَنَةࣱ",
+  "root": "ح-س-ن",
+  "locations": [
+   "60:6:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص494",
+    "text": "هلم إلينا: أقبل إلينا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص235",
+    "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-8",
+  "lafz": "فَٱمۡتَحِنُوهُنَّۖ",
+  "root": "م-ح-ن",
+  "locations": [
+   "60:10:8"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "أخبروهن، وخبرته وامتحنته..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص112",
+    "text": "امتحنوهن: اختبروهن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص76",
+    "text": "أي اختبروهن وجربوهن وابتلوهن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "فاختبروهن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص762",
+    "text": "المحن والامتحان نحو الابتلاء، نحو قوله تعالى: فامتحنوهن [الممتحنة/ 10] وقد تقدم الكلام في الابتلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-40",
+  "lafz": "بِعِصَمِ ٱلۡكَوَافِرِ",
+  "root": "ع-ص-م",
+  "locations": [
+   "60:10:40",
+   "60:10:41"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "العصمة الحبل والسبب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص461",
+    "text": "أي بحبالهن. واحدتها: \"عصمة\". أي لا ترغبوا فيهن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "أي بحبالهن. والعصم: الحبال، واحدها: عصمة. وكل ما أمسك شيئا، فقد عصمه، يقول: لا ترغبوا فيهن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص569",
+    "text": "العصم: الإمساك، والاعتصام: الاستمساك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-42",
+  "lafz": "وَسۡـَٔلُواْ مَآ أَنفَقۡتُمۡ",
+  "root": "س-أ-ل",
+  "locations": [
+   "60:10:42",
+   "60:10:43",
+   "60:10:44"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص461–462",
+    "text": "أي سلوا أهل مكة أن يردوا عليكم مهور النساء اللاتي يخرجن إليهم مرتدات.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "أي اسألوا أهل مكة أن يردوا عليكم مهور النساء اللاتي يخرجن إليهم مرتدات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-10-45",
+  "lafz": "وَلۡيَسۡـَٔلُواْ مَآ أَنفَقُواْۚ",
+  "root": "س-أ-ل",
+  "locations": [
+   "60:10:45",
+   "60:10:46",
+   "60:10:47"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص462",
+    "text": "وليسألوكم مهور من خرج إليكم من نسائهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "أي وليسألوكم مهور من خرج إليكم من نسائهم مؤمنات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-11-2",
+  "lafz": "فَاتَكُمۡ شَيۡءࣱ أَزۡوَٰجِكُمۡ ٱلۡكُفَّارِ",
+  "root": "ف-و-ت",
+  "locations": [
+   "60:11:2",
+   "60:11:3",
+   "60:11:5",
+   "60:11:7"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "وعاقبتم واحد أي أصبتم عقبى منهن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِن فَاتَكُمۡ شَيۡءࣱ مِّنۡ أَزۡوَٰجِكُمۡ إِلَى ٱلۡكُفَّارِ فَعَاقَبۡتُمۡ»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص462",
+    "text": "يقول: إن ذهبت امرأة من نسائكم فلحقت بالمشركين بمكة {فعاقبتم} أي أصبتم [منهم] عقبى أي غنيمة من غزو.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِن فَاتَكُمۡ شَيۡءࣱ مِّنۡ أَزۡوَٰجِكُمۡ إِلَى ٱلۡكُفَّارِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص646",
+    "text": "الفوت: بعد الشيء عن الإنسان بحيث يتعذر إدراكه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-11-11",
+  "lafz": "ذَهَبَتۡ أَزۡوَٰجُهُم",
+  "root": "ذ-ه-ب",
+  "locations": [
+   "60:11:11",
+   "60:11:12"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص462",
+    "text": "إلى مكة {مثل ما أنفقوا} -يعني: المهر- من تلك الغنيمة قبل الخمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص331",
+    "text": "مذمتهم بشيء، أي: أعطهم شيئا لما لهم من الذمام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-12-21",
+  "lafz": "يَأۡتِينَ بِبُهۡتَٰنࣲ يَفۡتَرِينَهُۥ بَيۡنَ أَيۡدِيهِنَّ وَأَرۡجُلِهِنَّ",
+  "root": "أ-ت-ي",
+  "locations": [
+   "60:12:21",
+   "60:12:22",
+   "60:12:23",
+   "60:12:24",
+   "60:12:25",
+   "60:12:26"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص462–463",
+    "text": "؛ [أي لا يلحقن بأزواجهن غير أولادهم].",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا يَأۡتِينَ بِبُهۡتَٰنࣲ يَفۡتَرِينَهُۥ بَيۡنَ أَيۡدِيهِنَّ وَأَرۡجُلِهِنَّ»."
+   }
+  ]
+ },
+ {
+  "id": "60-12-28",
+  "lafz": "يَعۡصِينَكَ فِي مَعۡرُوفࣲ",
+  "root": "ع-ص-ي",
+  "locations": [
+   "60:12:28",
+   "60:12:29",
+   "60:12:30"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص463",
+    "text": "أي في أمر تأمرهن به. وأمر رسول الله -صلى الله عليه وعلى آله وسلم- كله معروف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "60-13-15",
+  "lafz": "يَئِسَ ٱلۡكُفَّارُ مِنۡ أَصۡحَٰبِ ٱلۡقُبُورِ",
+  "root": "ي-أ-س",
+  "locations": [
+   "60:13:15",
+   "60:13:16",
+   "60:13:17",
+   "60:13:18",
+   "60:13:19"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص463",
+    "text": "أن يبعثوا؛ كذلك يئس أولئك من الآخرة أن تكون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَمَا يَئِسَ ٱلۡكُفَّارُ مِنۡ أَصۡحَٰبِ ٱلۡقُبُورِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص892",
+    "text": "اليأس: انتفاء الطمع، يقال: يئس واستيأس مثل: عجب واستعجب، وسخر واستسخر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

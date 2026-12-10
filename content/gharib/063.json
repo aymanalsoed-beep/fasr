@@ -1,0 +1,300 @@
+[
+ {
+  "id": "63-1-17",
+  "lafz": "لَكَٰذِبُونَ",
+  "root": "ك-ذ-ب",
+  "locations": [
+   "63:1:17"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص380",
+    "text": "أي لكاذبون في شهادتهم وقيل: كذبهم في اعتقادهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-2-1",
+  "lafz": "ٱتَّخَذُوٓاْ أَيۡمَٰنَهُمۡ جُنَّةࣰ",
+  "root": "أ-خ-ذ",
+  "locations": [
+   "63:2:1",
+   "63:2:2",
+   "63:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص467",
+    "text": "أي استتروا بالحلف: كلما ظهر [النبي] على شيء منهم يوجب معاقبتهم، حلفوا كاذبين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-4-4",
+  "lafz": "أَجۡسَامُهُمۡۖ",
+  "root": "ج-س-م",
+  "locations": [
+   "63:4:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص327",
+    "text": "أي صورهم الظاهرة، تنبيها أنها أشباح ليس فيها معنى يعتد به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-4-10",
+  "lafz": "خُشُبࣱ",
+  "root": "خ-ش-ب",
+  "locations": [
+   "63:4:10"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص259",
+    "text": "جماعة خشب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص467–468",
+    "text": "جمع \"خشبة\". كما يقال: بدنة وبدن، وأكمة وأكم، ورحمة ورحم. ومن المعتل: قادة وقود.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص213",
+    "text": "خشب: جمع خشب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص317",
+    "text": "جمع خشبة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص317",
+    "text": "منصوبة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُّسَنَّدَةࣱۖ»."
+   }
+  ]
+ },
+ {
+  "id": "63-4-12",
+  "lafz": "يَحۡسَبُونَ كُلَّ صَيۡحَةٍ",
+  "root": "ح-س-ب",
+  "locations": [
+   "63:4:12",
+   "63:4:13",
+   "63:4:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص468",
+    "text": "أي كلما صاح صائح، ظنوا أن ذاك أمر عليهم: جبنا [منهم]. كما",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "ولو أنها عصفورة لحسبتها... مسومة تدعو عبيدا وأزنما",
+      "n": "الشاعر"
+     }
+    ]
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-4-17",
+  "lafz": "ٱلۡعَدُوُّ فَٱحۡذَرۡهُمۡۚ",
+  "root": "ع-د-و",
+  "locations": [
+   "63:4:17",
+   "63:4:18"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص468–469",
+    "text": "أي فهم الأعداء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-7-12",
+  "lafz": "يَنفَضُّواْۗ",
+  "root": "ف-ض-ض",
+  "locations": [
+   "63:7:12"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص259",
+    "text": "حتى يتفرقوا..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-10-4",
+  "lafz": "رَزَقۡنَٰكُم",
+  "root": "ر-ز-ق",
+  "locations": [
+   "63:10:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص351",
+    "text": "أي: من المال والجاه والعلم، وكذلك قوله: ومما رزقناهم ينفقون",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص351",
+    "text": "الرزق يقال للعطاء الجاري تارة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-10-11",
+  "lafz": "فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ",
+  "root": "ق-و-ل",
+  "locations": [
+   "63:10:11",
+   "63:10:12",
+   "63:10:13",
+   "63:10:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص259",
+    "text": "مجازها: هلا..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-10-18",
+  "lafz": "فَأَصَّدَّقَ",
+  "root": "ص-د-ق",
+  "locations": [
+   "63:10:18"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص259",
+    "text": "نصبت على جواب بالفاء للاستفهام منصوب تقول: من عندك فآتيك، هلا فعلت هذه كذا وكذا فأفعل كذا وكذا ثم تبعتها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص478",
+    "text": "الصدق والكذب أصلهما في القول",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-10-19",
+  "lafz": "وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+  "root": "ك-و-ن",
+  "locations": [
+   "63:10:19",
+   "63:10:20",
+   "63:10:21"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص259",
+    "text": "بغير الواو قال أبو عمرو: وأكون من الصالحين وذهبت الواو من الخط كما يكتب أبو جاد أبجد هجاء، قال آخرون: يجوز الجزم على غير موالاة ولا شركة «وأكون» ولكنه أشركه فى الكلام الأول كأنه قال: هلا أخرتنى أكن، فهذه الفاء شركة فى موضع الفاء الأولى والفاء الأولى التي فى «فأصدق» فى موضع الجزم",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "إذا قصرت أسيافنا كان وصلها... خطانا إلى أعدائنا فنضارب",
+      "n": "غير منسوب"
+     }
+    ]
+   }
+  ]
+ }
+]

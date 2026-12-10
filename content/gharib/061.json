@@ -1,0 +1,256 @@
+[
+ {
+  "id": "61-3-1",
+  "lafz": "كَبُرَ",
+  "root": "ك-ب-ر",
+  "locations": [
+   "61:3:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كبر مقتا: عظم بغضا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص366",
+    "text": "يعني أن مقته لكم على ذلك أشد من مقته لكم على غيره من الذنوب، ولذلك أخرجهما نصبا على التمييز.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "عظم بغضا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص696",
+    "text": "الكبير والصغير من الأسماء المتضايفة التي تقال عند اعتبار بعضها ببعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-4-5",
+  "lafz": "يُقَٰتِلُونَ فِي سَبِيلِهِۦ صَفࣰّا",
+  "root": "ق-ت-ل",
+  "locations": [
+   "61:4:5",
+   "61:4:6",
+   "61:4:7",
+   "61:4:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "يصفون..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-4-11",
+  "lafz": "مَّرۡصُوصࣱ",
+  "root": "ر-ص-ص",
+  "locations": [
+   "61:4:11"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257",
+    "text": "لا يغادر شىء منه شيئا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص464",
+    "text": "أي يثبتون في القتال ولا يبرحون؛ فكأنهم بناء قد رص.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص427",
+    "text": "مرصوص: لاصق بعضه ببعض، لا يغادر شيء منه شيئا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316",
+    "text": "لاصق بعضه ببعض لا يغادر شيء منه شيئا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-5-15",
+  "lafz": "زَاغُوٓاْ",
+  "root": "ز-ي-غ",
+  "locations": [
+   "61:5:15"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص257–258",
+    "text": "عدلوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص157",
+    "text": "أي لما تعاطوا أسباب الضلال تركهم في ظلماتهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص316–317",
+    "text": "أي فلما مالوا عن الحق والطاعة، أمال الله قلوبهم عن الخير والإيمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص387",
+    "text": "الزيغ: الميل عن الاستقامة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-14-14",
+  "lafz": "أَنصَارِيٓ",
+  "root": "ن-ص-ر",
+  "locations": [
+   "61:14:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص464",
+    "text": "؟ أي مع الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص808",
+    "text": "النصر والنصرة: العون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-14-18",
+  "lafz": "ٱلۡحَوَارِيُّونَ",
+  "root": "ح-و-ر",
+  "locations": [
+   "61:14:18"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص464",
+    "text": "شيعة عيسى عليه السلام. يقال: كانوا قصارين [يحورون الثياب]. و \"التحوير\" للثياب وغيرها: تبييضها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص189",
+    "text": "ويقال الحوايا: بنات اللبن, وهي متحوية اي مستديرة. واحدتها حاوية وحوية وحاوياء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "الحور: التردد إما بالذات، وإما بالفكر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-14-34",
+  "lafz": "فَأَصۡبَحُواْ ظَٰهِرِينَ",
+  "root": "ص-ب-ح",
+  "locations": [
+   "61:14:34",
+   "61:14:35"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص464–465",
+    "text": "غالبين عالين عليهم. من قولك: ظهرت على فلان؛ إذا علوته. وظهرت على السطح: إذا صرت فوقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص473",
+    "text": "الصبح والصباح، أول النهار، وهو وقت ما احمر الأفق بحاجب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

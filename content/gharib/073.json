@@ -1,0 +1,829 @@
+[
+ {
+  "id": "73-1-2",
+  "lafz": "ٱلۡمُزَّمِّلُ",
+  "root": "ز-م-ل",
+  "locations": [
+   "73:1:2"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "مجازها: المتزمل، أدغمت التاء فثقلت. المتزمل عند العرب: الملتف بثيابه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "المتلفف في ثيابه. وأصله: \"المتزمل\"؛ فأدغمت التاء في الزاي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص452",
+    "text": "المزمل: الملتف] في ثيابه. وأصله (متزمل) فأدغمت التاء في الزاي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص383",
+    "text": "أي: المتزمل في ثوبه، وذلك على سبيل الاستعارة، كناية عن المقصر والمتهاون بالأمر وتعريضا به، والزميل: الضعيف، قالت أم تأبط شرا: ليس بزميل",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص325",
+    "text": "الملتف في ثيابه، وأصله المتزمل، فأدغمت التاء في الزاي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص383",
+    "text": "يا أيها المزمل [المزمل/ 1]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-2-4",
+  "lafz": "قَلِيلࣰا",
+  "root": "ق-ل-ل",
+  "locations": [
+   "73:2:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "؛ مفسر في كتاب \"المشكل\".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-4-4",
+  "lafz": "وَرَتِّلِ ٱلۡقُرۡءَانَ",
+  "root": "ر-ت-ل",
+  "locations": [
+   "73:4:4",
+   "73:4:5"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "قد ذكرناه في سورة بني إسرائيل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص242",
+    "text": "رتل القرآن ترتيلا: الترتيل في القرآة: التبيين لها، كأنه تفصيل بين الحرف والحرف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص325",
+    "text": "الترتيل في القراءة: التبيين لها كأنه يفصل بين الحرف والحرف، ومنه قيل: ثغر رتل ورتل: إذا كان مفلجا لم يلصق بعض الأسنان على بعض، ولا يركب بعضها بعضا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص341",
+    "text": "الرتل: اتساق الشيء وانتظامه على استقامة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-5-4",
+  "lafz": "قَوۡلࣰا ثَقِيلًا",
+  "root": "ق-و-ل",
+  "locations": [
+   "73:5:4",
+   "73:5:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "أي ثقيل الفرائض والحدود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-6-2",
+  "lafz": "نَاشِئَةَ ٱلَّيۡلِ",
+  "root": "ن-ش-أ",
+  "locations": [
+   "73:6:2",
+   "73:6:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "ساعات الليل وهى آناء الليل ناشئة بعد ناشئة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "ساعاته الناشئة. من \"نشأت\": إذا ابتدأت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص470",
+    "text": "ناشئة الليل: ساعاته، من (نشأت) أي ابتدأت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص325–326",
+    "text": "ساعاته، من نشأت: أي ابتدأت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص807",
+    "text": "النشء والنشأة: إحداث الشيء وتربيته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-6-5",
+  "lafz": "أَشَدُّ",
+  "root": "ش-د-د",
+  "locations": [
+   "73:6:5"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "عليك أشد ركوبا وكل شىء تعمله من سير أو صلاة بالليل فهو أشد وطئا عليك ويقال: وطئنا الليل وطئا فراشا أي مهادا لأنه يفترش الليل..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "أي أثقل على المصلي من ساعات النهار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "أثبت قياما، يعني أن ناشئة الليل أوطأ للقيام وأسهل على المصلي من ساعات النهار لأن النهار خلق لتصرف العباد فيه، والليل خلق للنوم وللراحة والخلوة من العمل، فالعبادة فيه أسهل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-6-7",
+  "lafz": "وَأَقۡوَمُ قِيلًا",
+  "root": "ق-و-م",
+  "locations": [
+   "73:6:7",
+   "73:6:8"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "أسمع قولا، إن الليل أسمع..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص493",
+    "text": "لأن الأصوات تهدأ فيه، ويتفرغ القلب للقرآن، فيقيمه القارئ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص84",
+    "text": "أقوم قيلا: أصح قولا؛ لهدأة الناس، وسكون الأصوات. / أنكالا: قيودا، ويقال: أغلالا. واحدها نكل. [والصبح إذا أسفر] أي أضاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "أصح قولا لهدأة الناس وسكون الأصوات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص690",
+    "text": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-7-5",
+  "lafz": "سَبۡحࣰا طَوِيلࣰا",
+  "root": "س-ب-ح",
+  "locations": [
+   "73:7:5",
+   "73:7:6"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "منقلبا طويلا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي تصرفا في حوائجك، وإقبالا وإدبارا، [وذهابا ومجيئا].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص270",
+    "text": "سبحا طويلا: متقلبا طويلا، أي متصرفا فيما تريد: يقول: لك في النهار ما يقضي حوائجك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "أي متصرفا فيما تريد، أي لك في النهار ما يقضي حوائجك. وقرئت سبخا بالخاء المعجمة أي سعة، يقال: سبخي قطنك: أي وسعيه ونفشيه. والتسبيخ: التخفيف أيضا، يقال: اللهم سبخ عنه الحمى: أي خفف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-8-4",
+  "lafz": "وَتَبَتَّلۡ",
+  "root": "ب-ت-ل",
+  "locations": [
+   "73:8:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي انقطع إليه. من قولك: بتلت الشيء؛ إذا قطعته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص158",
+    "text": "تبتل إليه: انقطع إليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص107",
+    "text": "أي: انقطع في العبادة وإخلاص النية انقطاعا يختص به، وإلى هذا المعنى أشار بقوله عز وجل: قل الله ثم ذرهم",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "انقطع إليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص107",
+    "text": "قال تعالى: وتبتل إليه تبتيلا [المزمل/ 8] أي: انقطع في العبادة وإخلاص النية انقطاعا يختص به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-12-3",
+  "lafz": "أَنكَالࣰا",
+  "root": "ن-ك-ل",
+  "locations": [
+   "73:12:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "النكل القيد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "القيود. واحدها: \"نكل\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص222",
+    "text": "أي قيودا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "قيودا، ويقال: أغلالا، واحدها نكل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص824",
+    "text": "يقال: نكل عن الشيء: ضعف وعجز، ونكلته: قيدته، والنكل: قيد الدابة، وحديدة اللجام، لكونهما مانعين، والجمع: الأنكال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-12-4",
+  "lafz": "وَجَحِيمࣰا",
+  "root": "ج-ح-م",
+  "locations": [
+   "73:12:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي نارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص187",
+    "text": "الجحمة: شدة تأجج النار، ومنه: الجحيم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-13-3",
+  "lafz": "غُصَّةࣲ",
+  "root": "غ-ص-ص",
+  "locations": [
+   "73:13:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "لا يسوغ فى الحلق..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "تغص به الحلوق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص354",
+    "text": "غصة: في قوله جل وعز: {وطعاما ذا غصة} أي يغص به الحلق، فلا ينزل فيه ولا يسوغ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326",
+    "text": "أي تغص به الحلوق فلا يسوغ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-14-7",
+  "lafz": "كَثِيبࣰا مَّهِيلًا",
+  "root": "ك-ث-ب",
+  "locations": [
+   "73:14:7",
+   "73:14:8"
+  ],
+  "degree": 6,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص273",
+    "text": "من هلته تهيله..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي رملا سائلا. ومثله: {وبست الجبال بسا * فكانت هباء منبثا}.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَكَانَتِ ٱلۡجِبَالُ كَثِيبࣰا مَّهِيلًا»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كثيبا مهيلا: رملا سائلا. يقال لكل ما أرسلته من يدك من رمل أو تراب أو نحو ذلك: قد هلته. يعني أن الجبال فتتت من زلزلتها حتى صارت كالرمل المذرى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص703",
+    "text": "أي: رملا متراكما، وجمعه: أكثبة، وكثب، وكثبان، والكثيبة: القليل من اللبن، والقطعة من التمر، سميت بذلك لاجتماعها، وكثب: إذا اجتمع، والكاثب: الجامع، والتكثيب: الصيد إذا أمكن من نفسه، والعرب تقول: أكثبك الصيد فارمه، وهو من الكثب، أي: القرب",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص271",
+    "text": "أي مصبوبا سائلا لا يتماسك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص326–327",
+    "text": "رملا سائلا. يقال لكل ما أرسلته من يدك من رمل أو تراب أو نحو ذلك: هلته، يعني أن الجبال فتتت من زلزلتها حتى صارت كالرمل المذرى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-16-6",
+  "lafz": "وَبِيلࣰا",
+  "root": "و-ب-ل",
+  "locations": [
+   "73:16:6"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي شديدا. وهو من قولك: \"استوبلت البلد\": [إذا استوخمتها]. ويقال: كلأ مستوبل؛ أي لا يستمرأ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "أي شديدا، بلغة حمير متخما لا يستمرأ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص852",
+    "text": "الوبل والوابل: المطر الثقيل القطار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-17-8",
+  "lafz": "شِيبًا",
+  "root": "ش-ي-ب",
+  "locations": [
+   "73:17:8"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "المعنى: فكيف تتقون يوما يجعل الولدان شيبا، إن كفرتم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَكَيۡفَ تَتَّقُونَ إِن كَفَرۡتُمۡ يَوۡمࣰا يَجۡعَلُ ٱلۡوِلۡدَٰنَ شِيبًا»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "جمع أشيب وهو الأبيض الرأس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص469",
+    "text": "الشيب والمشيب: بياض الشعر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-18-2",
+  "lafz": "مُنفَطِرُۢ",
+  "root": "ف-ط-ر",
+  "locations": [
+   "73:18:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص274",
+    "text": "قال أبو عمرو: السماء منفطرة، ألقى الهاء لأن مجازها السقف، تقول: هذا سماء البيت وقال قوم: قد تلقى العرب من المؤنث الهاءات استغناء، يقال: مهرة ضامر وامرأة طالق والمعنى متشققة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي منشق فيه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص452",
+    "text": "منفطر به: منشق به، أي باليوم. مستنفرة: نافرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "متشقق به، أي باليوم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص640",
+    "text": "أصل الفطر: الشق طولا، يقال: فطر فلان كذا فطرا، وأفطر هو فطورا، وانفطر انفطارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-19-5",
+  "lafz": "شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا",
+  "root": "ش-ي-أ",
+  "locations": [
+   "73:19:5",
+   "73:19:6",
+   "73:19:7",
+   "73:19:8",
+   "73:19:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494",
+    "text": "أي طريقا ووجهة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص471",
+    "text": "الشيء قيل: هو الذي يصح أن يعلم ويخبر عنه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-6",
+  "lafz": "أَدۡنَىٰ",
+  "root": "د-ن-و",
+  "locations": [
+   "73:20:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص274",
+    "text": "أقرب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-20",
+  "lafz": "عَلِمَ أَن لَّن تُحۡصُوهُ",
+  "root": "ع-ل-م",
+  "locations": [
+   "73:20:20",
+   "73:20:21",
+   "73:20:22",
+   "73:20:23"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص494–495",
+    "text": "لن تطيقوه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص580",
+    "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-51",
+  "lafz": "تَيَسَّرَ",
+  "root": "ي-س-ر",
+  "locations": [
+   "73:20:51"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص892",
+    "text": "أي: تسهل وتهيأ",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص891",
+    "text": "اليسر: ضد العسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-66",
+  "lafz": "تَجِدُوهُ عِندَ ٱللَّهِ هُوَ خَيۡرࣰا",
+  "root": "و-ج-د",
+  "locations": [
+   "73:20:66",
+   "73:20:67",
+   "73:20:68",
+   "73:20:69",
+   "73:20:70"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص274–275",
+    "text": "تجدوه عند الله خيرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص854",
+    "text": "وقول الفقهاء: الواجب: ما إذا لم يفعله يستحق العقاب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

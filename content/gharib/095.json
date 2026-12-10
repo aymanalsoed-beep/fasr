@@ -1,0 +1,265 @@
+[
+ {
+  "id": "95-1-1",
+  "lafz": "وَٱلتِّينِ",
+  "root": "ت-ي-ن",
+  "locations": [
+   "95:1:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532",
+    "text": "و (الزيتون) جبلان بالشام؛ يقال لهما: \"طور تينا، وطور زيتا\" بالسريانية. سميا بالتين والزيتون: لأنهما ينبتانهما.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص167",
+    "text": "والتين والزيتون: جبلان بالشام، ينبتان التين والزيتون، يقال لهما: طور تينا وطور زيتا بالسريانية، ويروى عن مجاهد أنه قال تينكم الذي تأكلون، وزيتكم الذي تعصرون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص347",
+    "text": "جبلان بالشام ينبتان التين والزيتون ي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص169",
+    "text": "قال تعالى: والتين والزيتون [التين/ 1] قيل: هما جبلان، وقيل: هما المأكولان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-2-1",
+  "lafz": "وَطُورِ",
+  "root": "ط-و-ر",
+  "locations": [
+   "95:2:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "جبل..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص528",
+    "text": "طوار الدار وطواره: ما امتد منها من البناء، يقال: عدا فلان طوره، أي: تجاوز حده، ولا أطور به، أي: لا أقرب فناءه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-3-2",
+  "lafz": "ٱلۡبَلَدِ ٱلۡأَمِينِ",
+  "root": "ب-ل-د",
+  "locations": [
+   "95:3:2",
+   "95:3:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532",
+    "text": "يعني: مكة. يريد: الآمن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص128",
+    "text": "البلد الأمين: أي الآمن، يعني مكة، وكان آمنا قبل مبعث رسول الله، - صلى الله عليه وسلم -، لا يغار عليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص347",
+    "text": "أي الآمن، يعني مكة وكان آمنا قبل مبعث النبي صلى الله عليه وسلم لا يغار عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص142",
+    "text": "البلد: المكان المحيط المحدود المتأثر باجتماع قطانه وإقامتهم فيه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-4-5",
+  "lafz": "أَحۡسَنِ تَقۡوِيمࣲ",
+  "root": "ح-س-ن",
+  "locations": [
+   "95:4:5",
+   "95:4:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "فى أحسن صورة..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص235",
+    "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-5-3",
+  "lafz": "أَسۡفَلَ سَٰفِلِينَ",
+  "root": "س-ف-ل",
+  "locations": [
+   "95:5:3",
+   "95:5:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "أي أرذل العمر وبدل حالا بعد حال..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص532–533",
+    "text": "إلى الهرم، و \"السافلون\"",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص533",
+    "text": "[في] النار\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص203",
+    "text": "أي بالضعف والهرم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص413",
+    "text": "السفل: ضد العلو، وسفل فهو سافل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-6-3",
+  "lafz": "ءَامَنُواْ",
+  "root": "أ-م-ن",
+  "locations": [
+   "95:6:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص533",
+    "text": "فمن أدركه الهرم كان له مثل أجره، إذا كان يعمل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص90",
+    "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "95-6-8",
+  "lafz": "غَيۡرُ مَمۡنُونࣲ",
+  "root": "غ-ي-ر",
+  "locations": [
+   "95:6:8",
+   "95:6:9"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص303",
+    "text": "ليس فيه من ويجوز غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص533–534",
+    "text": "أي غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص618",
+    "text": "غير يقال على أوجه: الأول: أن تكون للنفي المجرد من غير إثبات معنى به، نحو: مررت برجل غير قائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

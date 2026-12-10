@@ -1,0 +1,289 @@
+[
+ {
+  "id": "93-2-3",
+  "lafz": "سَجَىٰ",
+  "root": "س-ج-و",
+  "locations": [
+   "93:2:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص302",
+    "text": "إذا سكن، يقال: ليلة ساجية وليلة ساكنة.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "يا حبذا القمراء والليل الساج... وطرق مثل ملاء النساج",
+      "n": "الحادي"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "إذا سكن. وذلك عند تناهي ظلامه وركوده.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "سكن واستوت ظلمته، ومنه: بحر ساج وطرف ساج، أي ساكن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-3-2",
+  "lafz": "وَدَّعَكَ",
+  "root": "و-د-ع",
+  "locations": [
+   "93:3:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص302",
+    "text": "من التوديع وما ودعك مخففة من ودعت تدعه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "تركك، ومنه قولهم: أستودعك الله غير مودع، أي غير متروك. وبهذا سمي الوداع لأنه فراق ومفارقة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص861",
+    "text": "الدعة: الخفض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-3-5",
+  "lafz": "قَلَىٰ",
+  "root": "ق-ل-ي",
+  "locations": [
+   "93:3:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص302",
+    "text": "أبغض..",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وما يدرى الفقير متى غناه... وما يدرى الغنى متى يعيل",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "ما أبغضك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص337",
+    "text": "أي ما أبغضك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "أبغض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-7-2",
+  "lafz": "ضَآلࣰّا",
+  "root": "ض-ل-ل",
+  "locations": [
+   "93:7:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص382",
+    "text": "أي غير مهتد إلي ما سبق إليك من النبوة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-8-2",
+  "lafz": "عَآئِلࣰا",
+  "root": "ع-ي-ل",
+  "locations": [
+   "93:8:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص531",
+    "text": "فقيرا. و\"العائل\": الفقير كان له عيال، أو لم يكن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص147",
+    "text": "أي أزال عنك فقر النفس، وجعل لك الغنى الأكبر المعني بقوله عليه الصلاة والسلام: «إنما الغني غنى النفس».",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص597",
+    "text": "قال تعالى: وإن خفتم عيلة [التوبة/ 28]، أي: فقرأ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-9-4",
+  "lafz": "تَقۡهَرۡ",
+  "root": "ق-ه-ر",
+  "locations": [
+   "93:9:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص160",
+    "text": "تقهر: تغلب. ومن قرأ ((تكهر)) فهو استقبالك الإنسان بوجه كريه].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص687",
+    "text": "أي: لا تذلل، وأقهره: سلط عليه من يقهره، والقهقرى: المشي إلى خلف",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص344",
+    "text": "أي لا تذله وتكسر خاطره، وغلب ازدواج هاتين الصفتين وهما الوحدانية والقهر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص687",
+    "text": "القهر: الغلبة والتذليل معا، ويستعمل في كل واحد منهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-10-4",
+  "lafz": "تَنۡهَرۡ",
+  "root": "ن-ه-ر",
+  "locations": [
+   "93:10:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص160",
+    "text": "تنهر: تزجر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346–347",
+    "text": "تزجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص825",
+    "text": "النهر: مجرى الماء الفائض، وجمعه: أنهار",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-11-4",
+  "lafz": "فَحَدِّثۡ",
+  "root": "ح-د-ث",
+  "locations": [
+   "93:11:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص380",
+    "text": "أي بلغ نعمته وهي القرآن وما يوحى إليك من السنة، أو ما أنعم به عليك إظهارا لنعمته وشكرانه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص222",
+    "text": "الحدوث: كون الشيء بعد أن لم يكن، عرضا كان ذلك أو جوهرا، وإحداثه: إيجاده.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

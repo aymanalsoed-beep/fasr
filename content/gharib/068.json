@@ -1,0 +1,1275 @@
+[
+ {
+  "id": "68-1-2",
+  "lafz": "وَٱلۡقَلَمِ",
+  "root": "ق-ل-م",
+  "locations": [
+   "68:1:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص264",
+    "text": "كسائر فواتح السور..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص476",
+    "text": "ن والقلم: النون: الحوت، والجمع النينان، وقيل: هو الحوت الذي تحت الأرض. وقيل النون الدواة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص683",
+    "text": "أصل القلم: القص من الشيء الصلب، كالظفر وكعب الرمح والقصب، ويقال للمقلوم: قلم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-1-4",
+  "lafz": "يَسۡطُرُونَ",
+  "root": "س-ط-ر",
+  "locations": [
+   "68:1:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص264",
+    "text": "وما يكتبون",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص477",
+    "text": "أي يكتبون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص449",
+    "text": "مسيطرون: أرباب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص453",
+    "text": "مسيطر: مسلط.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص525",
+    "text": "يسطرون: يكتبون. يمين: أي قوة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص319",
+    "text": "يكتبون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص409",
+    "text": "السطر والسطر: الصف من الكتابة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-3-5",
+  "lafz": "مَمۡنُونࣲ",
+  "root": "م-ن-ن",
+  "locations": [
+   "68:3:5"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص477",
+    "text": "أي غير مقطوع [ولا منقوص].",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص428",
+    "text": "ممنون: مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص319",
+    "text": "غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص777",
+    "text": "المن: ما يوزن به، يقال: من",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-6-2",
+  "lafz": "ٱلۡمَفۡتُونُ",
+  "root": "ف-ت-ن",
+  "locations": [
+   "68:6:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص264",
+    "text": "مجازها: أيكم المفتون كما",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "نحن بنو جعدة أصحاب الفلج... نضرب بالسيف ونرجو بالفرج",
+      "n": "الأول"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص477",
+    "text": "أي أيكم المفتون؟ [أي الذي فتن بالجنون]. والباء زائدة.. كما",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص428",
+    "text": "مفتون: بمعنى فتنة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص319",
+    "text": "[68/ ب] أي الفتنة، كما يقال: ليس له معقول، أي عقل، وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص623",
+    "text": "أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-9-3",
+  "lafz": "تُدۡهِنُ",
+  "root": "د-ه-ن",
+  "locations": [
+   "68:9:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص264",
+    "text": "من المداهنة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص478",
+    "text": "أي: تداهن [وتلين لهم] في دينك {فيدهنون} [فيلينون] في أديانهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "تنافق. والإدهان: النفاق، وترك المناصحة والصدق [زه]. ويقال: لو تكفر فيكفرون ويقال: لو تصانع فيصانعون. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-10-4",
+  "lafz": "حَلَّافࣲ",
+  "root": "ح-ل-ف",
+  "locations": [
+   "68:10:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص252",
+    "text": "أي: مكثار للحلف",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص443",
+    "text": "أي مكثار للحلف، ومنه عند بعضهم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص252",
+    "text": "الحلف: العهد بين القوم، والمحالفة: المعاهدة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-10-5",
+  "lafz": "مَّهِينٍ",
+  "root": "م-ه-ن",
+  "locations": [
+   "68:10:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص478",
+    "text": "الحقير الدنيء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص121",
+    "text": "أي ضعيف الرأي والتمييز",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-11-1",
+  "lafz": "هَمَّازࣲ",
+  "root": "ه-م-ز",
+  "locations": [
+   "68:11:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص478",
+    "text": "عياب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص494",
+    "text": "هماز: عياب. وأصل الهمز الغمز.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "الهماز: العياب. وأصل الهمز الغمز. وقيل لبعض العرب: الفأرة تهمز؟ قال: السنور يهمزها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص846",
+    "text": "الهمز كالعصر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-12-1",
+  "lafz": "مَّنَّاعࣲ لِّلۡخَيۡرِ",
+  "root": "م-ن-ع",
+  "locations": [
+   "68:12:1",
+   "68:12:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص478",
+    "text": "بخيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص779",
+    "text": "المنع يقال في ضد العطية، يقال: رجل مانع ومناع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-12-3",
+  "lafz": "مُعۡتَدٍ",
+  "root": "ع-د-و",
+  "locations": [
+   "68:12:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص478",
+    "text": "ظلوم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-12-4",
+  "lafz": "أَثِيمٍ",
+  "root": "أ-ث-م",
+  "locations": [
+   "68:12:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص64",
+    "text": "أي: آثم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص63",
+    "text": "الإثم والأثام: اسم للأفعال المبطئة عن الثواب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-13-1",
+  "lafz": "عُتُلِّۭ بَعۡدَ ذَٰلِكَ زَنِيمٍ",
+  "root": "ع-ت-ل",
+  "locations": [
+   "68:13:1",
+   "68:13:2",
+   "68:13:3",
+   "68:13:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص264",
+    "text": "العتل الفظ الكافر فى هذا الموضع وهو الشديد فى كل شىء",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص265",
+    "text": "مع ذلك..",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَعۡدَ»."
+   },
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص265",
+    "text": "الزنيم المعلق فى القوم ليس منهم",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وأنت زنيم نيط فى آل هاشم... كما نيط خلف الراكب القدح الفرد",
+      "n": "حسان بن ثابت"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص344",
+    "text": "عتل بعد ذلك زنيم: العتل: الفظ الكافر ههنا. والعتل الشديد من كل شيء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "العتل: الشديد من كل شيء، وهو هنا الفظ الغليظ الكافر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "أي معلق بالقوم وليس منهم. وقيل: الزنيم: الذي له زنمة من الشر يعرف بها كما تعرف الشاة بزنمتها، يقال: تيس زنيم، إذا كان له زنمتان، وهما الحلمتان المعلقتان في حلقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص546",
+    "text": "العتل: الأخذ بمجامع الشيء وجره بقهر، كعتل البعير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-16-1",
+  "lafz": "سَنَسِمُهُۥ عَلَى ٱلۡخُرۡطُومِ",
+  "root": "و-س-م",
+  "locations": [
+   "68:16:1",
+   "68:16:2",
+   "68:16:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص270",
+    "text": "سنسمه على الخرطوم: سنجعل له سمة أهل النار، أي سنسود وجهه، وإن كان الخرطوم - وهو الأنف - قد خص بالسمة، فإنه في مذهب الوجه، لأن بعض الوجه يؤدي عن بعض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "سنجعل له سمة أهل النار، أي سنسود وجهه، وإن كان الخرطوم هو الأنف بلغة مذحج فقد خص بالسمة فإنه في مذهب الوجه لأن بعض الوجه يؤدي عن بعض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص871",
+    "text": "ي قدر معلوم من الحمل كحمل البعير وسقا، وقيل: هو ستون صاعا، وأوسقت البعير: حملته حمله، وناقة واسق، ونوق مواسيق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-17-9",
+  "lafz": "لَيَصۡرِمُنَّهَا",
+  "root": "ص-ر-م",
+  "locations": [
+   "68:17:9"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص479",
+    "text": "أي حلفوا ليجذن ثمرها صباحا؛ ولم يستثنوا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص306",
+    "text": "صريم: ليل، وصريم: صبح أيضا، لأن كل واحد منهما ينصرم عن صاحبه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص483",
+    "text": "أي: يجتنونها ويتناولونها، فتنادوا مصبحين أن اغدوا على حرثكم إن كنتم صارمين",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص483",
+    "text": "الصرم: القطيعة، والصريمة: إحكام الأمر وإبرامه، والصريم: قطعة منصرمة عن الرمل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-20-1",
+  "lafz": "فَأَصۡبَحَتۡ كَٱلصَّرِيمِ",
+  "root": "ص-ب-ح",
+  "locations": [
+   "68:20:1",
+   "68:20:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص479",
+    "text": "أي سوداء كالليل محترقة. و \"الليل\" هو: الصريم؛ و \"الصبح\" أيضا: صريم. لأن كل واحد منهما ينصرم من صاحبه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "أي سوداء محترقة كالليل. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص473",
+    "text": "الصبح والصباح، أول النهار، وهو وقت ما احمر الأفق بحاجب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-23-3",
+  "lafz": "يَتَخَٰفَتُونَ",
+  "root": "خ-ف-ت",
+  "locations": [
+   "68:23:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص265",
+    "text": "أي يتسارون..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص479",
+    "text": "أي يتسارون: ب {أن لا يدخلنها اليوم عليكم مسكين}.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص515",
+    "text": "أي يسر بعضهم إلى بعض لئلا يسمعهم المساكين.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "يتسارون فيما بينهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-25-3",
+  "lafz": "حَرۡدࣲ",
+  "root": "ح-ر-د",
+  "locations": [
+   "68:25:3"
+  ],
+  "degree": 6,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص265",
+    "text": "مجازها: على منع، بمعنى «حاردت الناقة» فلا لبن لها وعلى حرد أيضا على قصد",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "قد جاء سيل كان من أمر الله... يحرد حرد الجنة المغله",
+      "n": "غير منسوب"
+     },
+     {
+      "v": "أسود شرى لاقت أسود خفية... تساقوا على حرد دماء الأساود",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص479–480",
+    "text": "أي منع. و \"الحرد\" و \"المحاردة\": المنع. يقال: حاردت السنة؛ إذا لم يكن فيها مطر. وحاردت الناقة: إذا لم يكن لها لبن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص480",
+    "text": "أي منعوا: وهم قادرون، أي واجدون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَٰدِرِينَ»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص197",
+    "text": "حرد: غضب وحقد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص197",
+    "text": "وحرد: قصد، وحرد منع، من قولك: حاردت الناقة، إذا لم يكن بها لبن. وحاردت السنة، إذا لم يكن فيها مطر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص227",
+    "text": "أي: على امتناع من أن يتناولوه قادرين على ذلك، ونزل فلان حريدا، أي ممتنعا من مخالطة القوم، وهو حريد المحل",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص280",
+    "text": "أي معينين لوقت قدروه",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَٰدِرِينَ»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "أي غضب وحقد. وحرد: قصد. وحرد: منع، من قولك: حاردت الناقة، إذا لم يكن بها لبن. وحاردت السنة إذا لم يكن بها مطر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص227",
+    "text": "الحرد: المنع من حدة وغضب، قال عز وجل: وغدوا على حرد قادرين [القلم/ 25]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-28-2",
+  "lafz": "أَوۡسَطُهُمۡ",
+  "root": "و-س-ط",
+  "locations": [
+   "68:28:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص480",
+    "text": "أي خيرهم [فعلا]، وأعدلهم قولا-: {ألم أقل لكم لولا تسبحون} أي هلا تسبحون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص83",
+    "text": "أوسطهم: أعدلهم وخيرهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "أعدلهم وخيرهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص869",
+    "text": "وسط الشيء: ما له طرفان متساويا القدر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-28-7",
+  "lafz": "تُسَبِّحُونَ",
+  "root": "س-ب-ح",
+  "locations": [
+   "68:28:7"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص393",
+    "text": "أي: هلا تعبدونه وتشكرونه، وحمل ذلك على الاستثناء، وهو أن يقول: إن شاء الله، ويدل على ذلك قوله: إذ أقسموا ليصرمنها مصبحين ولا يستثنون",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص166",
+    "text": "أي تعبدونه وتشكرونه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-36-3",
+  "lafz": "كَيۡفَ تَحۡكُمُونَ",
+  "root": "ك-ي-ف",
+  "locations": [
+   "68:36:3",
+   "68:36:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص398",
+    "text": "كفاتا: أوعية، واحدها كفت، ثم قال: ((أحياء وأمواتا)) أي منها ما ينبت، ومنها ما لا ينبت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص730",
+    "text": "كيف: لفظ يسأل به عما يصح أن يقال فيه: شبيه وغير شبيه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-39-5",
+  "lafz": "بَٰلِغَةٌ",
+  "root": "ب-ل-غ",
+  "locations": [
+   "68:39:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص144",
+    "text": "أي: منتهية في التوكيد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص144",
+    "text": "البلوغ والبلاغ: الانتهاء إلى أقصى المقصد والمنتهى",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-40-2",
+  "lafz": "أَيُّهُم بِذَٰلِكَ زَعِيمٌ",
+  "root": "أ-ي-ي",
+  "locations": [
+   "68:40:2",
+   "68:40:3",
+   "68:40:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص480–481",
+    "text": "أي كفيل. يقال: زعمت به أزعم [زعما وزعامة]؛ إذا كفلت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-42-2",
+  "lafz": "يُكۡشَفُ عَن سَاقࣲ",
+  "root": "ك-ش-ف",
+  "locations": [
+   "68:42:2",
+   "68:42:3",
+   "68:42:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص266",
+    "text": "إذا اشتد الحرب والأمر قيل: قد كشف الأمر عن ساقه",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "فإذ شمرت لك عن ساقها... فويها ربيع ولا تسأم",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "أي عن شدة من الأمر.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "في سنة قد كشفت عن ساقها... حمراء تبري اللحم عن عراقها",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص538",
+    "text": "يكشف عن ساق: إذا اشتد الأمر والحرب، قيل: كشف الأمر عن ساقه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "إذا اشتد الأمر والحرب. قيل: كشف الأمر عن ساقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص712",
+    "text": "كشفت الثوب عن الوجه وغيره، ويقال: كشف غمه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-43-3",
+  "lafz": "تَرۡهَقُهُمۡ",
+  "root": "ر-ه-ق",
+  "locations": [
+   "68:43:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص266",
+    "text": "تغشاهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "تغشاهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص142",
+    "text": "ترهقهم: تغشاهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص367",
+    "text": "رهقه الأمر: غشيه بقهر، يقال: رهقته وأرهقته",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-43-11",
+  "lafz": "سَٰلِمُونَ",
+  "root": "س-ل-م",
+  "locations": [
+   "68:43:11"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص217",
+    "text": "أي أصحاء لا يمنعهم مانع لأنه روي أنه تصير ظهورهم طبقات فيؤمرون بالسجود فلا يستطيعون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص421",
+    "text": "السلم والسلامة: التعري من الآفات الظاهرة والباطنة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-44-3",
+  "lafz": "يُكَذِّبُ",
+  "root": "ك-ذ-ب",
+  "locations": [
+   "68:44:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص399",
+    "text": "كذابا: كذبا. [ومن قرأ {كذابا}، أي كذبا].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-44-6",
+  "lafz": "سَنَسۡتَدۡرِجُهُم مِّنۡ حَيۡثُ لَا يَعۡلَمُونَ",
+  "root": "د-ر-ج",
+  "locations": [
+   "68:44:6",
+   "68:44:7",
+   "68:44:8",
+   "68:44:9",
+   "68:44:10"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "أي نأخذهم قليلا قليلا ولا نباغتهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص310",
+    "text": "الدرجة نحو المنزلة، لكن يقال للمنزلة: درجة إذا اعتبرت بالصعود دون الامتداد على البسيطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-45-1",
+  "lafz": "وَأُمۡلِي",
+  "root": "م-ل-و",
+  "locations": [
+   "68:45:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "أي أطيل لهم وأمهلهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-45-4",
+  "lafz": "كَيۡدِي مَتِينٌ",
+  "root": "ك-ي-د",
+  "locations": [
+   "68:45:4",
+   "68:45:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "أي شديد. و \"الكيد\": الحيلة والمكر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص728",
+    "text": "الكيد: ضرب من الاحتيال، وقد يكون مذموما وممدوحا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-48-11",
+  "lafz": "مَكۡظُومࣱ",
+  "root": "ك-ظ-م",
+  "locations": [
+   "68:48:11"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481",
+    "text": "من الغم. و \"كظيم\" مثله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص401",
+    "text": "أي مملوء كربا، وقيل: بمنزلة من حبس نفسه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص712",
+    "text": "الكظم: مخرج النفس، يقال: أخذ بكظمه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-49-8",
+  "lafz": "بِٱلۡعَرَآءِ",
+  "root": "ع-ر-ي",
+  "locations": [
+   "68:49:8"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص266",
+    "text": "لألقى بوجه الأرض قال رجل من خزاعة ي",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "دفعت رجالا لا أخاف عثارها... ونبذت بالبلد العراء ثيابى",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص481–482",
+    "text": "الأرض التي لا تواري من فيها بجبل ولا شجر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص429",
+    "text": "{لنبذ بالعراء وهو مذموم}: إنه ناحل الجسم، قليل اللحم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "68-51-5",
+  "lafz": "لَيُزۡلِقُونَكَ",
+  "root": "ز-ل-ق",
+  "locations": [
+   "68:51:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص266–267",
+    "text": "ولينقذونك وكل ذاك إزلاق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص482",
+    "text": "قال الفراء: \"يعتانونك أي يصيبونك بأعينهم\"؛ وذكر: \"أن الرجل من العرب كان يمثل على طريق الإبل -إذا صدرت عن الماء- فيصيب منها ما أراد بعينه، حتى يهلكه\". هذا معنى قوله، وليس هو بعينه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِن يَكَادُ ٱلَّذِينَ كَفَرُواْ لَيُزۡلِقُونَكَ بِأَبۡصَٰرِهِمۡ لَمَّا سَمِعُواْ ٱلذِّكۡرَ».",
+    "shahid": [
+     {
+      "v": "يتقارضون - إذا التقوا في موطن -... نظرا يزيل مواطئ الأقدام",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص538",
+    "text": "يزلقونك: يزيلونك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص320",
+    "text": "يزيلونك. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص382",
+    "text": "الزلق والزلل متقاربان، قال: صعيدا زلقا [الكهف/ 40]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

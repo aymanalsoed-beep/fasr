@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "75-1-2",
+  "lafz": "أُقۡسِمُ بِيَوۡمِ ٱلۡقِيَٰمَةِ",
+  "root": "ق-س-م",
+  "locations": [
+   "75:1:2",
+   "75:1:3",
+   "75:1:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "؛ \"لا\" صلة، أريد بها تكذيب الكفار؛ لأنهم قالوا: لا قيامة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسم: إفراز النصيب، يقال: قسمت كذا قسما وقسمة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-2-4",
+  "lafz": "ٱللَّوَّامَةِ",
+  "root": "ل-و-م",
+  "locations": [
+   "75:2:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "أي تلوم نفسها يوم القيامة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص404",
+    "text": "لوامة: ليس من نفس برة ولا فاجرة إلا وهي تلوم نفسها [يوم القيامة] إن كانت عملت سوءا لم عملته، أو كانت عملت خيرا لم لم تزدد منه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "ليس من نفس برة ولا فاجرة إلا وهي تلوم نفسها يوم القيامة إن كانت عملت خيرا هلا ازدادت منه، وإن كانت عملت سوءا لم عملته؟",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص751",
+    "text": "اللوم: عذل الإنسان بنسبته إلى ما فيه لوم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-3-1",
+  "lafz": "أَيَحۡسَبُ ٱلۡإِنسَٰنُ",
+  "root": "ح-س-ب",
+  "locations": [
+   "75:3:1",
+   "75:3:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "هذا مفسر في كتاب \"تأويل المشكل\".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-5-4",
+  "lafz": "لِيَفۡجُرَ",
+  "root": "ف-ج-ر",
+  "locations": [
+   "75:5:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص626",
+    "text": "أي: يريد الحياة ليتعاطى الفجور فيها",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "قيل يكثر الذنوب ويؤخر التوبة. وقيل: يتمنى الخطيئة ويقول [70/ ب]: سوف أتوب سوف أتوب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفجر: شق الشيء شقا واسعا كفجر الإنسان السكر، يقال: فجرته فانفجر وفجرته فتفجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-6-1",
+  "lafz": "يَسۡـَٔلُ أَيَّانَ يَوۡمُ ٱلۡقِيَٰمَةِ",
+  "root": "س-أ-ل",
+  "locations": [
+   "75:6:1",
+   "75:6:2",
+   "75:6:3",
+   "75:6:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "أي متى يوم القيامة ؟.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-7-2",
+  "lafz": "بَرِقَ ٱلۡبَصَرُ",
+  "root": "ب-ر-ق",
+  "locations": [
+   "75:7:2",
+   "75:7:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص277",
+    "text": "إذا شق البصر",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "لما أتانى ابن صبيح راغبا... أعطيته عيسا صهابا فبرق",
+      "n": "الكلابى"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "إذا حار عند الموت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص127",
+    "text": "برق البصر: شق. وبرق بفتح الراء، من البريق إذا شخص، يعني إذا فتح عينيه عند الموت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328–329",
+    "text": "شق، وبرق بفتح الراء من البريق: إذا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص118",
+    "text": "برق البرق: لمعان السحاب، قال تعالى: فيه ظلمات ورعد وبرق [البقرة/ 19].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-8-1",
+  "lafz": "وَخَسَفَ ٱلۡقَمَرُ",
+  "root": "خ-س-ف",
+  "locations": [
+   "75:8:1",
+   "75:8:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص277",
+    "text": "وكسف القمر واحد، ذهب ضوءه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499",
+    "text": "و \"كسف\" واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص212",
+    "text": "خسف القمر: وكسف: سواء، أي ذهب ضوءه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "وكشف سواء: أي ذهب ضوؤه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص282",
+    "text": "الخسوف للقمر، والكسوف للشمس، وقال بعضهم: الكسوف فيهما إذا زال بعض ضوئهما، والخسوف: إذا ذهب كله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-9-1",
+  "lafz": "وَجُمِعَ ٱلشَّمۡسُ وَٱلۡقَمَرُ",
+  "root": "ج-م-ع",
+  "locations": [
+   "75:9:1",
+   "75:9:2",
+   "75:9:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص277",
+    "text": "لتذكير القمر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص181",
+    "text": "جمع الشمس والقمر: جمع بينهما في ذهاب الضوء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "أي جمع بينهما في ذهاب الضوء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص201",
+    "text": "الجمع: ضم الشيء بتقريب بعضه من بعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-11-3",
+  "lafz": "وَزَرَ",
+  "root": "و-ز-ر",
+  "locations": [
+   "75:11:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص277",
+    "text": "لا جبل، قال ابن الذئبة.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "لعمرك ما للفتى من وزر... من الموت ينجيه والكبر",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص499–500",
+    "text": "أي لا ملجأ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص486",
+    "text": "وزر: ملجأ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "لا ملجأ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص867",
+    "text": "الوزر: الملجأ الذي يلتجأ إليه من الجبل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-13-1",
+  "lafz": "يُنَبَّؤُاْ ٱلۡإِنسَٰنُ يَوۡمَئِذِۭ بِمَا قَدَّمَ",
+  "root": "ن-ب-أ",
+  "locations": [
+   "75:13:1",
+   "75:13:2",
+   "75:13:3",
+   "75:13:4",
+   "75:13:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "من عمل الخير والشر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُنَبَّؤُاْ ٱلۡإِنسَٰنُ يَوۡمَئِذِۭ بِمَا قَدَّمَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص788",
+    "text": "[النبأ]: خبر ذو فائدة عظيمة يحصل به علم أو غلبة ظن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-13-6",
+  "lafz": "وَأَخَّرَ",
+  "root": "أ-خ-ر",
+  "locations": [
+   "75:13:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "من سنة عمل بها بعده.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص68",
+    "text": "آخر يقابل به الأول، وآخر يقابل به الواحد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-14-2",
+  "lafz": "ٱلۡإِنسَٰنُ",
+  "root": "أ-ن-س",
+  "locations": [
+   "75:14:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي شهيد عليها بعملها بعده ولو اعتذر. يريد: شهادة جوارحه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص94",
+    "text": "والجن، وهم بالإضافة إلى الله تعالى منفعلة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-14-5",
+  "lafz": "بَصِيرَةࣱ",
+  "root": "ب-ص-ر",
+  "locations": [
+   "75:14:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص127",
+    "text": "أي: تبصره فتشهد له، وعليه من جوارحه بصيرة تبصره فتشهد له وعليه يوم القيامة، كما قال تعالى: تشهد عليهم ألسنتهم وأيديهم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص127",
+    "text": "البصر يقال للجارحة الناظرة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-15-3",
+  "lafz": "مَعَاذِيرَهُۥ",
+  "root": "ع-ذ-ر",
+  "locations": [
+   "75:15:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص429",
+    "text": "معاذيره: ما اعتذر به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص555",
+    "text": "العذر: تحري الإنسان ما يمحو به ذنوبه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-17-3",
+  "lafz": "جَمۡعَهُۥ وَقُرۡءَانَهُۥ",
+  "root": "ج-م-ع",
+  "locations": [
+   "75:17:3",
+   "75:17:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي ضمه وجمعه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص201",
+    "text": "الجمع: ضم الشيء بتقريب بعضه من بعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-18-2",
+  "lafz": "قَرَأۡنَٰهُ",
+  "root": "ق-ر-أ",
+  "locations": [
+   "75:18:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي جمعناه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص668",
+    "text": "قرأت المرأة: رأت الدم، وأقرأت: صارت ذات قرء، وقرأت الجارية: استبرأتها بالقرء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-18-3",
+  "lafz": "فَٱتَّبِعۡ قُرۡءَانَهُۥ",
+  "root": "ت-ب-ع",
+  "locations": [
+   "75:18:3",
+   "75:18:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي جمعه. و \"القراءة\" و \"القرآن\" مصدران.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص162",
+    "text": "يقال: تبعه واتبعه: قفا أثره",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-22-3",
+  "lafz": "نَّاضِرَةٌ",
+  "root": "ن-ض-ر",
+  "locations": [
+   "75:22:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "يقال: نضر الله وجهك وقد نضر وجهك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي مشرقة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص188",
+    "text": "أي مسرورة حسنة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص810",
+    "text": "النضرة: الحسن كالنضارة، قال تعالى: نضرة النعيم [المطففين/ 24] أي: رونقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-23-3",
+  "lafz": "نَاظِرَةࣱ",
+  "root": "ن-ظ-ر",
+  "locations": [
+   "75:23:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص194",
+    "text": "أي مشاهدة تليق بجلالة من غير تكيف ولا تحييز، كما صرح بذلك في الأخبار الصريحة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص812",
+    "text": "النظر: تقليب البصر والبصيرة لإدراك الشيء ورؤيته",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-24-3",
+  "lafz": "بَاسِرَةࣱ",
+  "root": "ب-س-ر",
+  "locations": [
+   "75:24:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500",
+    "text": "أي عابسة مقطبة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص127",
+    "text": "باسرة: متكرهة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "متكرهة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص122",
+    "text": "البسر: الاستعجال بالشيء قبل أوانه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-25-5",
+  "lafz": "فَاقِرَةࣱ",
+  "root": "ف-ق-ر",
+  "locations": [
+   "75:25:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "الفاقرة الداهية وهو الوسم الذي يفقر على الأنف..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص366",
+    "text": "فاقرة: داهية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص243",
+    "text": "أي داهية عظيمة تكسر منها الفقار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "أي داهية، ويقال إنها من فقار الظهر كأنها تكسره، تقول: فقرت الرجل إذا كسرت فقاره، كما تقول: رأسته إذا ضربت رأسه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص641",
+    "text": "الفقر يستعمل على أربعة أوجه: الأول: وجود الحاجة الضرورية",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-26-4",
+  "lafz": "ٱلتَّرَاقِيَ",
+  "root": "ت-ر-ق",
+  "locations": [
+   "75:26:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "صارت النفس من تراقيه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص500–501",
+    "text": "يعني: النفس؛ أي صارت النفس",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص261",
+    "text": "أي إذا بلغت النفس منتهى أمرها لدلالة الحال عليها كما قال حاتم: [من الطويل] 225 - أماوي ما يغني الثراء عن الفتى...",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "جمع ترقوة وهي العظم المشرف على الصدر- هما ترقوتان-: أي إذا بلغ الروح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص166",
+    "text": "قال تعالى: كلا إذا بلغت التراقي وقيل من راق [القيامة/ 26]، جمع ترقوة، وهي عظم وصل ما بين ثغرة النحر والعاتق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-27-1",
+  "lafz": "وَقِيلَ مَنۡۜ رَاقࣲ",
+  "root": "ق-و-ل",
+  "locations": [
+   "75:27:1",
+   "75:27:2",
+   "75:27:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501",
+    "text": "؟ أي هل أحد يرقي؟",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-28-3",
+  "lafz": "ٱلۡفِرَاقُ",
+  "root": "ف-ر-ق",
+  "locations": [
+   "75:28:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص633",
+    "text": "أي: غلب على قلبه أنه حين مفارقته الدنيا بالموت",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص632",
+    "text": "الفرق يقارب الفلق لكن الفلق يقال اعتبارا بالانشقاق، والفرق يقال اعتبارا بالانفصال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-29-1",
+  "lafz": "وَٱلۡتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ",
+  "root": "ل-ف-ف",
+  "locations": [
+   "75:29:1",
+   "75:29:2",
+   "75:29:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "مثل شمرت عن ساقها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501",
+    "text": "أتاه أول شدة أمر الآخرة، وأشد آخر أمر الدنيا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص112",
+    "text": "التفت الساق بالساق: [أي اتصل] آخر الدنيا [بأول] شدة الآخرة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "أي آخر شدة الدنيا بأول شدة الآخرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص743",
+    "text": "قال تعالى: فإذا جاء وعد الآخرة جئنا بكم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-31-2",
+  "lafz": "صَدَّقَ وَلَا صَلَّىٰ",
+  "root": "ص-د-ق",
+  "locations": [
+   "75:31:2",
+   "75:31:3",
+   "75:31:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "لم يصدق فى الدنيا ولم يصل، «لا» هاهنا فى موضع «لم»",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وأى خيس لا أفأنا نهابه... وأسيافنا يقطرن من كبشه دما",
+      "n": "طرفة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501",
+    "text": "أي لم يصدق ولم يصل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص478",
+    "text": "الصدق والكذب أصلهما في القول",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-33-5",
+  "lafz": "يَتَمَطَّىٰٓ",
+  "root": "م-ط-و",
+  "locations": [
+   "75:33:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "جاء يمشى المطيطا وهو أن يلقى بيديه ويتكفأ..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501",
+    "text": "يتبختر. وأصله \"يتمطط\"؛ فقلبت الطاء فيه ياء. كما يقال: يتظنى؛ وأصله: يتظنن. ومنه \"المشية المطيطاء\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص97",
+    "text": "أي يتبختر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص329",
+    "text": "يتبختر، يقال جاء يمشي المطيطاء وهي مشية تبختر وهي أن يلقي بيده ويتكفأ، وكان الأصل: يتمطط فقلبت إحدى الطاءين ياء، كما قيل: يتظنى فيما أصله يتظنن. وقيل: يتمطى: يتبختر ويمد مطاه في مشيته. ويقال: يلوي مطاه تبخترا. والمطا: الظهر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-34-1",
+  "lafz": "أَوۡلَىٰ لَكَ فَأَوۡلَىٰ",
+  "root": "و-ل-ي",
+  "locations": [
+   "75:34:1",
+   "75:34:2",
+   "75:34:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "تهدد ووعيد، أي قد وليك شر فاحذره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-35-2",
+  "lafz": "أَوۡلَىٰ لَكَ فَأَوۡلَىٰٓ",
+  "root": "و-ل-ي",
+  "locations": [
+   "75:35:2",
+   "75:35:3",
+   "75:35:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278",
+    "text": "توعد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501",
+    "text": "تهدد ووعيد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "75-36-5",
+  "lafz": "سُدًى",
+  "root": "س-د-ي",
+  "locations": [
+   "75:36:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص278–279",
+    "text": "لا ينهى ولا يؤمر، يقال: أسديت حاجتى تركتها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص501–502",
+    "text": "أي يهمل: فلا يؤمر، ولا ينهى، ولا يعاقب. يقال: أسديت الشيء؛ إذا أهملته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص185",
+    "text": "أي مهملا غير مأمور ولا منهي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص330",
+    "text": "مهملا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

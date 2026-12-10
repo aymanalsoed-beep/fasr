@@ -1,0 +1,384 @@
+[
+ {
+  "id": "91-1-2",
+  "lafz": "وَضُحَىٰهَا",
+  "root": "ض-ح-و",
+  "locations": [
+   "91:1:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص529",
+    "text": "نهارها كله.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص371",
+    "text": "أي ضوءها ونورها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-2-1",
+  "lafz": "وَٱلۡقَمَرِ إِذَا تَلَىٰهَا",
+  "root": "ق-م-ر",
+  "locations": [
+   "91:2:1",
+   "91:2:2",
+   "91:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص529",
+    "text": "أي تبع الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص684",
+    "text": "القمر: قمر السماء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-3-3",
+  "lafz": "جَلَّىٰهَا",
+  "root": "ج-ل-و",
+  "locations": [
+   "91:3:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص529",
+    "text": "يعني: جلى الظلمة، أو الدنيا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص335",
+    "text": "أي جلى الشمس لأنها تبين إذا انبسط النهار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-6-3",
+  "lafz": "طَحَىٰهَا",
+  "root": "ط-ح-و",
+  "locations": [
+   "91:6:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص529",
+    "text": "أي بسطها. يقال: حي طاح؛ أي كثير متسع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص320",
+    "text": "طحاها: أي بسطها فوسعها. طغواها: طغيانها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص396",
+    "text": "أي بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "بسطها ووسعها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-8-1",
+  "lafz": "فَأَلۡهَمَهَا فُجُورَهَا وَتَقۡوَىٰهَا",
+  "root": "ل-ه-م",
+  "locations": [
+   "91:8:1",
+   "91:8:2",
+   "91:8:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص529–530",
+    "text": "أي عرفها في الفطرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص748",
+    "text": "الإلهام: إلقاء الشيء في الروع، ويختص ذلك بما كان من جهة الله تعالى، وجهة الملإ الأعلى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-9-2",
+  "lafz": "أَفۡلَحَ",
+  "root": "ف-ل-ح",
+  "locations": [
+   "91:9:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص530",
+    "text": "أي من زكى نفسه بعمل [البر]، واصطناع المعروف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "أي ظفر من طهر نفسه بالعمل الصالح، وفات الظفر من أخملها بالكفر والمعاصي. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص644",
+    "text": "الفلح: الشق، وقيل: الحديد بالحديد يفلح، أي: يشق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-10-4",
+  "lafz": "دَسَّىٰهَا",
+  "root": "د-س-و",
+  "locations": [
+   "91:10:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص530",
+    "text": "أي دس نفسه- أي أخفاها- بالفجور والمعصية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص212",
+    "text": "خاب من دساها: خاب: فاته الظفر، ودساها: أخملها بالكفر والمعاصي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص222",
+    "text": "دساها: [أي] دسى نفسه، أي أخفاها بالفجور والمعصية. والأصل دسسها، فقلبت إحدى السينين ياء، كما قالوا: تظنيت [والأصل تظننت]، وتقضى البازي والأصل تقضض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-11-3",
+  "lafz": "بِطَغۡوَىٰهَآ",
+  "root": "ط-غ-ي",
+  "locations": [
+   "91:11:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص530",
+    "text": "أي كذبت الرسول إليها بطغيانها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "أي بطغيانها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-12-2",
+  "lafz": "ٱنۢبَعَثَ أَشۡقَىٰهَا",
+  "root": "ب-ع-ث",
+  "locations": [
+   "91:12:2",
+   "91:12:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص530",
+    "text": "أي الشقي منها، [أي نهض] لعقر الناقة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص116",
+    "text": "انبعث أشقاها: انفعل من البعث. والانبعاث هو الإسراع في الطاعة للباعث. وأشقاها هو قدار بن سالف عاقر الناقة من ثمود.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "انفعل من البعث. والانبعاث: الإسراع في الطاعة للباعث.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345",
+    "text": "هو قدار بن سالف عاقر الناقة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص132",
+    "text": "أصل البعث: إثارة الشيء وتوجيهه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-13-7",
+  "lafz": "وَسُقۡيَٰهَا",
+  "root": "س-ق-ي",
+  "locations": [
+   "91:13:7"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص530–531",
+    "text": "؛ أي احذروا ناقة الله وشربها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَقَالَ لَهُمۡ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقۡيَٰهَا»."
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص279",
+    "text": "سقياها: شربها [وهو حظها من الشرب].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-14-3",
+  "lafz": "فَدَمۡدَمَ عَلَيۡهِمۡ رَبُّهُم",
+  "root": "د-م-د-م",
+  "locations": [
+   "91:14:3",
+   "91:14:4",
+   "91:14:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص222",
+    "text": "دمدم عليهم ربهم: أرجف بهم الأرض، أي حركها، فسواها عليهم، ويقال: فسواها أي فسوى الأمة بإنزال العذاب بصغيرها وكبيرها، بمعنى سوى بينهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص345–346",
+    "text": "أرجف بهم الأرض، أي حركها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "91-14-7",
+  "lafz": "فَسَوَّىٰهَا",
+  "root": "س-و-ي",
+  "locations": [
+   "91:14:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص346",
+    "text": "فسواها عليهم. ويقال: فسوى الأمة بإنزال العذاب بصغيرها وكبيرها بمعنى: سوى بينهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

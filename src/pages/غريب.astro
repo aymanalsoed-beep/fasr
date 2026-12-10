@@ -7,22 +7,18 @@ for (const g of gharib) {
   bySurah.set(s, [...(bySurah.get(s) ?? []), g]);
 }
 const sorted = [...bySurah].sort((a, b) => a[0] - b[0]);
+const total = gharib.length;
 ---
 <Base title="الغريب" section="gharib">
   <h1>غريب القرآن</h1>
   <p class="read">الكلمة غريبة في فسر إذا فسّرها كتاب واحد على الأقل من سبعة من أمهات كتب الغريب. والنقاط درجة غرابتها: عدد الكتب التي فسّرتها.</p>
-  <p class="notice">المُدخل الآن عيّنة أولى (سورتا الفيل وقريش)، وتُضاف بقية سور الجزء تباعًا.</p>
-  {sorted.map(([s, list]) => (
-    <section class="card">
-      <h2 style="margin:0 0 var(--space-3)"><a href={url.surah(s)} style="color:inherit;text-decoration:none">سورة {surahByNum.get(s)?.name}</a></h2>
-      <div class="grid" style="--min:170px">
-        {list.map((g) => (
-          <a class="tile" href={url.word(g.locations[0])}>
-            <div class="q">{g.lafz}</div>
-            <div class="meta">{g.implicit && 'ضمنًا · '}<span class="deg">{Array.from({ length: 7 }, (_, i) => <i class={i < g.degree ? 'on' : ''}></i>)}</span> {ar(g.degree)} من ٧</div>
-          </a>
-        ))}
-      </div>
-    </section>
-  ))}
+  <p class="notice">في الموقع الآن {ar(total)} لفظًا غريبًا في سور القرآن كلها. سور جزء عمّ من الزلزلة إلى الناس مُدخلة يدويًا ومطابقة نقولها بالمطبوع، وبقية السور مسودة آلية جُمعت من النسخ الرقمية لكتب أبي عبيدة وابن قتيبة والسجستاني والراغب والسمين وابن الهائم بأرقام صفحات المطبوع.</p>
+  <div class="grid" style="--min:170px">
+    {sorted.map(([s, list]) => (
+      <a class="tile" href={url.page(`غريب/${s}`)}>
+        <div class="q">سورة {surahByNum.get(s)?.name}</div>
+        <div class="meta">{ar(list.length)} لفظًا · أشدّها غرابة {ar(Math.max(...list.map((g) => g.degree)))} من ٧</div>
+      </a>
+    ))}
+  </div>
 </Base>

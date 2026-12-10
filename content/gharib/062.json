@@ -1,0 +1,361 @@
+[
+ {
+  "id": "62-2-5",
+  "lafz": "ٱلۡأُمِّيِّـۧنَ",
+  "root": "أ-م-م",
+  "locations": [
+   "62:2:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "الذين لا يكتبون",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-2-11",
+  "lafz": "وَيُزَكِّيهِمۡ",
+  "root": "ز-ك-و",
+  "locations": [
+   "62:2:11"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "يطهرهم..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-5-1",
+  "lafz": "مَثَلُ",
+  "root": "م-ث-ل",
+  "locations": [
+   "62:5:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص759",
+    "text": "أي: هم في جهلهم بمضمون حقائق التوراة كالحمار في جهله بما على ظهره من الأسفار",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص758",
+    "text": "أصل المثول: الانتصاب، والممثل: المصور على مثال غيره، يقال: مثل الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-5-3",
+  "lafz": "حُمِّلُواْ",
+  "root": "ح-م-ل",
+  "locations": [
+   "62:5:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص257",
+    "text": "أي: كلفوا أن يتحملوها، أي: يقوموا بحقها، فلم يحملوها، ويقال: حملته كذا فتحمله، وحملت عليه كذا فتحمله، واحتمله وحمله",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص454",
+    "text": "أي كلفوا حملها، أي القيام بحقها فلم يحملوها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص256",
+    "text": "أسفارا [الجمعة/ 5]، وقال تعالى: كأنهم حمر مستنفرة [المدثر/ 50]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-5-11",
+  "lafz": "أَسۡفَارَۢاۚ",
+  "root": "س-ف-ر",
+  "locations": [
+   "62:5:11"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "واحدها سفر وهو الكتاب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص465",
+    "text": "أي كتبا. واحدها: \"سفر\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص83",
+    "text": "أسفارا: كتبا واحدها سفر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص317",
+    "text": "كتبا، واحدها: سفر [زه] بلغة كنانة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص412",
+    "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-6-13",
+  "lafz": "فَتَمَنَّوُاْ ٱلۡمَوۡتَ إِن كُنتُمۡ صَٰدِقِينَ",
+  "root": "م-ن-ي",
+  "locations": [
+   "62:6:13",
+   "62:6:14",
+   "62:6:15",
+   "62:6:16",
+   "62:6:17"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص465",
+    "text": "أي ادعوا على أنفسكم به.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَتَمَنَّوُاْ ٱلۡمَوۡتَ إِن كُنتُمۡ صَٰدِقِينَ»."
+   }
+  ]
+ },
+ {
+  "id": "62-9-10",
+  "lafz": "فَٱسۡعَوۡاْ إِلَىٰ ذِكۡرِ",
+  "root": "س-ع-ي",
+  "locations": [
+   "62:9:10",
+   "62:9:11",
+   "62:9:12"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "أجيبوا وليس من العدو..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص465–466",
+    "text": "بادروا بالنية والجد. ولم يرد العدو، ولا الإسراع في المشي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص112",
+    "text": "اسعوا إلى ذكر الله: بادروا [إليه] بالنية والجد، ولم يرد العدو والإسراع في المشي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص317",
+    "text": "بادروا بالنية والجد، ولم يرد العدو والإسراع في المشي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-10-2",
+  "lafz": "قُضِيَتِ ٱلصَّلَوٰةُ",
+  "root": "ق-ض-ي",
+  "locations": [
+   "62:10:2",
+   "62:10:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص466",
+    "text": "أي فرغ منها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-11-2",
+  "lafz": "رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا",
+  "root": "ر-أ-ي",
+  "locations": [
+   "62:11:2",
+   "62:11:3",
+   "62:11:4",
+   "62:11:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "مجازها: إذا رأوا تجارة انفضوا إليها أو لهوا",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا».",
+    "shahid": [
+     {
+      "v": "من كان يسعى فى تفرق فالج... فلبونه جربت معا وأغدت",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص466",
+    "text": "يقال: \"قدم دحية الكلبي -رضي الله عنه- بتجارة له من الشام، فضرب بالطبل: ليؤذن الناس بقدومه\".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-11-6",
+  "lafz": "ٱنفَضُّوٓاْ",
+  "root": "ف-ض-ض",
+  "locations": [
+   "62:11:6"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص258",
+    "text": "مجازها: إذا رأوا تجارة انفضوا إليها أو لهوا",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَإِذَا رَأَوۡاْ تِجَٰرَةً أَوۡ لَهۡوًا ٱنفَضُّوٓاْ إِلَيۡهَا».",
+    "shahid": [
+     {
+      "v": "من كان يسعى فى تفرق فالج... فلبونه جربت معا وأغدت",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص466",
+    "text": "أي تفرقوا عنك إليها. وقال (إليها)، ولو قال: \"إليهما\" أو \"إليه\" لكان جائزا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص235",
+    "text": "أي ذهبوا ومضوا وتفرقوا عنك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص317",
+    "text": "ذهبوا، بلغة الخزرج.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "62-11-8",
+  "lafz": "وَتَرَكُوكَ قَآئِمࣰاۚ",
+  "root": "ت-ر-ك",
+  "locations": [
+   "62:11:8",
+   "62:11:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص466",
+    "text": "تخطب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص166",
+    "text": "ترك الشيء: رفضه قصدا واختيارا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

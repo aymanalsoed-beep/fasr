@@ -1,0 +1,735 @@
+[
+ {
+  "id": "83-1-2",
+  "lafz": "لِّلۡمُطَفِّفِينَ",
+  "root": "ط-ف-ف",
+  "locations": [
+   "83:1:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289",
+    "text": "المطفف الذي لا يوفى على الناس من الناس..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "الذي لا يوفي الكيل. يقال: إناء طفان؛ إذا لم يك مملوءا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص453",
+    "text": "مطففين: الذين لا يوفون الكيل والوزن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "الذين لا يوفون الكيل والوزن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-3-2",
+  "lafz": "كَالُوهُمۡ",
+  "root": "ك-ي-ل",
+  "locations": [
+   "83:3:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289",
+    "text": "إذا كالوا لهم أو وزنوا لهم",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "أي كالوا لهم، [أ] و وزنوا لهم. يقال: كلتك ووزنتك؛ بمعنى: كلت لك، ووزنت لك. وكذلك: عددتك وعددت لك.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص393",
+    "text": "كالوهم: أي كالوا لهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "أي كالوا لهم ووزنوا لهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص730",
+    "text": "الكيل: كيل الطعام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-3-5",
+  "lafz": "يُخۡسِرُونَ",
+  "root": "خ-س-ر",
+  "locations": [
+   "83:3:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "ينقصون.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338",
+    "text": "أي ينقصون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص281",
+    "text": "الخسر والخسران: انتقاص رأس المال",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-7-6",
+  "lafz": "سِجِّينࣲ",
+  "root": "س-ج-ن",
+  "locations": [
+   "83:7:6"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "فعيل؛ من \"سجنت\".",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص338–339",
+    "text": "حبس، فعيل من السجن. ويقال: سجين: صخرة تحت الأرض السابعة. يعني أن أعمالهم لا تصعد إلى السماء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص398",
+    "text": "السجن: الحبس في السجن، وقرئ رب السجن أحب إلي [يوسف/ 33]، بفتح السين وكسرها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-9-2",
+  "lafz": "مَّرۡقُومࣱ",
+  "root": "ر-ق-م",
+  "locations": [
+   "83:9:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289",
+    "text": "مكتوب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص429",
+    "text": "مرقوم: مكتوب. مبثوثة: متفرقة في مجالسهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص362",
+    "text": "الرقم: الخط الغليظ، وقيل: هو تعجيم الكتاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-14-3",
+  "lafz": "رَانَ",
+  "root": "ر-ي-ن",
+  "locations": [
+   "83:14:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289",
+    "text": "غلب على قلبه والخمر ترين على عقل السكران والموت يرين على الميت",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "ثم لما رآه رانت به الخم... ر وألا ترينه بأنقاء",
+      "n": "أبو زبيد"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "أي غلب. يقال: رانت الخمر على عقله، أي غلبت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص373",
+    "text": "أي: صار ذلك كصدإ على جلاء قلوبهم، فعمي عليهم معرفة الخير من الشر، قال الشاعر: | 206- قد ران النعاس بهم وقد رين على قلبه",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "أي غلب على قلوبهم كسب الذنوب كما ترين الخمر على عقل السكران. ويقال: ران عليه النعاس، وران به: إذا غلب عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص373",
+    "text": "الرين: صدأ يعلو الشيء الجلي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-15-6",
+  "lafz": "لَّمَحۡجُوبُونَ",
+  "root": "ح-ج-ب",
+  "locations": [
+   "83:15:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص374",
+    "text": "أي عن النظر إليه، وبه استدل على جواز النظر إليه في الآخرة لأهل الجنة كما هو مذهب أهل السنة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص219",
+    "text": "الحجب والحجاب: المنع من الوصول",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-18-3",
+  "lafz": "كِتَٰبَ ٱلۡأَبۡرَارِ",
+  "root": "ك-ت-ب",
+  "locations": [
+   "83:18:3",
+   "83:18:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص155",
+    "text": "تباب: خسران.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص699",
+    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-18-6",
+  "lafz": "عِلِّيِّينَ",
+  "root": "ع-ل-و",
+  "locations": [
+   "83:18:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "أي في السماء السابعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-20-2",
+  "lafz": "مَّرۡقُومࣱ",
+  "root": "ر-ق-م",
+  "locations": [
+   "83:20:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "مكتوب. و\"الرقم\": الكتاب",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "عرفت الديار كرقم الدوا... ة يذبرها الكاتب الحميري",
+      "n": "أبو ذؤيب"
+     }
+    ]
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "أي مكتوب [زه] أو مختوم، بلغة حمير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص362",
+    "text": "الرقم: الخط الغليظ، وقيل: هو تعجيم الكتاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-24-4",
+  "lafz": "نَضۡرَةَ",
+  "root": "ن-ض-ر",
+  "locations": [
+   "83:24:4"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289",
+    "text": "مصدر «ناضرة»..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص470",
+    "text": "نضرة النعيم: بريق النعيم ونداه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص810–811",
+    "text": "أي: رونقه",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص188",
+    "text": "أي حسنه ورونقه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "بريق النعيم ونداه، ومنه وجوه يومئذ ناضرة: أي مشرقة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص810",
+    "text": "النضرة: الحسن كالنضارة، قال تعالى: نضرة النعيم [المطففين/ 24] أي: رونقه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-25-3",
+  "lafz": "رَّحِيقࣲ",
+  "root": "ر-ح-ق",
+  "locations": [
+   "83:25:3"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص289–290",
+    "text": "الرحيق الذي ليس فيه غش، رحيق معرق من مسك أو خمر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص290",
+    "text": "له ختام. عاقبة ريح.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَّخۡتُومٍ»."
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص519",
+    "text": "الشراب الذي لا غش فيه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص243",
+    "text": "رحيق مختوم: الرحيق: الخالص من الشراب، ويقال: العتيق من الشراب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص243",
+    "text": "ومختوم: له ختام أي عاقبة ريح، كما قال عز وجل: {ختامه مسك}.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَّخۡتُومٍ»."
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص346–347",
+    "text": "أي: خمر",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "الرحيق: الخالص من الشراب. ويقال: العتيق من الشراب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "له ختام، أي عاقبة ريح كما قال عز وجل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَّخۡتُومٍ»."
+   }
+  ]
+ },
+ {
+  "id": "83-26-1",
+  "lafz": "خِتَٰمُهُۥ",
+  "root": "خ-ت-م",
+  "locations": [
+   "83:26:1"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص290",
+    "text": "عاقبته..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص520",
+    "text": "أي آخر طعمه وعاقبته إذا شرب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص216",
+    "text": "ختامه مسك: أي آخر طعمه وعاقبته إذا شرب، أي يوجد في آخره طعم المسك ورائحته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص489",
+    "text": "أي يوجد في آخره طعم المسك ورائحته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص92",
+    "text": "أي منقطعه رائحة المسك لأنه يمسك قوة النفس.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِسۡكࣱۚ»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "أي آخر طعمه وعاقبته إذا شرب أن يوجد في آخره طعم المسك ورائحته، يقال للعطار إذا اشتري منه الطيب: اجعل خاتمه مسكا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص274",
+    "text": "الختم والطبع يقال على وجهين: مصدر ختمت وطبعت، وهو تأثير الشيء كنقش الخاتم والطابع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-27-3",
+  "lafz": "تَسۡنِيمٍ",
+  "root": "س-ن-م",
+  "locations": [
+   "83:27:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص290",
+    "text": "معرفة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص520",
+    "text": "يقال: أرفع شراب في الجنة.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "كأن بريقتها - للمزا... ج من ثلج تسنيم شيبت - عقارا",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص159",
+    "text": "تسنيم: يقال هو أرفع شراب أهل الجنة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339",
+    "text": "يقال: هو أرفع شراب أهل الجنة. وي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-28-1",
+  "lafz": "عَيۡنࣰا",
+  "root": "ع-ي-ن",
+  "locations": [
+   "83:28:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص290",
+    "text": "فجاءت نكرة فنصبتها صفة لها..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص598",
+    "text": "العين الجارحة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-31-6",
+  "lafz": "فَكِهِينَ",
+  "root": "ف-ك-ه",
+  "locations": [
+   "83:31:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص247",
+    "text": "أي فرحين مسرورين فأبدلهم الله بذلك حزنا كثيرا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص248",
+    "text": "أي معجبين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص643",
+    "text": "الفاكهة قيل: هي الثمار كلها، وقيل: بل هي الثمار ما عدا العنب والرمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "83-36-2",
+  "lafz": "ثُوِّبَ ٱلۡكُفَّارُ",
+  "root": "ث-و-ب",
+  "locations": [
+   "83:36:2",
+   "83:36:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص290–291",
+    "text": "هل جوزى...",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص520–521",
+    "text": "؟ أي هل جزوا بما كانوا يعملون؟!.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص171",
+    "text": "ثوب الكفار: جوزي الكفار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص339–340",
+    "text": "أي جوزوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص179",
+    "text": "أصل الثوب: رجوع الشيء إلى حالته الأولى التي كان عليها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

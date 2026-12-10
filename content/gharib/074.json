@@ -1,0 +1,1211 @@
+[
+ {
+  "id": "74-1-2",
+  "lafz": "ٱلۡمُدَّثِّرُ",
+  "root": "د-ث-ر",
+  "locations": [
+   "74:1:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "مجازها: المتدثر النائم الذي يتدثر ثوبه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص495",
+    "text": "المتدثر ثيابه إذا نام. فأدغم التاء في الدال.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص452",
+    "text": "مدثر: متدثر بثيابه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "أي المتدثر بثيابه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-4-1",
+  "lafz": "وَثِيَابَكَ فَطَهِّرۡ",
+  "root": "ث-و-ب",
+  "locations": [
+   "74:4:1",
+   "74:4:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص495",
+    "text": "أي طهر نفسك من الذنوب. فكنى عنه بثيابه: [لأنها تشتمل عليه].",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "إني - بحمد الله - لا ثوب غادر... لبست, ولا من خزية أتقنع\"",
+      "n": "غير منسوب"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص171",
+    "text": "ثيابك فطهر: فيه خمسة أقوال: قال الفراء: معناه وعملك فأصلح / وقال غيره: معناه وقلبك فطهر، فكني بالثياب عن القلب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "فيه أقوال: قال الفراء: وعملك فأصلح. وقيل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص179",
+    "text": "أصل الثوب: رجوع الشيء إلى حالته الأولى التي كان عليها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-5-1",
+  "lafz": "وَٱلرُّجۡزَ فَٱهۡجُرۡ",
+  "root": "ر-ج-ز",
+  "locations": [
+   "74:5:1",
+   "74:5:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص495–496",
+    "text": "يعني: الأوثان. وأصل \"الرجز\" العذاب. فسميت الأوثان رجزا: لأنها تؤدي إلى العذاب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "الرجز، بكسر الراء وضمها ومعناهما واحد وتفسيره: الأوثان. وسميت الأوثان رجزا لأنها سبب الرجز الذي هو العذاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص341",
+    "text": "أصل الرجز: الاضطراب، ومنه قيل: رجز البعير رجزا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-6-2",
+  "lafz": "تَمۡنُن تَسۡتَكۡثِرُ",
+  "root": "م-ن-ن",
+  "locations": [
+   "74:6:2",
+   "74:6:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "رفع يقول: لا تمنن مستكثرا صفة، ليس له هاهنا نهى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "يقول: لا تعط في الدنيا شيئا، لتصيب أكثر منه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص777",
+    "text": "المن: ما يوزن به، يقال: من",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-8-2",
+  "lafz": "نُقِرَ فِي ٱلنَّاقُورِ",
+  "root": "ن-ق-ر",
+  "locations": [
+   "74:8:2",
+   "74:8:3",
+   "74:8:4"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي نفخ في الصور أول نفخة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص476",
+    "text": "نقر في الناقور: نفخ في الصور.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص213",
+    "text": "أي نفخ في الصور، والناقور: الصور.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327",
+    "text": "نفخ في الصور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص821",
+    "text": "النقر: قرع الشيء المفضي إلى النقب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-9-4",
+  "lafz": "عَسِيرٌ",
+  "root": "ع-س-ر",
+  "locations": [
+   "74:9:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "مثل عصيب وعصبصب..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "العسر: نقيض اليسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-11-1",
+  "lafz": "ذَرۡنِي وَمَنۡ خَلَقۡتُ وَحِيدࣰا",
+  "root": "و-ذ-ر",
+  "locations": [
+   "74:11:1",
+   "74:11:2",
+   "74:11:3",
+   "74:11:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي فردا: لا مال له ولا بنين؛ ثم \" جعلت له مالا ممدودا \" دائما {وبنين شهودا} وهو الوليد بن المغيرة: كان له عشرة بنين لا يغيبون عنه في تجارة ولا عمل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-12-3",
+  "lafz": "مَالࣰا مَّمۡدُودࣰا",
+  "root": "م-و-ل",
+  "locations": [
+   "74:12:3",
+   "74:12:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "كثيرا..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-13-2",
+  "lafz": "شُهُودࣰا",
+  "root": "ش-ه-د",
+  "locations": [
+   "74:13:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص301",
+    "text": "أي حضورا، فيه تنبيه على المروءة واستقرار الخاطر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص465",
+    "text": "الشهود والشهادة: الحضور مع المشاهدة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-14-1",
+  "lafz": "وَمَهَّدتُّ لَهُۥ تَمۡهِيدࣰا",
+  "root": "م-ه-د",
+  "locations": [
+   "74:14:1",
+   "74:14:2",
+   "74:14:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص119",
+    "text": "أي وطأت له على سبيل المثال الاستدراج لا الإكرام",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص780",
+    "text": "المهد: ما يهيأ للصبي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-16-4",
+  "lafz": "لِأٓيَٰتِنَا عَنِيدࣰا",
+  "root": "أ-ي-ي",
+  "locations": [
+   "74:16:4",
+   "74:16:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "معاندا لآياتنا، كالبعير العنود",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "إذا نزلت فاجعلانى وسطا... إنى كبير لا أطيق العندا",
+      "n": "الحادي"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي معاندا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-17-2",
+  "lafz": "صَعُودًا",
+  "root": "ص-ع-د",
+  "locations": [
+   "74:17:2"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي سأغشيه مشقة من العذاب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص271",
+    "text": "والصعود: العقبة الشاقة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص484",
+    "text": "أي: عقبة شاقة، والصعيد يقال لوجه الأرض، قال: فتيمموا صعيدا طيبا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص336",
+    "text": "أي عقبة كؤودا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص327–328",
+    "text": "سأغشيه مشقة من العذاب صعودا أي عقبة شاقة [زه] ويقال: إنها نزلت في الوليد بن المغيرة وأنه يكلف أن يصعد جبلا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص483",
+    "text": "الصعود: الذهاب في المكان العالي",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-18-2",
+  "lafz": "فَكَّرَ وَقَدَّرَ",
+  "root": "ف-ك-ر",
+  "locations": [
+   "74:18:2",
+   "74:18:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "في كيد محمد - صلى الله عليه وسلم - وما جاء به، فقال: \"شاعر\" مرة، و \"ساحر\" مرة، و \"كاهن\" مرة؛ وأشباه ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص643",
+    "text": "الفكرة: قوة مطرقة للعلم إلى المعلوم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-19-1",
+  "lafz": "فَقُتِلَ",
+  "root": "ق-ت-ل",
+  "locations": [
+   "74:19:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي لعن. كذلك قيل في التفسير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-22-3",
+  "lafz": "وَبَسَرَ",
+  "root": "ب-س-ر",
+  "locations": [
+   "74:22:3"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "كره وجهه",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وقد رابنى منها صدود رأيته... وإعراضها عن حاجتى وبسورها",
+      "n": "توبة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496",
+    "text": "أي قطب وكره.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص340",
+    "text": "عبس وبسر: كلح وكره وجهه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص122",
+    "text": "أي: أظهر العبوس قبل أوانه وفي غير وقته، فإن قيل: فقوله: ووجوه يومئذ باسرة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "أي كلح وكره وجهه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص122",
+    "text": "البسر: الاستعجال بالشيء قبل أوانه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-29-1",
+  "lafz": "لَوَّاحَةࣱ لِّلۡبَشَرِ",
+  "root": "ل-و-ح",
+  "locations": [
+   "74:29:1",
+   "74:29:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "مغيرة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص496–497",
+    "text": "أي مغيرة لهم. يقال: لاحته الشمس؛ إذا غيرته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص404",
+    "text": "لواحة للبشر: مغيرة لهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "مغيرة لهم أو محرقة بلغة قريش، يقال: لاحته الشمس ولوحته بمعنى واحد، إذا غيرته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص750",
+    "text": "اللوح: واحد ألواح السفينة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-30-3",
+  "lafz": "عَشَرَ",
+  "root": "ع-ش-ر",
+  "locations": [
+   "74:30:3"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497",
+    "text": "روي: أن رجلا من المشركين - قال: أنا أكفيكم سبعة عشر، واكفوني اثنين: فأنزل الله: {وما جعلنا أصحاب النار إلا ملائكة} فمن يطيقهم؟.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص347",
+    "text": "[العشار]: الحوامل من الإبل، واحدها عشراء، وهي التي أتى عليها في الحمل عشرة أشهر، ثم لا يزال ذلك اسمها حتى تضع، وبعدها تضع. وهي من أنفس الإبل عندهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص567",
+    "text": "العشرة والعشر والعشرون والعشر معروفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-31-8",
+  "lafz": "جَعَلۡنَا عِدَّتَهُمۡ",
+  "root": "ج-ع-ل",
+  "locations": [
+   "74:31:8",
+   "74:31:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497",
+    "text": "في هذه القلة {إلا فتنة}؛ لأنهم قالوا: \"وما قدر تسعة عشر؟ فيطيقوا هذا الخلق كله! \".",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص196",
+    "text": "جعل: لفظ عام في الأفعال كلها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-31-14",
+  "lafz": "لِيَسۡتَيۡقِنَ ٱلَّذِينَ أُوتُواْ ٱلۡكِتَٰبَ",
+  "root": "ي-ق-ن",
+  "locations": [
+   "74:31:14",
+   "74:31:15",
+   "74:31:16",
+   "74:31:17"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497",
+    "text": "حين وافقت عدة خزنة أهل النار ما في كتابهم. هذا قول قتادة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص892",
+    "text": "اليقين من صفة العلم فوق المعرفة والدراية وأخواتها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-31-28",
+  "lafz": "وَلِيَقُولَ",
+  "root": "ق-و-ل",
+  "locations": [
+   "74:31:28"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص347",
+    "text": "فيقول: عطلها أهلها من الشغل بأنفسهم. [العهن] صوف مصبوغ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-31-49",
+  "lafz": "جُنُودَ",
+  "root": "ج-ن-د",
+  "locations": [
+   "74:31:49"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص347",
+    "text": "أي خلائقه التي إن أراد أن يهلك بها من شاء أهلكته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-33-1",
+  "lafz": "وَٱلَّيۡلِ",
+  "root": "ل-ي-ل",
+  "locations": [
+   "74:33:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص275",
+    "text": "إذ أدبر النهار فكان فى آخره، ي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497",
+    "text": ". أي جاء بعد النهار، كما تقول: خلفه. يقال: دبرني فلان وخلفني؛ إذا جاء بعدي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "أي دبر الليل النهار، إذا جاء خلفه، وأدبر: أي ولى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص751",
+    "text": "يقال: ليل وليلة، وجمعها: ليال وليائل وليلات، وقيل: ليل أليل، وليلة ليلاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-34-3",
+  "lafz": "أَسۡفَرَ",
+  "root": "س-ف-ر",
+  "locations": [
+   "74:34:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497",
+    "text": "أي أضاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص412",
+    "text": "أي: أشرق لونه، قال تعالى: وجوه يومئذ مسفرة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "أي أضاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص412",
+    "text": "السفر: كشف الغطاء، ويختص ذلك بالأعيان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-35-3",
+  "lafz": "ٱلۡكُبَرِ",
+  "root": "ك-ب-ر",
+  "locations": [
+   "74:35:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص497–498",
+    "text": "جمع \"كبرى\". مثل الأولى والأول، والصغرى والصغر. وهذا كما تقول: إنها لإحدى العظائم والعظم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص369",
+    "text": "أي إحدى العظائم، قيل: عنى بها النار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "جمع الكبرى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص696",
+    "text": "الكبير والصغير من الأسماء المتضايفة التي تقال عند اعتبار بعضها ببعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-38-4",
+  "lafz": "كَسَبَتۡ",
+  "root": "ك-س-ب",
+  "locations": [
+   "74:38:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص278",
+    "text": "سباتا: راحة لأبدانكم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص709",
+    "text": "الكسب: ما يتحراه الإنسان مما فيه اجتلاب نفع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-42-2",
+  "lafz": "سَلَكَكُمۡ",
+  "root": "س-ل-ك",
+  "locations": [
+   "74:42:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص498",
+    "text": "؟ أي ما أدخلكم النار؟",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص271",
+    "text": "سلككم في سقر: أي أدخلكم فيها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "أدخلكم فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص421",
+    "text": "السلوك: النفاذ في الطريق، يقال: سلكت الطريق",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-43-5",
+  "lafz": "ٱلۡمُصَلِّينَ",
+  "root": "ص-ل-و",
+  "locations": [
+   "74:43:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص351",
+    "text": "أي من الذين صلوا إخلاصا لا نفاقا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-48-2",
+  "lafz": "تَنفَعُهُمۡ",
+  "root": "ن-ف-ع",
+  "locations": [
+   "74:48:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص207",
+    "text": "أي لم تغن عنهم ولم تجد عليهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص819",
+    "text": "النفع: ما يستعان به في الوصول إلى الخيرات، وما يتوصل به إلى الخير فهو خير، فالنفع خير، وضده الضر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-48-3",
+  "lafz": "شَفَٰعَةُ ٱلشَّٰفِعِينَ",
+  "root": "ش-ف-ع",
+  "locations": [
+   "74:48:3",
+   "74:48:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص458",
+    "text": "أي: لا يشفع لهم، ولا يملك الذين يدعون من دونه الشفاعة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج2/ص278",
+    "text": "أي لا شفاعة فينتفع بها وقيل: توجد شفاعة غير نافعة لأنه لا تكون شفاعة معتبرة إلا بالشرطين اللذين ذكرهما تبارك وتعالى في قوله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص457",
+    "text": "الشفع: ضم الشيء إلى مثله، ويقال للمشفوع: شفع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-50-3",
+  "lafz": "مُّسۡتَنفِرَةࣱ",
+  "root": "ن-ف-ر",
+  "locations": [
+   "74:50:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص276",
+    "text": "مذعورة، مستنفرة نافرة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص498",
+    "text": "مذعورة؛ استنفرت فنفرت.",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "اربط حمارك, إنه مستنفر... في إثر أحمرة عمدن لغرب",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص453",
+    "text": "ومستنفرة: مذعورة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "نافرة، ومذعورة أيضا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص817",
+    "text": "النفر: الانزعاج عن الشيء وإلى الشيء، كالفزع إلى الشيء وعن الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-51-3",
+  "lafz": "قَسۡوَرَةِۭ",
+  "root": "ق-س-ر",
+  "locations": [
+   "74:51:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص276–277",
+    "text": "الأسد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص498",
+    "text": "قال أبو عبيدة: هو الأسد. وكأنه من \"القسر\" وهو: القهر. والأسد يقهر السباع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص379",
+    "text": "قسورة: أسد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص328",
+    "text": "أي أسد. ويقال: رماة. وقسورة «فعولة» من القسر وهو القهر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسر: الغلبة والقهر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-52-2",
+  "lafz": "يُرِيدُ كُلُّ ٱمۡرِيࣲٕ يُؤۡتَىٰ صُحُفࣰا مُّنَشَّرَةࣰ",
+  "root": "ر-و-د",
+  "locations": [
+   "74:52:2",
+   "74:52:3",
+   "74:52:4",
+   "74:52:7",
+   "74:52:8",
+   "74:52:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص498",
+    "text": "قالت كفار قريش: \"إن كان الرجل يذنب، فيكتب ذنبه في رقعة: - فما بالنا لا نرى ذلك؟! \".",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَلۡ يُرِيدُ كُلُّ ٱمۡرِيࣲٕ مِّنۡهُمۡ أَن يُؤۡتَىٰ صُحُفࣰا مُّنَشَّرَةࣰ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص371",
+    "text": "الرود: التردد في طلب الشيء برفق",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "74-54-3",
+  "lafz": "تَذۡكِرَةࣱ",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "74:54:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص498–499",
+    "text": "يعني: القرآن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]

@@ -1,0 +1,604 @@
+[
+ {
+  "id": "65-1-1",
+  "lafz": "يَٰٓأَيُّهَا ٱلنَّبِيُّ إِذَا طَلَّقۡتُمُ ٱلنِّسَآءَ",
+  "root": "أ-ي-ي",
+  "locations": [
+   "65:1:1",
+   "65:1:2",
+   "65:1:3",
+   "65:1:4",
+   "65:1:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470",
+    "text": "الخطاب للنبي صلى الله عليه وسلم والمراد هو والمؤمنون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَٰٓأَيُّهَا ٱلنَّبِيُّ إِذَا طَلَّقۡتُمُ ٱلنِّسَآءَ»."
+   }
+  ]
+ },
+ {
+  "id": "65-1-8",
+  "lafz": "وَأَحۡصُواْ ٱلۡعِدَّةَۖ",
+  "root": "ح-ص-ي",
+  "locations": [
+   "65:1:8",
+   "65:1:9"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470",
+    "text": "يريد: الحيض. ويقال: الأطهار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-1-14",
+  "lafz": "تُخۡرِجُوهُنَّ مِنۢ بُيُوتِهِنَّ",
+  "root": "خ-ر-ج",
+  "locations": [
+   "65:1:14",
+   "65:1:15",
+   "65:1:16"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470",
+    "text": "التي طلقن فيها؛ {ولا يخرجن} من قبل أنفسهن؛ {إلا أن يأتين بفاحشة مبينة} فتخرج ليقام عليها الحد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص278",
+    "text": "خرج خروجا: برز من مقره أو حاله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-1-35",
+  "lafz": "تَدۡرِي",
+  "root": "د-ر-ي",
+  "locations": [
+   "65:1:35"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470",
+    "text": "أي لعل الرجل يرغب فيها قبل انقضاء العدة، فيتزوجها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-2-2",
+  "lafz": "بَلَغۡنَ أَجَلَهُنَّ",
+  "root": "ب-ل-غ",
+  "locations": [
+   "65:2:2",
+   "65:2:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470",
+    "text": "أي منتهى العدة -: فإما أمسكتم عن الطلاق فكن أزواجا؛ أو فارقتم فراقا جميلا لا إضرار فيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص144",
+    "text": "البلوغ والبلاغ: الانتهاء إلى أقصى المقصد والمنتهى",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-2-11",
+  "lafz": "عَدۡلࣲ",
+  "root": "ع-د-ل",
+  "locations": [
+   "65:2:11"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص552",
+    "text": "أي: عدالة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص551",
+    "text": "العدالة والمعادلة: لفظ يقتضي معنى المساواة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-3-19",
+  "lafz": "لِكُلِّ شَيۡءࣲ قَدۡرࣰا",
+  "root": "ك-ل-ل",
+  "locations": [
+   "65:3:19",
+   "65:3:20",
+   "65:3:21"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص260",
+    "text": "منتهى..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-4-2",
+  "lafz": "يَئِسۡنَ",
+  "root": "ي-أ-س",
+  "locations": [
+   "65:4:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص260",
+    "text": "واحدها ذات..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص892",
+    "text": "اليأس: انتفاء الطمع، يقال: يئس واستيأس مثل: عجب واستعجب، وسخر واستسخر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-4-8",
+  "lafz": "ٱرۡتَبۡتُمۡ",
+  "root": "ر-ي-ب",
+  "locations": [
+   "65:4:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص470–471",
+    "text": "أي شككتم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص368",
+    "text": "يقال رابني كذا، وأرابني، فالريب: أن تتوهم بالشيء أمرا ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-4-16",
+  "lafz": "ٱلۡأَحۡمَالِ",
+  "root": "ح-م-ل",
+  "locations": [
+   "65:4:16"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص260",
+    "text": "واحدها ذات..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص256",
+    "text": "أسفارا [الجمعة/ 5]، وقال تعالى: كأنهم حمر مستنفرة [المدثر/ 50]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-6",
+  "lafz": "وُجۡدِكُمۡ",
+  "root": "و-ج-د",
+  "locations": [
+   "65:6:6"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص260",
+    "text": "من سعتكم، من الجدة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي بقدر سعتكم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص855",
+    "text": "أي: تمكنكم وقدر غناكم وقد يعبر عن الغنى بالوجدان والجدة، وقد حكي فيه الوجد والوجد والوجد، ويعبر عن الحزن والحب بالوجد، وعن الغضب بالموجدة، وعن الضالة بالوجود",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "سعتكم ومقدرتكم، من الجدة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص854",
+    "text": "وقول الفقهاء: الواجب: ما إذا لم يفعله يستحق العقاب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-8",
+  "lafz": "تُضَآرُّوهُنَّ",
+  "root": "ض-ر-ر",
+  "locations": [
+   "65:6:8"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "قد بيناه في سورة البقرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-25",
+  "lafz": "وَأۡتَمِرُواْ بَيۡنَكُم بِمَعۡرُوفࣲۖ",
+  "root": "أ-م-ر",
+  "locations": [
+   "65:6:25",
+   "65:6:26",
+   "65:6:27"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي هموا به، واعزموا عليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص112",
+    "text": "ائتمروا بينكم بمعروف: أي ليأمر بعضكم بعضا بالمعروف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "أي ليأمر بعضكم بعضا به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص88",
+    "text": "الأمر: الشأن، وجمعه أمور، ومصدر أمرته: إذا كلفته أن يفعل شيئا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-29",
+  "lafz": "تَعَاسَرۡتُمۡ",
+  "root": "ع-س-ر",
+  "locations": [
+   "65:6:29"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي تضايقتم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص157",
+    "text": "تعاسرتم: تضايقتم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "تضايقتم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "العسر: نقيض اليسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-7-7",
+  "lafz": "قُدِرَ",
+  "root": "ق-د-ر",
+  "locations": [
+   "65:7:7"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي ضيق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص659",
+    "text": "أي: ضيق عليه",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص280",
+    "text": "أي ضيق عليه، ومنه اشتق الأقدر أي القصير العنق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص657",
+    "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-8-3",
+  "lafz": "قَرۡيَةٍ",
+  "root": "ق-ر-ي",
+  "locations": [
+   "65:8:3"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي كم من قرية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-8-4",
+  "lafz": "عَتَتۡ عَنۡ أَمۡرِ رَبِّهَا",
+  "root": "ع-ت-و",
+  "locations": [
+   "65:8:4",
+   "65:8:5",
+   "65:8:6",
+   "65:8:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص318",
+    "text": "يعني عتا أهلها عن أمر ربهم، أي تكبروا وتجبروا، يقال لكل جبار: عات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص546",
+    "text": "العتو: النبو عن الطاعة، يقال: عتا يعتو عتوا وعتيا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-8-9",
+  "lafz": "فَحَاسَبۡنَٰهَا حِسَابࣰا",
+  "root": "ح-س-ب",
+  "locations": [
+   "65:8:9",
+   "65:8:10"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "samin_umda",
+    "loc": "ج1/ص401",
+    "text": "أي أوقفناها على جميع أعمالها فلا تنكر منه شيئا، كما يقف المحاسب على ما يحاسب عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-8-13",
+  "lafz": "عَذَابࣰا نُّكۡرࣰا",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "65:8:13",
+   "65:8:14"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471",
+    "text": "أي منكرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-9-4",
+  "lafz": "وَكَانَ عَٰقِبَةُ أَمۡرِهَا خُسۡرًا",
+  "root": "ك-و-ن",
+  "locations": [
+   "65:9:4",
+   "65:9:5",
+   "65:9:6",
+   "65:9:7"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص471–472",
+    "text": "أي هلكة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَكَانَ عَٰقِبَةُ أَمۡرِهَا خُسۡرًا»."
+   }
+  ]
+ }
+]

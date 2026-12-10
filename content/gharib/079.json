@@ -1,0 +1,882 @@
+[
+ {
+  "id": "79-1-1",
+  "lafz": "وَٱلنَّٰزِعَٰتِ",
+  "root": "ن-ز-ع",
+  "locations": [
+   "79:1:1"
+  ],
+  "degree": 5,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "النجوم تنزع تطلع ثم تغيب فيه وهى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "يقال: هي الملائكة تنزع النفوس إغراقا؛ كما يغرق النازع في القوس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص303",
+    "text": "{والنازعات غرقا}: الملائكة تنزع أرواح الكفار إغراقا كما يغرق النازع في القوس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص161",
+    "text": "أي الملائكة التي تنزع الأرواح عن الأشباح.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "الملائكة تنزع أرواح الكفار إغراقا كما يغرق النازع في القوس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص798",
+    "text": "نزع الشيء: جذبه من مقره كنزع القوس عن كبده، ويستعمل ذلك في الأعراض، ومنه: نزع العداوة والمحبة من القلب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-2-1",
+  "lafz": "وَٱلنَّٰشِطَٰتِ نَشۡطࣰا",
+  "root": "ن-ش-ط",
+  "locations": [
+   "79:2:1",
+   "79:2:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "كالحمار الناشط ينشط من بلد إلى بلد والهموم تنشط صاحبها",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "أمست همومى تنشط المناشطا... الشام بي طورا وطورا واسطا",
+      "n": "هميان بن قحافة"
+     }
+    ]
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "[هي]: الملائكة تقبض نفس المؤمن [وتنشطها] كما ينشط العقال، أي يربط.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص303",
+    "text": "{والناشطات نشطا}: الملائكة تنشط أرواح المؤمنين، أي تحل حلا رفيقا كما ينشط العقال من يد البعير، أي يحل حلا برفق.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "الملائكة تنشط أرواح المؤمنين، أي تحل حلا رفيقا كما ينشط العقال من يد البعير أي يحل حلا برفق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-3-1",
+  "lafz": "وَٱلسَّٰبِحَٰتِ سَبۡحࣰا",
+  "root": "س-ب-ح",
+  "locations": [
+   "79:3:1",
+   "79:3:2"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "هى أيضا النجوم «والشمس والقمر كل في فلك يسبحون» (21/ 33)..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "أي الملائكة؛ جعل نزولها كالسباحة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "الملائكة- عليهم السلام- جعل نزولها كالسباحة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-4-1",
+  "lafz": "فَٱلسَّٰبِقَٰتِ سَبۡقࣰا",
+  "root": "س-ب-ق",
+  "locations": [
+   "79:4:1",
+   "79:4:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "تسبق الشياطين بالوحي.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "الملائكة تسبق الشياطين بالوحي إلى الأنبياء- صلوات الله عليهم- إذ كانت الشياطين تسترق السمع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص395",
+    "text": "أصل السبق: التقدم في السير، نحو: فالسابقات سبقا [النازعات/ 4]، والاستباق: التسابق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-5-1",
+  "lafz": "فَٱلۡمُدَبِّرَٰتِ",
+  "root": "د-ب-ر",
+  "locations": [
+   "79:5:1"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "تنزل بالحلال والحرام.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص221",
+    "text": "[دبر]: [أي دبر] الليل والنهار، أي جاء خلفه و ((أدبر)): أي ولى. دحاها: أي بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص304",
+    "text": "{فالمدبرات أمرا}: الملائكة تنزل بالتدبير من عند الله جل وعز.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "الملائكة تنزل بالتدبير من عند الله عز وجل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص306",
+    "text": "دبر الشيء: خلاف القبل، وكني بهما عن",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-6-3",
+  "lafz": "ٱلرَّاجِفَةُ",
+  "root": "ر-ج-ف",
+  "locations": [
+   "79:6:3"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "أي القيامة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512",
+    "text": "الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص243",
+    "text": "راجفة: النفخة الأولى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص486",
+    "text": "واجفة: خافقة، أي شديدة الاضطراب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "النفخة الأولى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص344",
+    "text": "الرجف: الاضطراب الشديد، يقال: رجفت الأرض ورجف البحر، وبحر رجاف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-7-2",
+  "lafz": "ٱلرَّادِفَةُ",
+  "root": "ر-د-ف",
+  "locations": [
+   "79:7:2"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "كل شىء بعد شىء يردفه فهو الرادفة الصيحة الثانية..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص512–513",
+    "text": "أي تردفها أخرى. يقال ردفته وأردفته؛ إذا جئت بعده.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص243",
+    "text": "رادفة: النفخة الثانية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "النفخة الثانية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص349",
+    "text": "الردف: التابع، وردف المرأة: عجيزتها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-8-3",
+  "lafz": "وَاجِفَةٌ",
+  "root": "و-ج-ف",
+  "locations": [
+   "79:8:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي [تجف و] تخفق وتجب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص857",
+    "text": "أي: مضطربة كقولك: طائرة وخافقة، و",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "خافقة أي شديدة الاضطراب. أو خائفة، بلغة همدان، وإنما سمي الوجيف في السير لشدة هزه واضطرابه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص857",
+    "text": "الوجيف: سرعة السير، وأوجفت البعير: أسرعته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-10-5",
+  "lafz": "ٱلۡحَافِرَةِ",
+  "root": "ح-ف-ر",
+  "locations": [
+   "79:10:5"
+  ],
+  "degree": 4,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص284",
+    "text": "من حيث [جئنا]، كما قال: رجع فلان فى حافرته من حيث جاء وعلى حافرته من حيث جاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي إلى أول أمرنا. يقال: رجع فلان في حافرته، وعلى حافرته. أي رجع من حيث جاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص197",
+    "text": "الحافرة: الرجوع] إلى أول الأمر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334",
+    "text": "أي الرجوع إلى أول الأمر. يقال: رجع فلان في حافرته، إذا رجع من حيث جاء، والمعنى: أئنا نعود بعد الموت أحياء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-11-4",
+  "lafz": "نَّخِرَةࣰ",
+  "root": "ن-خ-ر",
+  "locations": [
+   "79:11:4"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "نرد أحياء ؟! كما",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "أحافرة على صلع وشيب... معاذ الله من سفه وعار?!",
+      "n": "الشاعر"
+     }
+    ]
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج4/ص153",
+    "text": "أي بالية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص334–335",
+    "text": "وناخرة: بالية. ويقال: نخرة: بالية. وناخرة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-12-4",
+  "lafz": "كَرَّةٌ خَاسِرَةࣱ",
+  "root": "ك-ر-ر",
+  "locations": [
+   "79:12:4",
+   "79:12:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي رجعة يخسر فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-14-3",
+  "lafz": "بِٱلسَّاهِرَةِ",
+  "root": "س-ه-ر",
+  "locations": [
+   "79:14:3"
+  ],
+  "degree": 3,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "الفلاة ووجه الأرض",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "وفيها لحم ساهرة وبحر... وما فاهوا به لهم مقيم",
+      "n": "أمية بن أبى الصلت"
+     }
+    ]
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص271",
+    "text": "ساهرة: وجه الأرض. وسميت ساهرة، لأن فيها سهرهم ونومهم. وأصلها مسهورة ومسهور فيها، فصرف من مفعولة إلى فاعلة، كما قيل {عيشة راضية} أي مرضية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "أي وجه الأرض. وسميت ساهرة لأن فيها سهرهم ونومهم. وأصلها مسهورة ومسهور فيها، فصرفت من «مفعولة» [72/ أ] إلى «فاعلة» كما قيل عيشة راضية أي مرضية. ويقال: الساهرة: أرض القيامة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص430",
+    "text": "الساهرة قيل: وجه الأرض، وقيل: هي أرض القيامة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-16-5",
+  "lafz": "ٱلۡمُقَدَّسِ",
+  "root": "ق-د-س",
+  "locations": [
+   "79:16:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "المبارك..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص660",
+    "text": "التقديس: التطهير الإلهي المذكور في قوله: ويطهركم تطهيرا [الأحزاب/ 33]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-16-6",
+  "lafz": "طُوًى",
+  "root": "ط-و-ي",
+  "locations": [
+   "79:16:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "وطوى مضمومة ومكسورة فمن لم ينون جعله اسما مؤنثا ومن نون جعله ثنى طوى جعله مرتين مصدر",
+    "voice": "own",
+    "verified": "auto",
+    "shahid": [
+     {
+      "v": "أعاذل إن اللوم فى غير كنهه... على طوى من غيك المتردد",
+      "n": "عدى بن زيد العبادى"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "79-25-1",
+  "lafz": "فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلۡأٓخِرَةِ وَٱلۡأُولَىٰٓ",
+  "root": "أ-خ-ذ",
+  "locations": [
+   "79:25:1",
+   "79:25:2",
+   "79:25:3",
+   "79:25:4",
+   "79:25:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "فإحداهما قوله: {أنا ربكم الأعلى [24] }؛ والأخرى قوله: {ما علمت لكم من إله غيري}.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلۡأٓخِرَةِ وَٱلۡأُولَىٰٓ»."
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "أغرقه في الدنيا وعذبه في الآخرة. وفي التفسير نكال الآخرة والأولى نكال قوله ما علمت لكم من إله غيري وقوله: أنا ربكم الأعلى [24] فنكل الله- عز وجل- به نكال هاتين الكلمتين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلۡأٓخِرَةِ وَٱلۡأُولَىٰٓ»."
+   }
+  ]
+ },
+ {
+  "id": "79-29-1",
+  "lafz": "وَأَغۡطَشَ",
+  "root": "غ-ط-ش",
+  "locations": [
+   "79:29:1"
+  ],
+  "degree": 6,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "أظلم وكل أغطش لا يبصر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي جعله مظلما.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص85",
+    "text": "أغطش ليلها: أظلم ليلها. أقبره: [أي] جعله ذا قبر يوارى فيه. وسائر الأشياء تلقى على وجه الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص608",
+    "text": "أي: جعله مظلما، وأصله من الأغطش، وهو الذي في عينه شبه عمش",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "samin_umda",
+    "loc": "ج3/ص166",
+    "text": "أي ظلمة وجعله شديد الظلمة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "أظلم [زه] بلغة أنمار وأشعر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-29-3",
+  "lafz": "وَأَخۡرَجَ ضُحَىٰهَا",
+  "root": "خ-ر-ج",
+  "locations": [
+   "79:29:3",
+   "79:29:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "ضوءها بالنهار..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص278",
+    "text": "خرج خروجا: برز من مقره أو حاله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-30-1",
+  "lafz": "وَٱلۡأَرۡضَ بَعۡدَ",
+  "root": "أ-ر-ض",
+  "locations": [
+   "79:30:1",
+   "79:30:2"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285",
+    "text": "بسطها، يقول: دحوت ودحيت..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص73",
+    "text": "الأرض: الجرم المقابل للسماء، وجمعه أرضون، ولا تجيء مجموعة في القرآن، ويعبر بها عن أسفل الشيء، كما يعبر بالسماء عن أعلاه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-30-4",
+  "lafz": "دَحَىٰهَآ",
+  "root": "د-ح-و",
+  "locations": [
+   "79:30:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "بسطها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-33-1",
+  "lafz": "مَتَٰعࣰا",
+  "root": "م-ت-ع",
+  "locations": [
+   "79:33:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي منفعة لكم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص757",
+    "text": "المتوع: الامتداد والارتفاع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-34-3",
+  "lafz": "ٱلطَّآمَّةُ ٱلۡكُبۡرَىٰ",
+  "root": "ط-م-م",
+  "locations": [
+   "79:34:3",
+   "79:34:4"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "sijistani_nuzha",
+    "loc": "ص320",
+    "text": "الطامة] الكبرى: يعني القيامة، والطامة: الداهية، لأنها تطم على كل شيء، أي تعلوه وتغطيه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_haim_tibyan",
+    "loc": "ص335",
+    "text": "يعني يوم القيامة. والطامة: الداهية لأنها تطم على كل شيء، أي تعلوه وتغطيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-42-5",
+  "lafz": "مُرۡسَىٰهَا",
+  "root": "ر-س-و",
+  "locations": [
+   "79:42:5"
+  ],
+  "degree": 2,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "abu_ubayda_majaz",
+    "loc": "ج2/ص285–286",
+    "text": "مرساها منتهاها، مرسى السفينة حيث تنتهى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513",
+    "text": "أي متى تأتي فتستقر؟ لأن الأشراط تتقدمها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "79-43-4",
+  "lafz": "ذِكۡرَىٰهَآ",
+  "root": "ذ-ك-ر",
+  "locations": [
+   "79:43:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "ibn_qutayba_gharib",
+    "loc": "ص513–514",
+    "text": "أي ليس علم ذلك عندك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص328",
+    "text": "الذكر: تارة يقال ويراد به هيئة للنفس بها يمكن للإنسان أن يحفظ ما يقتنيه من المعرفة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ }
+]
