@@ -152,7 +152,7 @@
    "31:14:7",
    "31:14:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -169,6 +169,13 @@
       "n": "زهير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص302",
+    "text": "ضعفا على ضعف .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -209,7 +216,7 @@
   "locations": [
    "31:14:9"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -217,6 +224,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص127",
     "text": "أي فطامه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص302",
+    "text": "فطامه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -329,7 +343,7 @@
   "locations": [
    "31:18:2"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -345,6 +359,13 @@
       "n": "عمرو بن حنى التغلبى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص302",
+    "text": "أي لا تعرض وجهك",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -498,7 +519,7 @@
   "locations": [
    "31:19:8"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -506,6 +527,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص127–128",
     "text": "أي أشد الأصوات.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص302",
+    "text": "أشدّها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -619,22 +647,14 @@
   ]
  },
  {
-  "id": "31-27-4",
-  "lafz": "ٱلۡأَرۡضِ شَجَرَةٍ أَقۡلَٰمࣱ وَٱلۡبَحۡرُ يَمُدُّهُۥ بَعۡدِهِۦ سَبۡعَةُ أَبۡحُرࣲ نَفِدَتۡ كَلِمَٰتُ",
-  "root": "أ-ر-ض",
+  "id": "31-27-8",
+  "lafz": "وَٱلۡبَحۡرُ يَمُدُّهُۥ",
+  "root": "ب-ح-ر",
   "locations": [
-   "31:27:4",
-   "31:27:6",
-   "31:27:7",
    "31:27:8",
-   "31:27:9",
-   "31:27:11",
-   "31:27:12",
-   "31:27:13",
-   "31:27:15",
-   "31:27:16"
+   "31:27:9"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -645,13 +665,20 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَلَوۡ أَنَّمَا فِي ٱلۡأَرۡضِ مِن شَجَرَةٍ أَقۡلَٰمࣱ وَٱلۡبَحۡرُ يَمُدُّهُۥ مِنۢ بَعۡدِهِۦ سَبۡعَةُ أَبۡحُرࣲ مَّا نَفِدَتۡ كَلِمَٰتُ ٱللَّهِۚ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص303",
+    "text": "يزيد فيه . ي",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص73",
-    "text": "الأرض: الجرم المقابل للسماء، وجمعه أرضون، ولا تجيء مجموعة في القرآن، ويعبر بها عن أسفل الشيء، كما يعبر بالسماء عن أعلاه.",
+    "loc": "ص108",
+    "text": "أصل البحر: كل مكان واسع جامع للماء الكثير",
     "voice": "own",
     "verified": "auto"
    }
@@ -752,7 +779,7 @@
   "locations": [
    "31:32:21"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -772,6 +799,13 @@
       "n": "عمرو بن معديكرب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص303",
+    "text": "غادر بعهده .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",

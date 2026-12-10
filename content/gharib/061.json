@@ -81,7 +81,7 @@
   "locations": [
    "61:4:11"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -89,6 +89,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص257",
     "text": "لا يغادر شىء منه شيئا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص380",
+    "text": "لا يغادر منه شيء شيئا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -165,10 +172,17 @@
   "locations": [
    "61:14:14"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص380",
+    "text": "أي في اللّه .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص464",

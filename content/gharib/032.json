@@ -83,7 +83,7 @@
   "locations": [
    "32:5:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -91,6 +91,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص130",
     "text": "مجازه: ينزل وهو من المعارج أي الدرج..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص304",
+    "text": "يصعد وينزل والمعارج الدرج .",
     "voice": "own",
     "verified": "auto"
    },
@@ -528,7 +535,7 @@
    "32:16:1",
    "32:16:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -552,6 +559,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص304",
+    "text": "ترتفع .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -617,7 +631,7 @@
   "locations": [
    "32:26:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -625,6 +639,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص133",
     "text": "الواو مفتوحة لأنها واو الموالاة وليست بواو «أو» فتكون ساكنة ولا الألف التي قبلها خرجت مخرج ألف الاستفهام وهى فى موضع التقرير ومجاز «يهد لهم» يبين لهم وهو من الهدى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص304",
+    "text": "يتبين لهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -638,14 +659,13 @@
   ]
  },
  {
-  "id": "32-27-7",
-  "lafz": "ٱلۡأَرۡضِ ٱلۡجُرُزِ",
-  "root": "أ-ر-ض",
+  "id": "32-27-8",
+  "lafz": "ٱلۡجُرُزِ",
+  "root": "ج-ر-ز",
   "locations": [
-   "32:27:7",
    "32:27:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -653,6 +673,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص133",
     "text": "أي الغليظة اليابسة التي لم يصبها مطر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص304",
+    "text": "اليابسة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -674,8 +701,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص73",
-    "text": "الأرض: الجرم المقابل للسماء، وجمعه أرضون، ولا تجيء مجموعة في القرآن، ويعبر بها عن أسفل الشيء، كما يعبر بالسماء عن أعلاه.",
+    "loc": "ص191",
+    "text": "قال عز وجل: صعيدا جرزا [الكهف/ 8]",
     "voice": "own",
     "verified": "auto"
    }
@@ -696,6 +723,35 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص133",
     "text": "مجازه هذا الحكم والثواب والعقاب..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-28-4",
+  "lafz": "ٱلۡفَتۡحُ",
+  "root": "ف-ت-ح",
+  "locations": [
+   "32:28:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص305",
+    "text": "الحكم والفتّاح الحاكم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص621",
+    "text": "الفتح: إزالة الإغلاق والإشكال",
     "voice": "own",
     "verified": "auto"
    }

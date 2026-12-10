@@ -199,7 +199,7 @@
   "locations": [
    "23:12:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -220,6 +220,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص268",
+    "text": "السلالة صفوة الماء",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -362,7 +369,7 @@
   "locations": [
    "23:20:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -370,6 +377,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص57",
     "text": "الطور الجبل",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص268",
+    "text": "الطور الجبل ، وسيناء اسم",
     "voice": "own",
     "verified": "auto"
    }
@@ -541,7 +555,7 @@
   "locations": [
    "23:25:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -553,9 +567,45 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص269",
+    "text": "والجنون واحد .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_haim_tibyan",
     "loc": "ص241",
     "text": "أي جنون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "23-27-5",
+  "lafz": "ٱلۡفُلۡكَ",
+  "root": "ف-ل-ك",
+  "locations": [
+   "23:27:5"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص269",
+    "text": "السفن ، الواحد والجمع فيه سواء .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص645",
+    "text": "الفلك: السفينة، ويستعمل ذلك للواحد والجمع",
     "voice": "own",
     "verified": "auto"
    }
@@ -722,7 +772,7 @@
   "locations": [
    "23:33:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -730,6 +780,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص58",
     "text": "مجازه وسعنا عليهم فأترفوا فيها وبغوا وبطروا فكفروا وأعجبوا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص269",
+    "text": "وسّعنا عليهم معايشهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -827,13 +884,14 @@
  },
  {
   "id": "23-44-2",
-  "lafz": "أَرۡسَلۡنَا رُسُلَنَا",
+  "lafz": "أَرۡسَلۡنَا رُسُلَنَا تَتۡرَاۖ",
   "root": "ر-س-ل",
   "locations": [
    "23:44:2",
-   "23:44:3"
+   "23:44:3",
+   "23:44:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -841,6 +899,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص59",
     "text": "أي بعضهم فى أثر بعض",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص269",
+    "text": "بعضها على إثر بعض تجرى ولا تجرى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -975,7 +1040,7 @@
   "locations": [
    "23:50:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -993,6 +1058,29 @@
     "text": "أي تلك الربوة لها ساحة وسعة أسفل منها وذات معين أي ماء جار طاهر بينهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص269",
+    "text": "يقال فلان في ربوة قومه أي في عزّ قومه وعددهم . والربوة النشز أيضا .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رَبۡوَةࣲ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "مستوية .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "قالوا الظاهر وقالوا المعين الجاري .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَعِينࣲ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1122,7 +1210,7 @@
   "locations": [
    "23:53:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1130,6 +1218,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص60",
     "text": "أي قطعا، ومن قرأها زبرا- بفتح الباء- فإنه يجعل واحدتها زبرة كزبرة الحديد: القطعة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "الزبر الكتب . واحدها زبور",
     "voice": "own",
     "verified": "auto"
    },
@@ -1221,6 +1316,28 @@
     "book": "raghib_mufradat",
     "loc": "ص407",
     "text": "السرعة: ضد البطء، ويستعمل في الأجسام",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "23-60-2",
+  "lafz": "يُؤۡتُونَ مَآ ءَاتَواْ",
+  "root": "أ-ت-ي",
+  "locations": [
+   "23:60:2",
+   "23:60:3",
+   "23:60:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "يعطون ما أعطوا .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1356,7 +1473,7 @@
   "locations": [
    "23:64:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1372,6 +1489,13 @@
       "n": "عدى بن زيد"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "يرفعون أصواتهم .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1403,7 +1527,7 @@
   "locations": [
    "23:66:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1411,6 +1535,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص60",
     "text": "يقال لمن رجع من حيث جاء: نكص فلان على عقبيه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص270",
+    "text": "ترجعون .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1489,7 +1620,7 @@
   "locations": [
    "23:67:4"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1505,6 +1636,21 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص271",
+    "text": "من السمر .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَٰمِرࣰا»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص271",
+    "text": "تهذون كما يقال هجر الرّجل في منامه إذا هذى .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1733,7 +1879,7 @@
   "locations": [
    "23:74:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1741,6 +1887,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص61",
     "text": "أي لعادلون، يقال نكب عنه، ويقال: نكب عن فلان، أي عدل عنه، ويقال: نكب عن الطريق، أي عدل عنه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص271",
+    "text": "عادلون . نكب عنه ينكب نكوبا أي عدل عنه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1851,10 +2004,17 @@
   "locations": [
    "23:77:12"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص271",
+    "text": "المبلس : المنقطع به السيء الظنّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص299",
@@ -2020,7 +2180,7 @@
   "locations": [
    "23:97:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2028,6 +2188,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص61–62",
     "text": "وهمز الشيطان غمزه الإنسان وقمعه فيه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص271",
+    "text": "واحدها همزة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -2077,7 +2244,7 @@
   "locations": [
    "23:100:13"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2093,6 +2260,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص272",
+    "text": "الحاجز ما بين الشيئين . البرزخ ما بين الدّنيا والآخرة",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -2171,14 +2345,13 @@
   ]
  },
  {
-  "id": "23-110-1",
-  "lafz": "فَٱتَّخَذۡتُمُوهُمۡ سِخۡرِيًّا",
-  "root": "أ-خ-ذ",
+  "id": "23-110-2",
+  "lafz": "سِخۡرِيًّا",
+  "root": "س-خ-ر",
   "locations": [
-   "23:110:1",
    "23:110:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -2190,9 +2363,25 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص272",
+    "text": "من السخريّة و سخريا من السخرة .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص300",
     "text": "-بكسر السين- أي تسخرون منهم. وسخريا -بضمها- تسخرونهم، من السخرة {حتى أنسوكم ذكري} أي شغلكم أمرهم عن ذكري.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص402",
+    "text": "التسخير: سياقة إلى الغرض المختص قهرا",
     "voice": "own",
     "verified": "auto"
    }

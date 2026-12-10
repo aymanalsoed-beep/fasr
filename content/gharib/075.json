@@ -104,6 +104,27 @@
   ]
  },
  {
+  "id": "75-4-5",
+  "lafz": "نُّسَوِّيَ بَنَانَهُۥ",
+  "root": "س-و-ي",
+  "locations": [
+   "75:4:5",
+   "75:4:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص405",
+    "text": "أطرافه حتّى يكون كحافر حمار أو كخفّ بعير مصمتة .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "75-5-4",
   "lafz": "لِيَفۡجُرَ",
   "root": "ف-ج-ر",
@@ -170,7 +191,7 @@
    "75:7:2",
    "75:7:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -186,6 +207,13 @@
       "n": "الكلابى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص405",
+    "text": "شقّ البصر .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -227,7 +255,7 @@
    "75:8:1",
    "75:8:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -235,6 +263,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص277",
     "text": "وكسف القمر واحد، ذهب ضوءه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص405",
+    "text": "وكسفت الشمس . ذهب ضوؤه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -322,7 +357,7 @@
   "locations": [
    "75:11:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -338,6 +373,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص405",
+    "text": "لا ملجأ .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -558,10 +600,17 @@
   "locations": [
    "75:18:2"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص406",
+    "text": "جمعناه ومنه قولهم ما قرأت سلا قطّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص500",
@@ -732,7 +781,7 @@
   "locations": [
    "75:25:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -740,6 +789,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص278",
     "text": "الفاقرة الداهية وهو الوسم الذي يفقر على الأنف..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص406",
+    "text": "داهية .",
     "voice": "own",
     "verified": "auto"
    },
@@ -782,7 +838,7 @@
   "locations": [
    "75:26:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -790,6 +846,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص278",
     "text": "صارت النفس من تراقيه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص406",
+    "text": "واحدها ترقوة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -826,18 +889,23 @@
   ]
  },
  {
-  "id": "75-27-1",
-  "lafz": "وَقِيلَ مَنۡۜ رَاقࣲ",
-  "root": "ق-و-ل",
+  "id": "75-27-3",
+  "lafz": "رَاقࣲ",
+  "root": "ر-ق-ي",
   "locations": [
-   "75:27:1",
-   "75:27:2",
    "75:27:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص406",
+    "text": "أي من يرقى .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص501",
@@ -885,7 +953,7 @@
    "75:29:2",
    "75:29:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -893,6 +961,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص278",
     "text": "مثل شمرت عن ساقها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص406",
+    "text": "أي اشتدّ الأمر . وقال بعضهم هما الساقان إذا التفّتا عند الموت وفي الكفن . وقال بعضهم : أمر الدّنيا بأمر الآخرة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -979,7 +1054,7 @@
   "locations": [
    "75:33:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -987,6 +1062,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص278",
     "text": "جاء يمشى المطيطا وهو أن يلقى بيديه ويتكفأ..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص407",
+    "text": "يتبختر ونرى أنّ أصلها يتمطّط فقلبت كما قلبوا تظنّيت .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1022,10 +1104,17 @@
    "75:34:2",
    "75:34:3"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص407",
+    "text": "توعّد .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_haim_tibyan",
     "loc": "ص330",
@@ -1089,7 +1178,7 @@
   "locations": [
    "75:36:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1097,6 +1186,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص278–279",
     "text": "لا ينهى ولا يؤمر، يقال: أسديت حاجتى تركتها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص407",
+    "text": "مهملا لا يؤمر ولا ينهى ويقال للجميع كما يقال للواحد .",
     "voice": "own",
     "verified": "auto"
    },

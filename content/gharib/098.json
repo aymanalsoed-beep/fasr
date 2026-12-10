@@ -26,7 +26,7 @@
   "locations": [
    "98:1:9"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -34,6 +34,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص306",
     "text": "أي زائلين «حتى تأتيهم البينة».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص440",
+    "text": "أي زائلين .",
     "voice": "own",
     "verified": "auto"
    },

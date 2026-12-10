@@ -246,7 +246,7 @@
   "locations": [
    "58:5:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -254,6 +254,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص255",
     "text": "أهلكوا",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص376",
+    "text": "أهلكوا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -368,7 +375,7 @@
   "locations": [
    "58:11:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -376,6 +383,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص255",
     "text": "توسعوا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص376",
+    "text": "توسّعوا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -418,7 +432,7 @@
   "locations": [
    "58:11:16"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -426,6 +440,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص255",
     "text": "قوموا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص376",
+    "text": "قوموا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -567,7 +588,7 @@
    "58:19:2",
    "58:19:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -575,6 +596,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص255",
     "text": "غلب عليهم وحازهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص376",
+    "text": "غلب عليهم وحازهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -660,7 +688,7 @@
   "locations": [
    "58:22:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -668,6 +696,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص255",
     "text": "ومن شاق الله واحد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص376",
+    "text": "ومن شاقّ اللّه واحد .",
     "voice": "own",
     "verified": "auto"
    },

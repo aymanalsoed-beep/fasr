@@ -6,7 +6,7 @@
   "locations": [
    "83:1:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص289",
     "text": "المطفف الذي لا يوفى على الناس من الناس..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص423",
+    "text": "الذي لا يوفي .",
     "voice": "own",
     "verified": "auto"
    },
@@ -205,7 +212,7 @@
   "locations": [
    "83:14:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -221,6 +228,13 @@
       "n": "أبو زبيد"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص423",
+    "text": "أي غلب والرّين الصدأ يقال إنّ القلب ليسودّ من الذنوب . ويقال لكلّ مغرق في هوى أو شكر أو عشق قد ران به .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -376,6 +390,26 @@
   ]
  },
  {
+  "id": "83-23-2",
+  "lafz": "ٱلۡأَرَآئِكِ",
+  "root": "أ-ر-ك",
+  "locations": [
+   "83:23:2"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص423",
+    "text": "السرر في الحجال .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "83-24-4",
   "lafz": "نَضۡرَةَ",
   "root": "ن-ض-ر",
@@ -439,7 +473,7 @@
   "locations": [
    "83:25:3"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -457,6 +491,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «مَّخۡتُومٍ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص423",
+    "text": "الخمر الصافية .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -511,7 +552,7 @@
   "locations": [
    "83:26:1"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -519,6 +560,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص290",
     "text": "عاقبته..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص424",
+    "text": "خاتمته ، آخره .",
     "voice": "own",
     "verified": "auto"
    },
@@ -689,7 +737,7 @@
    "83:36:2",
    "83:36:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -697,6 +745,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص290–291",
     "text": "هل جوزى...",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص424",
+    "text": "هل جزي .",
     "voice": "own",
     "verified": "auto"
    },

@@ -43,7 +43,7 @@
   "locations": [
    "44:4:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -53,6 +53,14 @@
     "text": "يفصل ويقسط..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص339",
+    "text": "أي يقضى .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُفۡرَقُ كُلُّ أَمۡرٍ حَكِيمٍ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -74,16 +82,22 @@
  },
  {
   "id": "44-10-5",
-  "lafz": "بِدُخَانࣲ مُّبِينࣲ",
+  "lafz": "بِدُخَانࣲ",
   "root": "د-خ-ن",
   "locations": [
-   "44:10:5",
-   "44:10:6"
+   "44:10:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص339",
+    "text": "قال بعض الناس : الدخان الجدب والسنون التي دعا فيها النبيّ صلّى اللّه عليه وسلّم على مضر",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص402",
@@ -175,7 +189,7 @@
    "44:16:3",
    "44:16:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -186,6 +200,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «يَوۡمَ نَبۡطِشُ ٱلۡبَطۡشَةَ ٱلۡكُبۡرَىٰٓ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص340",
+    "text": "ي",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -285,7 +306,7 @@
   "locations": [
    "44:24:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -301,6 +322,13 @@
       "n": "بشر بن أبى خازم"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص340",
+    "text": "اي ساكنا وجاءت الخيل رهوا ويقال أره على نفسك اي ارفق بها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

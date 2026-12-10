@@ -39,7 +39,7 @@
   "locations": [
    "40:3:8"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -47,6 +47,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص194",
     "text": "ذى التفضل تقول العرب للرجل: إنه لذو طول على قومه أي ذو فضل عليهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص331",
+    "text": "التفضّل .",
     "voice": "own",
     "verified": "auto"
    },
@@ -751,6 +758,26 @@
     "book": "raghib_mufradat",
     "loc": "ص407",
     "text": "السرف: تجاوز الحد في كل فعل يفعله الإنسان، وإن كان ذلك في الإنفاق أشهر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "40-45-6",
+  "lafz": "وَحَاقَ",
+  "root": "ح-ي-ق",
+  "locations": [
+   "40:45:6"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص331",
+    "text": "نزل بهم .",
     "voice": "own",
     "verified": "auto"
    }

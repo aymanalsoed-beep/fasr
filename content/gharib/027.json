@@ -35,7 +35,7 @@
    "27:7:6",
    "27:7:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -51,6 +51,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص290",
+    "text": "أبصرت وأحسست .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -70,10 +77,17 @@
   "locations": [
    "27:7:13"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص290",
+    "text": "الشهاب النار . والقبس الإقتباس .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص322",
@@ -330,7 +344,7 @@
   "locations": [
    "27:17:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -338,6 +352,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص92",
     "text": "أي يدفعون فيستحث آخرهم ويحبس أولهم، وفى آية أخرى:.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص290",
+    "text": "يدفع أخراهم ويحبس أولاهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -463,7 +484,7 @@
   "locations": [
    "27:19:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -479,6 +500,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص290",
+    "text": "ألهمني",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -703,14 +731,13 @@
   ]
  },
  {
-  "id": "27-25-5",
-  "lafz": "يُخۡرِجُ ٱلۡخَبۡءَ",
-  "root": "خ-ر-ج",
+  "id": "27-25-6",
+  "lafz": "ٱلۡخَبۡءَ",
+  "root": "خ-ب-أ",
   "locations": [
-   "27:25:5",
    "27:25:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -721,6 +748,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «ٱلَّذِي يُخۡرِجُ ٱلۡخَبۡءَ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص291",
+    "text": "ما خبأته .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -741,8 +775,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص278",
-    "text": "خرج خروجا: برز من مقره أو حاله",
+    "loc": "ص274",
+    "text": "يخرج الخبء [النمل/ 25]، يقال ذلك لكل مدخر مستور",
     "voice": "own",
     "verified": "auto"
    }
@@ -798,7 +832,7 @@
   "locations": [
    "27:37:6"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -806,6 +840,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص94",
     "text": "مجازه لا طاقة لهم بها ولا يدين..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص291",
+    "text": "لا طاقة ولا يدين .",
     "voice": "own",
     "verified": "auto"
    },
@@ -841,14 +882,12 @@
  },
  {
   "id": "27-39-2",
-  "lafz": "عِفۡرِيتࣱ مِّنَ ٱلۡجِنِّ",
+  "lafz": "عِفۡرِيتࣱ",
   "root": "ع-ف-ر",
   "locations": [
-   "27:39:2",
-   "27:39:3",
-   "27:39:4"
+   "27:39:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -868,6 +907,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص291",
+    "text": "من كلّ شيء المبالغ ، ي",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1082,10 +1128,17 @@
   "locations": [
    "27:44:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص291",
+    "text": "في هذا الموضع كالسطح .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص325",
@@ -1118,10 +1171,17 @@
   "locations": [
    "27:44:15"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص291",
+    "text": "مملّس ومنه قيل رجل أمرد",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "raghib_mufradat",
     "loc": "ص764",
@@ -1480,7 +1540,7 @@
   "locations": [
    "27:60:12"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1488,6 +1548,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص95",
     "text": "أي جنانا من جنان الدنيا واحدتها حديقة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص292",
+    "text": "واحدها حديقة وهي الحيطان .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1599,12 +1666,14 @@
  },
  {
   "id": "27-65-12",
-  "lafz": "يَشۡعُرُونَ",
+  "lafz": "يَشۡعُرُونَ أَيَّانَ يُبۡعَثُونَ",
   "root": "ش-ع-ر",
   "locations": [
-   "27:65:12"
+   "27:65:12",
+   "27:65:13",
+   "27:65:14"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1612,6 +1681,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص95",
     "text": "مجازه متى وفى آية أخرى",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص292",
+    "text": "متى يبعثون .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1696,7 +1772,7 @@
   "locations": [
    "27:72:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1704,6 +1780,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص96",
     "text": "مجازه جاء بعدكم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص292",
+    "text": "أي جاء من بعدكم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1876,10 +1959,17 @@
   "locations": [
    "27:82:10"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص292",
+    "text": "من الكلام .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج3/ص422",
@@ -1899,17 +1989,13 @@
   ]
  },
  {
-  "id": "27-83-1",
-  "lafz": "وَيَوۡمَ نَحۡشُرُ كُلِّ أُمَّةࣲ فَوۡجࣰا",
-  "root": "ي-و-م",
+  "id": "27-83-6",
+  "lafz": "فَوۡجࣰا",
+  "root": "ف-و-ج",
   "locations": [
-   "27:83:1",
-   "27:83:2",
-   "27:83:4",
-   "27:83:5",
    "27:83:6"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1920,13 +2006,20 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَيَوۡمَ نَحۡشُرُ مِن كُلِّ أُمَّةࣲ فَوۡجࣰا»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص292",
+    "text": "الجماعة .",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص894",
-    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "loc": "ص646",
+    "text": "الفوج: الجماعة المارة المسرعة، وجمعه أفواج.",
     "voice": "own",
     "verified": "auto"
    }

@@ -6,7 +6,7 @@
   "locations": [
    "74:1:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص275",
     "text": "مجازها: المتدثر النائم الذي يتدثر ثوبه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص402",
+    "text": "الذي يتدثّر بثوبه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -48,10 +55,17 @@
    "74:4:1",
    "74:4:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص402",
+    "text": "أي نفسك فطهر من الإثم . والعرب تقول : فلان دنس الثياب يريدون عيبه في نفسه ، وفلان نقيّ الثوب والجيب يريدون مدحته .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص495",
@@ -98,10 +112,17 @@
    "74:5:1",
    "74:5:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص402",
+    "text": "قالوا الأوثان وقالوا الإثم ، والرجز والرجس واحد .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص495–496",
@@ -173,10 +194,17 @@
    "74:8:3",
    "74:8:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "نفخ في الصّور .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص496",
@@ -223,7 +251,7 @@
   "locations": [
    "74:9:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -231,6 +259,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص275",
     "text": "مثل عصيب وعصبصب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "شديد وكذلك عصيب .",
     "voice": "own",
     "verified": "auto"
    }
@@ -276,7 +311,7 @@
    "74:12:3",
    "74:12:4"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -284,6 +319,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص275",
     "text": "كثيرا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "كثيرا .",
     "voice": "own",
     "verified": "auto"
    }
@@ -506,7 +548,7 @@
   "locations": [
    "74:22:3"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -522,6 +564,13 @@
       "n": "توبة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "الباسر الكالح .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -570,7 +619,7 @@
    "74:29:1",
    "74:29:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -578,6 +627,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص275",
     "text": "مغيرة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "مغيّرة للجلود . يقال لوّحته الشمس إذا غيّرته للبشر : جمع بشرة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -758,7 +814,7 @@
   "locations": [
    "74:33:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -766,6 +822,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص275",
     "text": "إذ أدبر النهار فكان فى آخره، ي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص403",
+    "text": "أي تبع النهار . يقال جاء دبري من إذا جاء خلفي . ومن قرأ إذا أدبر فمعناه إذا ولّى .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1045,7 +1108,7 @@
   "locations": [
    "74:50:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1053,6 +1116,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص276",
     "text": "مذعورة، مستنفرة نافرة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص404",
+    "text": "نافرة ومستنفرة مذعورة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1101,7 +1171,7 @@
   "locations": [
    "74:51:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1109,6 +1179,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص276–277",
     "text": "الأسد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص404",
+    "text": "من الأسد وقال القسورة قناص الرماة ، وقال بعضهم عصب الرجال .",
     "voice": "own",
     "verified": "auto"
    },

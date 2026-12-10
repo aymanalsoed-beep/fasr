@@ -330,7 +330,7 @@
   "locations": [
    "45:28:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -347,6 +347,13 @@
       "n": "الكميت"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص340",
+    "text": "اي على الركب .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

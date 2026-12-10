@@ -6,7 +6,7 @@
   "locations": [
    "29:2:10"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص113",
     "text": "مجازه: وهم لا يبتلون، من بلوته أي خبرته..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص299",
+    "text": "يختبرون .",
     "voice": "own",
     "verified": "auto"
    },
@@ -514,7 +521,7 @@
    "29:17:7",
    "29:17:8"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -522,6 +529,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص114",
     "text": "مجازه: تختلقون وتفترون..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص299",
+    "text": "تخلقون وتفترون واحد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -766,7 +780,7 @@
   "locations": [
    "29:26:6"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -774,6 +788,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص115",
     "text": "كل من خرج من داره أو قطع شيئا فقد هاجر ومنه: مهاجر والمسلمين..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص299",
+    "text": "كلّ من خرج من داره إلى دار أو قطع شيئا فقد هاجر",
     "voice": "own",
     "verified": "auto"
    },
@@ -1341,15 +1362,12 @@
  },
  {
   "id": "29-58-5",
-  "lafz": "لَنُبَوِّئَنَّهُم مِّنَ ٱلۡجَنَّةِ غُرَفࣰا",
+  "lafz": "لَنُبَوِّئَنَّهُم",
   "root": "ب-و-أ",
   "locations": [
-   "29:58:5",
-   "29:58:6",
-   "29:58:7",
-   "29:58:8"
+   "29:58:5"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1357,6 +1375,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص117",
     "text": "مجازه: لننزلنهم، وهو من قولهم",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص299",
+    "text": "من تبوأت",
     "voice": "own",
     "verified": "auto"
    },
@@ -1403,7 +1428,7 @@
   "locations": [
    "29:64:12"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1419,6 +1444,13 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص300",
+    "text": "والحياة واحد .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

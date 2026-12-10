@@ -6,7 +6,7 @@
   "locations": [
    "93:2:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -22,6 +22,13 @@
       "n": "الحادي"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص436",
+    "text": "إذا سكن . يقال ليلة ساجية أي ساكنة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -82,7 +89,7 @@
   "locations": [
    "93:3:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -98,6 +105,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص436",
+    "text": "أبغض .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -149,10 +163,17 @@
   "locations": [
    "93:8:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص436",
+    "text": "ذو عيال .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص531",

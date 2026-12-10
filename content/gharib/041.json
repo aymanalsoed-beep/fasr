@@ -1,5 +1,25 @@
 [
  {
+  "id": "41-5-4",
+  "lafz": "أَكِنَّةࣲ",
+  "root": "ك-ن-ن",
+  "locations": [
+   "41:5:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص332",
+    "text": "واحدها كنان .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "41-5-10",
   "lafz": "وَقۡرࣱ",
   "root": "و-ق-ر",
@@ -42,10 +62,17 @@
   "locations": [
    "41:8:9"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص332",
+    "text": "غير مقطوع وقالوا غير محسوب .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج4/ص115",
@@ -71,7 +98,7 @@
   "locations": [
    "41:10:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -79,6 +106,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص196",
     "text": "واحدها قوت وهى الأرزاق وما احتيج إليه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص332",
+    "text": "واحدها قوت .",
     "voice": "own",
     "verified": "auto"
    },
@@ -315,7 +349,7 @@
   "locations": [
    "41:16:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -331,6 +365,13 @@
       "n": "ابن ميادة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص332",
+    "text": "شديدة الصوت .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -362,7 +403,7 @@
   "locations": [
    "41:16:7"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -370,6 +411,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص197",
     "text": "ذوات نحوس أي مشاييم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص332",
+    "text": "ذات نحوس ، مشائيم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -443,14 +491,13 @@
   ]
  },
  {
-  "id": "41-17-10",
-  "lafz": "ٱلۡعَذَابِ ٱلۡهُونِ",
-  "root": "ع-ذ-ب",
+  "id": "41-17-11",
+  "lafz": "ٱلۡهُونِ",
+  "root": "ه-و-ن",
   "locations": [
-   "41:17:10",
    "41:17:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -462,18 +509,16 @@
     "verified": "auto"
    },
    {
+    "book": "yazidi_gharib",
+    "loc": "ص333",
+    "text": "أي الهوان .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص389",
     "text": "أي الهوان.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص554",
-    "text": "ماء عذب طيب بارد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -486,7 +531,7 @@
   "locations": [
    "41:19:8"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -494,6 +539,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص197",
     "text": "يدفعون مجازها يفعلون من وزعت..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص333",
+    "text": "يحبس أوّلهم على آخرهم .",
     "voice": "own",
     "verified": "auto"
    }
@@ -727,7 +779,7 @@
    "41:34:16",
    "41:34:17"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -735,6 +787,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص197",
     "text": "الحميم القريب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص333",
+    "text": "الحميم القريب .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1106,7 +1165,7 @@
   "locations": [
    "41:47:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1114,6 +1173,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص198",
     "text": "أي أوعيتها واحدها كمة وهو ما كانت فيه وكم وكمة واحد وجمعها أكمام وأكمة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص333",
+    "text": "أوعيتها ، واحدها كمّة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1212,7 +1278,7 @@
   "locations": [
    "41:48:12"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1220,6 +1286,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص198",
     "text": "يقال: حاص عنه حاد عنه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص333",
+    "text": "يقال حاص عنه أي حاد عنه .",
     "voice": "own",
     "verified": "auto"
    }

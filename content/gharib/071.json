@@ -34,7 +34,7 @@
   "locations": [
    "71:7:12"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -42,6 +42,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص271",
     "text": "أقاموا عليه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "أقاموا عليه .",
     "voice": "own",
     "verified": "auto"
    },
@@ -149,7 +156,7 @@
    "71:13:5",
    "71:13:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -157,6 +164,20 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص271",
     "text": "لا تخافون لله وقارا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "لا تبالون .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "أي عظمة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -190,7 +211,7 @@
   "locations": [
    "71:14:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -198,6 +219,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص271",
     "text": "طورا كذا وطورا كذا..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "أقدارا نطفة ثمّ علقة ثمّ مضغة ثم عظما . يقال عدا فلان طوره أي قدره .",
     "voice": "own",
     "verified": "auto"
    },
@@ -227,13 +255,42 @@
   ]
  },
  {
+  "id": "71-20-4",
+  "lafz": "فِجَاجࣰا",
+  "root": "ف-ج-ج",
+  "locations": [
+   "71:20:4"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "طرقا . واحدها فجّ .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص625",
+    "text": "الفج: شقة يكتنفها جبلان، ويستعمل في الطريق الواسع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "71-22-3",
   "lafz": "كُبَّارࣰا",
   "root": "ك-ب-ر",
   "locations": [
    "71:22:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -241,6 +298,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص271",
     "text": "مجازها: كبيرا، والعرب قد تحول لفظ «كبير» إلى فعال مخففة ويثقلون ليكون أشد فالكبار أشد من الكبار وكذلك جمال جميل لأنه أشد مبالغة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص395",
+    "text": "المعنى كبير . يقال كبير وكبّار .",
     "voice": "own",
     "verified": "auto"
    },
@@ -278,7 +342,7 @@
    "71:23:9",
    "71:23:13"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -288,6 +352,14 @@
     "text": "أسماء آلهة أصنام لبعض العرب فى الجاهلية..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص396",
+    "text": "يعني أصناما كانت لهم في الجاهلية .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تَذَرُنَّ وَدࣰّا وَلَا سُوَاعࣰا وَلَا يَغُوثَ وَيَعُوقَ وَنَسۡرࣰا»."
    },
    {
     "book": "sijistani_nuzha",
@@ -357,7 +429,7 @@
   "locations": [
    "71:26:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -365,6 +437,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص271",
     "text": "أحدا، يقولون: ليس بها ديار وليس بها عريب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص396",
+    "text": "أحدا يقال ليس بها ديّار .",
     "voice": "own",
     "verified": "auto"
    },

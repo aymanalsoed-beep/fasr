@@ -254,7 +254,7 @@
   "locations": [
    "89:7:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -262,6 +262,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص297",
     "text": "ذات الطول ويقال: رجل معمد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص431",
+    "text": "ذات الطول ، يقال رجل معمد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -291,7 +298,7 @@
    "89:9:3",
    "89:9:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -299,6 +306,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص297–298",
     "text": "نقبوا، ويجوب الفلاة أيضا يدخل فيها ويقطعها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص431",
+    "text": "ثقبوا ، يقال فلان يجوب البلاد أي يدخل فيها ويقطعها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -504,7 +518,7 @@
    "89:19:3",
    "89:19:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -512,6 +526,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص298",
     "text": "تقول: لممته أجمع أي أتيت على آخره..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص431",
+    "text": "شديدا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -541,14 +562,13 @@
   ]
  },
  {
-  "id": "89-20-3",
-  "lafz": "حُبࣰّا جَمࣰّا",
-  "root": "ح-ب-ب",
+  "id": "89-20-4",
+  "lafz": "جَمࣰّا",
+  "root": "ج-م-م",
   "locations": [
-   "89:20:3",
    "89:20:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -556,6 +576,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص298",
     "text": "كثيرا شديدا:.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص431",
+    "text": "كثيرا .",
     "voice": "own",
     "verified": "auto"
    },

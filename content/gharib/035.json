@@ -531,7 +531,7 @@
   "locations": [
    "35:13:28"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -539,6 +539,20 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص153",
     "text": "وهو الفوقة التي فيها النواة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص124",
+    "text": "القشرة الرقيقة التي عليها .",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص313",
+    "text": "القطمير القشرة التي بين لحاء الثمرة والنواة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -740,7 +754,7 @@
   "locations": [
    "35:21:4"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -756,6 +770,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص313",
+    "text": "قال بعضهم الحرور الريح الحارّة باللّيل والسموم بالنهار",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -914,10 +935,17 @@
   "locations": [
    "35:27:16"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص313",
+    "text": "طرائق واحدها جدة .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص361",
@@ -942,7 +970,7 @@
   "locations": [
    "35:27:21"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -950,6 +978,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص154",
     "text": "مقدم ومؤخر لأنه يقال: أسود غربيب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص313",
+    "text": "واحدها غربيب وهو أشدّ السواد .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1403,7 +1438,7 @@
   "locations": [
    "35:43:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1414,6 +1449,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَلَا يَحِيقُ ٱلۡمَكۡرُ ٱلسَّيِّئُ إِلَّا بِأَهۡلِهِۦۚ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص314",
+    "text": "أي لا ينزل .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",

@@ -36,7 +36,7 @@
    "87:5:2",
    "87:5:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -52,6 +52,13 @@
       "n": "ذو الرمة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص429",
+    "text": "« جففه » حتى يبس ، فجعله أسود من احتراقه . غثاء هشيما ، ويقال للنبت إذا اشتدّت خضرته أحوى .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",

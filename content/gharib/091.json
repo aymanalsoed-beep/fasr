@@ -91,10 +91,17 @@
   "locations": [
    "91:6:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص434",
+    "text": "بسطها .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص529",
@@ -127,17 +134,23 @@
  },
  {
   "id": "91-8-1",
-  "lafz": "فَأَلۡهَمَهَا فُجُورَهَا وَتَقۡوَىٰهَا",
+  "lafz": "فَأَلۡهَمَهَا فُجُورَهَا",
   "root": "ل-ه-م",
   "locations": [
    "91:8:1",
-   "91:8:2",
-   "91:8:3"
+   "91:8:2"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص434",
+    "text": "أعلمها ذلك .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص529–530",
@@ -199,10 +212,17 @@
   "locations": [
    "91:10:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص434",
+    "text": "أدخلها ، من دسست ، قلبت السين ياء كما قالوا تظنّيت إنما هو تظنّنت ، ورجل ملبّ إنما هو من ألبيت .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص530",
@@ -334,17 +354,22 @@
  },
  {
   "id": "91-14-3",
-  "lafz": "فَدَمۡدَمَ عَلَيۡهِمۡ رَبُّهُم",
+  "lafz": "فَدَمۡدَمَ",
   "root": "د-م-د-م",
   "locations": [
-   "91:14:3",
-   "91:14:4",
-   "91:14:5"
+   "91:14:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص435",
+    "text": "دمّر .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص222",

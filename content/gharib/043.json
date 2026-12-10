@@ -34,10 +34,17 @@
   "locations": [
    "43:5:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص336",
+    "text": "يقال : مرّ بنا فلان صفحا إذا مرّ ولم يقف .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص395",
@@ -180,7 +187,7 @@
   "locations": [
    "43:13:20"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -196,6 +203,13 @@
       "n": "الكميت"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص336",
+    "text": "أي ضابطين مطيقين",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -237,14 +251,13 @@
   ]
  },
  {
-  "id": "43-15-4",
-  "lafz": "عِبَادِهِۦ جُزۡءًاۚ",
-  "root": "ع-ب-د",
+  "id": "43-15-5",
+  "lafz": "جُزۡءًاۚ",
+  "root": "ج-ز-أ",
   "locations": [
-   "43:15:4",
    "43:15:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -252,6 +265,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص202–203",
     "text": "أي نصيبا».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص336",
+    "text": "نصيبا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -285,8 +305,8 @@
   "ishtiqaq": [
    {
     "book": "raghib_mufradat",
-    "loc": "ص542",
-    "text": "العبودية: إظهار التذلل، والعبادة أبلغ منها",
+    "loc": "ص195",
+    "text": "جزء الشيء: ما يتقوم به جملته",
     "voice": "own",
     "verified": "auto"
    }
@@ -333,10 +353,17 @@
   "locations": [
    "43:18:2"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص337",
+    "text": "الحلي يعني الجواري .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص397",
@@ -506,32 +533,27 @@
   ]
  },
  {
-  "id": "43-22-4",
-  "lafz": "وَجَدۡنَآ ءَابَآءَنَا عَلَىٰٓ أُمَّةࣲ",
-  "root": "و-ج-د",
+  "id": "43-22-7",
+  "lafz": "أُمَّةࣲ",
+  "root": "أ-م-م",
   "locations": [
-   "43:22:4",
-   "43:22:5",
-   "43:22:6",
    "43:22:7"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
    {
+    "book": "yazidi_gharib",
+    "loc": "ص337",
+    "text": "أي على استقامة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
     "book": "ibn_qutayba_gharib",
     "loc": "ص397",
     "text": "أي على دين واحد.",
-    "voice": "own",
-    "verified": "auto"
-   }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص854",
-    "text": "وقول الفقهاء: الواجب: ما إذا لم يفعله يستحق العقاب",
     "voice": "own",
     "verified": "auto"
    }
@@ -611,10 +633,17 @@
   "locations": [
    "43:26:7"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص337",
+    "text": "البراء والخلاء لا يجمعان ولا يؤنّثان لأنّهما مصدران",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج1/ص172",
@@ -894,7 +923,7 @@
   "locations": [
    "43:36:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -911,6 +940,13 @@
       "n": "الحطيئة"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص337",
+    "text": "يعرض عنه . يتعاشى والعشى ضعف البصر .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1524,10 +1560,17 @@
   "locations": [
    "43:57:9"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص338",
+    "text": "اي يضجون",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص400",
@@ -1704,7 +1747,7 @@
   "locations": [
    "43:71:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1712,6 +1755,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص206",
     "text": "الأكواب الأبارق التي لا خراطيم لها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص338",
+    "text": "واحدها كوب وهي الأباريق التي لا خراطيم لها .",
     "voice": "own",
     "verified": "auto"
    },

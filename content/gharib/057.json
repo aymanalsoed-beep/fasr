@@ -294,7 +294,7 @@
   "locations": [
    "57:15:13"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -302,6 +302,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص254",
     "text": "أولى بكم",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص375",
+    "text": "هي أولى بكم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -545,7 +552,7 @@
    "57:22:15",
    "57:22:16"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -553,6 +560,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص254",
     "text": "نخلقها، الخالق البارئ..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص375",
+    "text": "نخلقها .",
     "voice": "own",
     "verified": "auto"
    },
@@ -865,7 +879,7 @@
   "locations": [
    "57:28:9"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -873,6 +887,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص254",
     "text": "أي مثلين..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص375",
+    "text": "ضعفين وتجمع الكفل أكفالا وكفولا .",
     "voice": "own",
     "verified": "auto"
    },
@@ -924,7 +945,7 @@
    "57:29:3",
    "57:29:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -932,6 +953,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص254–255",
     "text": "مجازها ليعلم أهل الكتاب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص375",
+    "text": "ليعلم أهل الكتاب .",
     "voice": "own",
     "verified": "auto"
    },

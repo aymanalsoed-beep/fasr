@@ -65,7 +65,7 @@
   "locations": [
    "47:2:18"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -73,6 +73,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص214",
     "text": "حالهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "أي حالهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -206,7 +213,7 @@
   "locations": [
    "47:6:3"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -214,6 +221,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص214–215",
     "text": "بينها لهم وعرفهم منازلهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "بيّنها لهم وعرّفهم منازلهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -435,7 +449,7 @@
   "locations": [
    "47:15:11"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -443,6 +457,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص215",
     "text": "الآسن المتغير الريح يقال: قد أسن ماء ركيتك..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "أي متغيّر الريح .",
     "voice": "own",
     "verified": "auto"
    },
@@ -635,7 +656,7 @@
   "locations": [
    "47:18:10"
   ],
-  "degree": 5,
+  "degree": 6,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -651,6 +672,13 @@
       "n": "جرير"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "أعلامها ، واحدها شرط وإنّما هو مقدّماتها .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -872,7 +900,7 @@
   "locations": [
    "47:25:13"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -880,6 +908,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص215",
     "text": "زين لهم..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "زيّن لهم .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1030,7 +1065,7 @@
    "47:30:8",
    "47:30:9"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1038,6 +1073,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص215",
     "text": "فى فحوى القول، يقال: فلان ألحن بحجته من فلان..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص343",
+    "text": "أي في فحواه ومعناه",
     "voice": "own",
     "verified": "auto"
    },
@@ -1112,7 +1154,7 @@
   "locations": [
    "47:35:2"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1120,6 +1162,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص216",
     "text": "وهن يهن.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص344",
+    "text": "أي لا تضعفوا ، من وهن يهن .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1170,7 +1219,7 @@
   "locations": [
    "47:35:11"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1178,6 +1227,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص216",
     "text": "لن ينقصكم لن يظلمكم وترتنى حقى ظلمتنى..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص344",
+    "text": "أي لا ينقصكم ولا يظلمكم وترني حقّي أي ظلمني .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1220,10 +1276,17 @@
   "locations": [
    "47:37:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص344",
+    "text": "يقال أحفاني بالمسألة وألحف بمعنى أحفى .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص411",

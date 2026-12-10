@@ -6,7 +6,7 @@
   "locations": [
    "62:2:5"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -14,6 +14,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص258",
     "text": "الذين لا يكتبون",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص381",
+    "text": "الذين لا يكتبون .",
     "voice": "own",
     "verified": "auto"
    }
@@ -111,7 +118,7 @@
   "locations": [
    "62:5:11"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -119,6 +126,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص258",
     "text": "واحدها سفر وهو الكتاب..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص381",
+    "text": "واحده سفر وهو الكتاب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -188,7 +202,7 @@
    "62:9:11",
    "62:9:12"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -196,6 +210,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص258",
     "text": "أجيبوا وليس من العدو..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص381",
+    "text": "أجيبوا . ليس من العدو .",
     "voice": "own",
     "verified": "auto"
    },

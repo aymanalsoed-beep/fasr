@@ -74,7 +74,7 @@
    "38:3:9",
    "38:3:10"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -85,6 +85,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «فَنَادَواْ وَّلَاتَ حِينَ مَنَاصࣲ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص325",
+    "text": "لات بمعنى ليس . والمناص المفرّ",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -374,7 +381,7 @@
   "locations": [
    "38:15:10"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -382,6 +389,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص179",
     "text": "من فتحها",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص325",
+    "text": "من راحة بمعنى إفاقة",
     "voice": "own",
     "verified": "auto"
    },
@@ -417,7 +431,7 @@
   "locations": [
    "38:16:5"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -433,6 +447,13 @@
       "n": "الأعشى"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص325",
+    "text": "نصيبنا من الآخرة .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -457,7 +478,7 @@
   "locations": [
    "38:17:9"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -465,6 +486,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص179",
     "text": "ذا القوة وبعض العرب تقول آد",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "ذا القوّة",
     "voice": "own",
     "verified": "auto"
    },
@@ -484,7 +512,7 @@
   "locations": [
    "38:17:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -500,6 +528,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "التواب وهو الرجاع .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -708,7 +743,7 @@
   "locations": [
    "38:22:19"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -724,6 +759,13 @@
       "n": "الأحوص"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "لا تسرف .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -887,7 +929,7 @@
    "38:23:14",
    "38:23:15"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -895,6 +937,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص181",
     "text": "أي صار أعز منى فيه..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "غلبني أي صار أعزّ منّي .",
     "voice": "own",
     "verified": "auto"
    },
@@ -956,7 +1005,7 @@
   "locations": [
    "38:24:11"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -964,6 +1013,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص181",
     "text": "الشركاء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "الشركاء .",
     "voice": "own",
     "verified": "auto"
    },
@@ -992,7 +1048,7 @@
   "locations": [
    "38:24:24"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1000,6 +1056,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص181",
     "text": "أي أيقن..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص326",
+    "text": "أيقن .",
     "voice": "own",
     "verified": "auto"
    }
@@ -1107,7 +1170,7 @@
   "locations": [
    "38:31:5"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1118,6 +1181,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «إِذۡ عُرِضَ عَلَيۡهِ بِٱلۡعَشِيِّ ٱلصَّٰفِنَٰتُ ٱلۡجِيَادُ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص327",
+    "text": "الصافن الذي يجمع بين يديه ويثني طرف سنبك إحدى رجليه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1357,14 +1427,12 @@
  },
  {
   "id": "38-36-6",
-  "lafz": "رُخَآءً حَيۡثُ أَصَابَ",
+  "lafz": "رُخَآءً",
   "root": "ر-خ-و",
   "locations": [
-   "38:36:6",
-   "38:36:7",
-   "38:36:8"
+   "38:36:6"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1380,6 +1448,14 @@
     "loc": "ج2/ص183",
     "text": "حيث أراد يقال: أصاب الله بك خيرا أي أراد الله بك خيرا..",
     "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «حَيۡثُ أَصَابَ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص327",
+    "text": "ليّنة رخوة .",
+    "voice": "own",
     "verified": "auto"
    },
    {
@@ -1394,7 +1470,8 @@
     "loc": "ص379–380",
     "text": "أي حيث أراد من",
     "voice": "own",
-    "verified": "auto"
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «حَيۡثُ أَصَابَ»."
    },
    {
     "book": "sijistani_nuzha",
@@ -1491,10 +1568,17 @@
   "locations": [
    "38:41:10"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص327",
+    "text": "أي ببلاء وشرّ .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص380",
@@ -1650,7 +1734,7 @@
   "locations": [
    "38:44:3"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1666,6 +1750,13 @@
       "n": "عوف بن الخرع"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص327",
+    "text": "الأسل .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_haim_tibyan",
@@ -1692,10 +1783,17 @@
   "locations": [
    "38:45:8"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص327",
+    "text": "قالوا أولي النعم والبصائر .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص76",
@@ -1783,7 +1881,7 @@
   "locations": [
    "38:52:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1791,6 +1889,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص185",
     "text": "أسنان واحدها [ترب]..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص328",
+    "text": "أسنان واحدها ترب .",
     "voice": "own",
     "verified": "auto"
    },
@@ -1833,10 +1938,17 @@
   "locations": [
    "38:57:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص328",
+    "text": "يثقّل ويخفّف",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "ibn_qutayba_gharib",
     "loc": "ص381",
@@ -1869,7 +1981,7 @@
   "locations": [
    "38:58:3"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1885,6 +1997,13 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص328",
+    "text": "من ضربه .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -1954,7 +2073,7 @@
   "locations": [
    "38:59:2"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -1962,6 +2081,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص186",
     "text": "والفوج الفرقة..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص328",
+    "text": "فرقة .",
     "voice": "own",
     "verified": "auto"
    }

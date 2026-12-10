@@ -56,17 +56,23 @@
   ]
  },
  {
-  "id": "88-5-3",
-  "lafz": "عَيۡنٍ ءَانِيَةࣲ",
-  "root": "ع-ي-ن",
+  "id": "88-5-4",
+  "lafz": "ءَانِيَةࣲ",
+  "root": "أ-ن-ي",
   "locations": [
-   "88:5:3",
    "88:5:4"
   ],
-  "degree": 2,
+  "degree": 3,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "حارّة مثل آن .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "sijistani_nuzha",
     "loc": "ص341",
@@ -81,15 +87,6 @@
     "voice": "own",
     "verified": "auto"
    }
-  ],
-  "ishtiqaq": [
-   {
-    "book": "raghib_mufradat",
-    "loc": "ص598",
-    "text": "العين الجارحة.",
-    "voice": "own",
-    "verified": "auto"
-   }
   ]
  },
  {
@@ -99,7 +96,7 @@
   "locations": [
    "88:6:6"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -107,6 +104,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص296",
     "text": "الضريع عند العرب الشبرق شجر..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "ذكروا أنه يبيس الشجر وقالوا الضريع نبت يقال له الشبرق وذكروا أنّ بعض البحار يقذف في كلّ سنة ورقا ليست له قوّة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -170,13 +174,42 @@
   ]
  },
  {
+  "id": "88-14-1",
+  "lafz": "وَأَكۡوَابࣱ",
+  "root": "ك-و-ب",
+  "locations": [
+   "88:14:1"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "أباريق لا آذان لها واحدها كوب .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص728",
+    "text": "الكوب: قدح لا عروة له، وجمعه أكواب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "88-15-1",
   "lafz": "وَنَمَارِقُ",
   "root": "ن-م-ر-ق",
   "locations": [
    "88:15:1"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -184,6 +217,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص296",
     "text": "واحدها نمرقة وهى الوسائد..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "واحدها نمرقة وهي الوسادة .",
     "voice": "own",
     "verified": "auto"
    },
@@ -210,7 +250,7 @@
   "locations": [
    "88:16:2"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -220,6 +260,14 @@
     "text": "الزرابي البسط واحدتها زربية وزربى، والزرابي فى لغة أخرى: الشوى ذكيت..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "البسط وقال بعضهم الشواذكين .",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَزَرَابِيُّ»."
    },
    {
     "book": "ibn_qutayba_gharib",
@@ -346,7 +394,7 @@
   "locations": [
    "88:22:3"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -354,6 +402,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص296",
     "text": "بمتسلط، يقال: تسيطرت علينا، ولم نجد على تقديرها إلا مبيطر",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص430",
+    "text": "مسلّط ، يقال تسيطرت علينا .",
     "voice": "own",
     "verified": "auto"
    },

@@ -65,6 +65,35 @@
   ]
  },
  {
+  "id": "59-2-33",
+  "lafz": "يُخۡرِبُونَ",
+  "root": "خ-ر-ب",
+  "locations": [
+   "59:2:33"
+  ],
+  "degree": 1,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص377",
+    "text": "يهدمون ، و يخربون يعطّلون .",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص277",
+    "text": "يقال: خرب المكان خرابا، وهو ضد العمارة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "59-3-3",
   "lafz": "كَتَبَ",
   "root": "ك-ت-ب",
@@ -107,10 +136,17 @@
   "locations": [
    "59:3:6"
   ],
-  "degree": 1,
+  "degree": 2,
   "status": "draft",
   "auto": true,
   "nuqul": [
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص377",
+    "text": "يقال جلوا من الأرض إلى أرض وأجليتهم أنا .",
+    "voice": "own",
+    "verified": "auto"
+   },
    {
     "book": "samin_umda",
     "loc": "ج1/ص335",
@@ -147,7 +183,7 @@
   "locations": [
    "59:5:4"
   ],
-  "degree": 4,
+  "degree": 5,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -155,6 +191,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص256",
     "text": "أي من نخلة وهى ألوان النخل ما لم تكن العجوة أو البرنى، إلا أن الواو ذهبت لكسرة اللام",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص377",
+    "text": "واللينة كلّ نخلة سوى العجوة ، والجمع اللين .",
     "voice": "own",
     "verified": "auto"
    },
@@ -197,7 +240,7 @@
   "locations": [
    "59:6:8"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -205,6 +248,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص256",
     "text": "الإيجاف وجيف الفرس وأوجفته أنا، الخيل هى الخيل والركاب هى الإبل والإيجاف الإيضاع فإذا لم يغزوا فلم يوجفوا عليها..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص378",
+    "text": "الإيجاف رفع السير .",
     "voice": "own",
     "verified": "auto"
    },
@@ -277,7 +327,7 @@
   "locations": [
    "59:7:20"
   ],
-  "degree": 3,
+  "degree": 4,
   "status": "draft",
   "auto": true,
   "nuqul": [
@@ -288,6 +338,13 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «كَيۡ لَا يَكُونَ دُولَةَۢ بَيۡنَ ٱلۡأَغۡنِيَآءِ مِنكُمۡۚ»."
+   },
+   {
+    "book": "yazidi_gharib",
+    "loc": "ص378",
+    "text": "الملك يكون في أيدي قوم ثمّ ينتقل إلى غيرهم فيقال الملك دولة ودول .",
+    "voice": "own",
+    "verified": "auto"
    },
    {
     "book": "ibn_qutayba_gharib",
