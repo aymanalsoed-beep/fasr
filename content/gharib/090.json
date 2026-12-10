@@ -1,5 +1,64 @@
 [
  {
+  "id": "90-1-2",
+  "lafz": "أُقۡسِمُ",
+  "root": "ق-س-م",
+  "locations": [
+   "90:1:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "أقسم، و (لا): لتاكيد القسم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَآ أُقۡسِمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسم: إفراز النصيب، يقال: قسمت كذا قسما وقسمة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-1-4",
+  "lafz": "ٱلۡبَلَدِ",
+  "root": "ب-ل-د",
+  "locations": [
+   "90:1:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "مكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص142",
+    "text": "البلد: المكان المحيط المحدود المتأثر باجتماع قطانه وإقامتهم فيه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "90-2-2",
   "lafz": "حِلُّۢ",
   "root": "ح-ل-ل",
@@ -23,6 +82,13 @@
     "text": "أي حلال. ويقال: حل: حال، أي ساكن، أي لا أقسم به بعد خروجه منه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "يحل لك ما تصنع به من المقاتلة، وقد أنجزه الله في الفتح.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -43,6 +109,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص528",
     "text": "آدم وولده.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "قسم بكل والد، وبكل مولود، ومنهم آدم عليه السلام وذريته.",
     "voice": "own",
     "verified": "auto"
    }
@@ -115,6 +188,13 @@
     "text": "شدة ومكابدة لأمور الدنيا والآخرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "شدة وعناء من مكابدة الدنيا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -122,6 +202,35 @@
     "book": "raghib_mufradat",
     "loc": "ص695",
     "text": "الكبد معروفة، والكبد والكباد توجعها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-5-1",
+  "lafz": "أَيَحۡسَبُ",
+  "root": "ح-س-ب",
+  "locations": [
+   "90:5:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "أيظن؟",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
     "voice": "own",
     "verified": "auto"
    }
@@ -180,6 +289,35 @@
     "text": "أي كثيرا. وهو من \"التلبد\": كأن بعضه على بعض.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "كثيرا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لُّبَدًا»."
+   }
+  ]
+ },
+ {
+  "id": "90-10-1",
+  "lafz": "وَهَدَيۡنَٰهُ",
+  "root": "ه-د-ي",
+  "locations": [
+   "90:10:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "بينا له.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَهَدَيۡنَٰهُ»."
    }
   ]
  },
@@ -233,6 +371,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص344",
     "text": "الطريقين: طريق الخير، وطريق الشر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "طريقي الخير والشر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -298,6 +443,14 @@
       "n": "غير منسوب"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "فهلا تجاوز.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا ٱقۡتَحَمَ»."
    }
   ],
   "ishtiqaq": [
@@ -305,6 +458,35 @@
     "book": "raghib_mufradat",
     "loc": "ص656",
     "text": "الاقتحام: توسط شدة مخيفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-11-3",
+  "lafz": "ٱلۡعَقَبَةَ",
+  "root": "ع-ق-ب",
+  "locations": [
+   "90:11:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "مشقة الآخرة؛ بإنفاق المال، والعمل الصالح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص575",
+    "text": "العقب: مؤخر الرجل، وقيل: عقب، وجمعه: أعقاب، وروي: «ويل للأعقاب من النار» واستعير العقب للولد وولد الولد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -348,6 +530,14 @@
     "text": "أي أعتقها وفكها من الرق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "إعتاقها من الرق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَكُّ رَقَبَةٍ»."
    }
   ],
   "ishtiqaq": [
@@ -434,6 +624,13 @@
     "text": "أي مجاعة [زه] بلغة هذيل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "مجاعة شديدة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -475,6 +672,14 @@
     "text": "قرابة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "ذا قرابة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَا مَقۡرَبَةٍ»."
    }
   ],
   "ishtiqaq": [
@@ -546,6 +751,14 @@
     "text": "فقر، كأنه قد لصق بالتراب من الفقر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص404",
+    "text": "معدما لا شيء عنده.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَا مَتۡرَبَةࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -595,6 +808,56 @@
   ]
  },
  {
+  "id": "90-18-3",
+  "lafz": "ٱلۡمَيۡمَنَةِ",
+  "root": "ي-م-ن",
+  "locations": [
+   "90:18:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص405",
+    "text": "اليمين؛ بأن يؤخذ بهم ذات اليمين إلى الجنة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص893",
+    "text": "اليمين: أصله الجارحة، واستعماله في وصف الله تعالى في قوله: والسماوات مطويات بيمينه [الزمر/ 67] على حد استعمال اليد فيه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "90-19-6",
+  "lafz": "ٱلۡمَشۡـَٔمَةِ",
+  "root": "ش-أ-م",
+  "locations": [
+   "90:19:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص405",
+    "text": "الشمال؛ بأن يؤخذ بهم ذات الشمال إلى النار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡمَشۡـَٔمَةِ»."
+   }
+  ]
+ },
+ {
   "id": "90-20-3",
   "lafz": "مُّؤۡصَدَةُۢ",
   "root": "و-ص-د",
@@ -630,6 +893,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص345",
     "text": "مطبقة، يقال: أوصدت الباب، [74/ أ] وآصدته، إذا أطبقته.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص405",
+    "text": "مطبقة مغلقة.",
     "voice": "own",
     "verified": "auto"
    }

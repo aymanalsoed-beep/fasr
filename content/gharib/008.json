@@ -30,6 +30,13 @@
     "text": "الغنائم، واحدها نفل. والنفل: الزيادة. والأنفال مما زاده الله تعالى لهذه الأمة في الحلال لأنه كان محرما على من كان قبلهم، وبهذا سميت النافلة من الصلاة لأنها زيادة على الفرض. ويقال لولد الولد النافلة لأنه زيادة على الولد. وقيل في قوله تعالى: ووهبنا له إسحاق ويعقوب نافلة: إنه دعا بإسحاق فاستجيب له وزيد يعقوب، كأنه تفضل من الله تعالى، وإن كان كل بتفضله (زه).",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "الغنائم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -122,6 +129,13 @@
     "text": "خافت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "فزعت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -175,6 +189,35 @@
   ]
  },
  {
+  "id": "8-7-5",
+  "lafz": "ٱلطَّآئِفَتَيۡنِ",
+  "root": "ط-و-ف",
+  "locations": [
+   "8:7:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "عير قريش، وما تحمله من أرزاق، أو النفير لقتالهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص531",
+    "text": "الطوف: المشي حول الشيء، ومنه: الطائف لمن يدور حول البيوت حافظا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "8-7-12",
   "lafz": "ٱلشَّوۡكَةِ",
   "root": "ش-و-ك",
@@ -219,6 +262,14 @@
     "text": "الحد والسلاح (زه) أي من السيف والسنان والنصال. وقيل: الشوكة: شدة الحرب. والشوكة: الحدة. واشتقاقها من الشوك وهو النبت الذي له حدة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "صاحبة السلاح، والقوة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَاتِ ٱلشَّوۡكَةِ»."
    }
   ],
   "ishtiqaq": [
@@ -250,6 +301,14 @@
     "text": "أي يستأصلهم. والدابر: الأصل، وقيل",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "يستأصل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَيَقۡطَعَ»."
    }
   ],
   "ishtiqaq": [
@@ -330,6 +389,13 @@
     "text": "أردفهم الله بغيرهم [38/ ب] ومردفين: رادفين",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "يتبع بعضهم بعضا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -404,6 +470,26 @@
   ]
  },
  {
+  "id": "8-11-2",
+  "lafz": "يُغَشِّيكُمُ",
+  "root": "غ-ش-و",
+  "locations": [
+   "8:11:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "يلقي النعاس عليكم؛ كالغطاء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "8-11-4",
   "lafz": "أَمَنَةࣰ",
   "root": "أ-م-ن",
@@ -446,6 +532,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص176",
     "text": "مصدر أمنت أمنة وأمانا وأمنا، كلهن سواء.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "أمانا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -499,6 +592,14 @@
     "text": "أي لطخه وتخويفه وما يدعو إليه من الكفر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "وساوسه وتخويفاته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رِجۡزَ ٱلشَّيۡطَٰنِ»."
    }
   ],
   "ishtiqaq": [
@@ -506,6 +607,35 @@
     "book": "raghib_mufradat",
     "loc": "ص341",
     "text": "أصل الرجز: الاضطراب، ومنه قيل: رجز البعير رجزا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-11-17",
+  "lafz": "وَلِيَرۡبِطَ",
+  "root": "ر-ب-ط",
+  "locations": [
+   "8:11:17"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "ليشد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص338",
+    "text": "ربط الفرس: شده بالمكان للحفظ",
     "voice": "own",
     "verified": "auto"
    }
@@ -623,6 +753,14 @@
     "text": "أصابع، واحدها بنانة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "طرف، ومفصل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَنَانࣲ»."
    }
   ]
  },
@@ -691,6 +829,13 @@
     "text": "الزحف: تقارب القوم إلى القوم في الحرب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "متقاربين منكم، مجتمعين؛ كأنهم لكثرتهم يزحفون.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -698,6 +843,35 @@
     "book": "raghib_mufradat",
     "loc": "ص379",
     "text": "أصل الزحف: انبعاث مع جر الرجل، كانبعاث الصبي قبل أن يمشي وكالبعير إذا أعيا فجر فرسنه، وكالعسكر إذا كثر فيعثر انبعاثه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-15-11",
+  "lafz": "ٱلۡأَدۡبَارَ",
+  "root": "د-ب-ر",
+  "locations": [
+   "8:15:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "الظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص306",
+    "text": "دبر الشيء: خلاف القبل، وكني بهما عن",
     "voice": "own",
     "verified": "auto"
    }
@@ -720,6 +894,14 @@
     "text": "أي مائلا إليه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص70",
+    "text": "مظهرا الفرار؛ خدعة، ثم يكر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُتَحَرِّفࣰا لِّقِتَالٍ»."
    }
   ],
   "ishtiqaq": [
@@ -763,6 +945,14 @@
     "text": "أي منضما إلى جماعة. يقال: تحوز وتحيز وانحاز بمعنى واحد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "منحازا إلى جماعة المسلمين؛ سواء كانوا سرية فانحازوا للجيش أو انحازوا للإمام الأعظم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُتَحَيِّزًا إِلَىٰ فِئَةࣲ»."
    }
   ]
  },
@@ -784,6 +974,34 @@
     "text": "أي: رجع بغضب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "رجع.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَآءَ»."
+   }
+  ]
+ },
+ {
+  "id": "8-16-20",
+  "lafz": "ٱلۡمَصِيرُ",
+  "root": "ص-ي-ر",
+  "locations": [
+   "8:16:20"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "المرجع، والمآل.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -802,6 +1020,56 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج1/ص244–245",
     "text": "مجازه: ما ظفرت ولا أصبت ولكن الله أيدك وأظفرك وأصاب بك ونصرك ويقال: رمى الله لك، أي نصرك الله وصنع لك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-17-13",
+  "lafz": "وَلِيُبۡلِيَ ٱلۡمُؤۡمِنِينَ",
+  "root": "ب-ل-و",
+  "locations": [
+   "8:17:13",
+   "8:17:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "لينعم عليهم بالنصر والأجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-18-4",
+  "lafz": "مُوهِنُ",
+  "root": "و-ه-ن",
+  "locations": [
+   "8:18:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "مضعف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص887",
+    "text": "الوهن: ضعف من حيث الخلق، أو الخلق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -853,6 +1121,13 @@
     "text": "أي: إن طلبتم الظفر أو طلبتم الفتاح- أي: الحكم أو طلبتم مبدأ الخيرات- فقد جاءكم ذلك بمجيء النبي صلى الله عليه وسلم",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "تطلبوا - أيها الكفار - من الله أن يوقع بأسه بالظالمين.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -883,6 +1158,14 @@
     "text": "مجازها: جماعتكم",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "جماعتكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فِئَتُكُمۡ»."
    }
   ]
  },
@@ -993,6 +1276,13 @@
     "text": "عما بعث رسوله صلى الله عليه وسلم من الدين.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "الذين سدت آذانهم عن سماع الحق.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1020,6 +1310,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص178",
     "text": "يعني الذين لا يتكلمون بخير ولا يفعلونه. والبكم: الخرس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "الذين خرست ألسنتهم عن النطق بالحق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1191,6 +1488,64 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَٱتَّقُواْ فِتۡنَةࣰ لَّا تُصِيبَنَّ ٱلَّذِينَ ظَلَمُواْ مِنكُمۡ خَآصَّةࣰۖ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "محنة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فِتۡنَةࣰ»."
+   }
+  ]
+ },
+ {
+  "id": "8-26-10",
+  "lafz": "يَتَخَطَّفَكُمُ",
+  "root": "خ-ط-ف",
+  "locations": [
+   "8:26:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "يأخذكم الكفار بسرعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص286",
+    "text": "الخطف والاختطاف: الاختلاس بالسرعة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-26-12",
+  "lafz": "فَـَٔاوَىٰكُمۡ",
+  "root": "أ-و-ي",
+  "locations": [
+   "8:26:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "أسكنكم المدينة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَـَٔاوَىٰكُمۡ»."
    }
   ]
  },
@@ -1218,6 +1573,35 @@
     "book": "raghib_mufradat",
     "loc": "ص90",
     "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-28-5",
+  "lafz": "فِتۡنَةࣱ",
+  "root": "ف-ت-ن",
+  "locations": [
+   "8:28:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "اختبار، وابتلاء؛ أتطيعونه، وتشكرونه، أم تنشغلون بها عنه؟",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص623",
+    "text": "أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1254,6 +1638,13 @@
     "text": "أي: نورا وتوفيقا على قلوبكم يفرق به بين الحق والباطل، فكان الفرقان هاهنا كالسكينة والروح في غيره",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص71",
+    "text": "مخرجا، ونجاة، وهداية، ونورا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1261,6 +1652,64 @@
     "book": "raghib_mufradat",
     "loc": "ص632",
     "text": "الفرق يقارب الفلق لكن الفلق يقال اعتبارا بالانشقاق، والفرق يقال اعتبارا بالانفصال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-29-10",
+  "lafz": "وَيُكَفِّرۡ",
+  "root": "ك-ف-ر",
+  "locations": [
+   "8:29:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "يمح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص714",
+    "text": "الكفر في اللغة: ستر الشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-29-13",
+  "lafz": "وَيَغۡفِرۡ",
+  "root": "غ-ف-ر",
+  "locations": [
+   "8:29:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "يستر فلا يؤاخذ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص609",
+    "text": "الغفر: إلباس ما يصونه عن الدنس",
     "voice": "own",
     "verified": "auto"
    }
@@ -1303,6 +1752,13 @@
     "text": "أي ليحبسوك، يقال: رماه فأثبته، إذا حبسه. ومريض مثبت: أي لا حركة به [زه] والمكر: الخديعة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "ليحبسوك.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1310,6 +1766,36 @@
     "book": "raghib_mufradat",
     "loc": "ص171",
     "text": "الثبات ضد الزوال، يقال: ثبت يثبت ثباتا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-31-16",
+  "lafz": "أَسَٰطِيرُ",
+  "root": "س-ط-ر",
+  "locations": [
+   "8:31:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "أكاذيب، وحكايات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَسَٰطِيرُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص409",
+    "text": "السطر والسطر: الصف من الكتابة",
     "voice": "own",
     "verified": "auto"
    }
@@ -1399,6 +1885,26 @@
   ]
  },
  {
+  "id": "8-35-7",
+  "lafz": "مُكَآءࣰ",
+  "root": "م-ك-و",
+  "locations": [
+   "8:35:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "صفيرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "8-35-8",
   "lafz": "وَتَصۡدِيَةࣰۚ",
   "root": "ص-د-ي",
@@ -1450,6 +1956,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص176",
     "text": "هي التصفيق، وهو أن يضرب بإحدى يديه على الأخرى فيخرج بينهما صوت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "تصفيقا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1506,6 +2019,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص176",
     "text": "ندامة واغتماما على ما فات ولا يمكن ارتجاعه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "ندامة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1623,6 +2143,71 @@
     "text": "أي يجمعه بعضه فوق بعض.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "فيجعله ملقى بعضه فوق بعض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-38-10",
+  "lafz": "سَلَفَ",
+  "root": "س-ل-ف",
+  "locations": [
+   "8:38:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "سبق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص420",
+    "text": "السلف: المتقدم، قال تعالى: فجعلناهم سلفا ومثلا للآخرين [الزخرف/ 56]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-39-5",
+  "lafz": "فِتۡنَةࣱ",
+  "root": "ف-ت-ن",
+  "locations": [
+   "8:39:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "شرك، وصد عن سبيل الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص623",
+    "text": "أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -1650,6 +2235,57 @@
     "book": "raghib_mufradat",
     "loc": "ص615",
     "text": "الغنم معروف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-41-11",
+  "lafz": "ٱلۡقُرۡبَىٰ",
+  "root": "ق-ر-ب",
+  "locations": [
+   "8:41:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "قرابة رسول الله ﷺ، وهم: بنو هاشم، وبنو المطلب، جعل الخمس لهم مكان الصدقة؛ فإنها لا تحل لهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلِذِي ٱلۡقُرۡبَىٰ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص663",
+    "text": "القرب والبعد يتقابلان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-41-14",
+  "lafz": "وَٱبۡنِ ٱلسَّبِيلِ",
+  "root": "ب-ن-ي",
+  "locations": [
+   "8:41:14",
+   "8:41:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "المسافر، المنقطع.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1714,6 +2350,35 @@
   ]
  },
  {
+  "id": "8-41-28",
+  "lafz": "ٱلۡجَمۡعَانِۗ",
+  "root": "ج-م-ع",
+  "locations": [
+   "8:41:28"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "جمع المؤمنين، وجمع الكافرين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص201",
+    "text": "الجمع: ضم الشيء بتقريب بعضه من بعض",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "8-42-3",
   "lafz": "بِٱلۡعُدۡوَةِ",
   "root": "ع-د-و",
@@ -1760,6 +2425,94 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «إِذۡ أَنتُم بِٱلۡعُدۡوَةِ ٱلدُّنۡيَا وَهُم بِٱلۡعُدۡوَةِ ٱلۡقُصۡوَىٰ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "بجانب الوادي الأقرب إلى المدينة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِٱلۡعُدۡوَةِ ٱلدُّنۡيَا»."
+   }
+  ]
+ },
+ {
+  "id": "8-42-6",
+  "lafz": "بِٱلۡعُدۡوَةِ ٱلۡقُصۡوَىٰ",
+  "root": "ع-د-و",
+  "locations": [
+   "8:42:6",
+   "8:42:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص72",
+    "text": "بجانب الوادي الأبعد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-42-8",
+  "lafz": "وَٱلرَّكۡبُ",
+  "root": "ر-ك-ب",
+  "locations": [
+   "8:42:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "عير قريش التي فيها تجارتهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص363",
+    "text": "الركوب في الأصل: كون الإنسان على ظهر حيوان",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-42-9",
+  "lafz": "أَسۡفَلَ",
+  "root": "س-ف-ل",
+  "locations": [
+   "8:42:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "قريبا من ساحل البحر الأحمر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَسۡفَلَ مِنكُمۡۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص413",
+    "text": "السفل: ضد العلو، وسفل فهو سافل",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -1795,6 +2548,93 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص177",
     "text": "أي في نومك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-43-10",
+  "lafz": "لَّفَشِلۡتُمۡ",
+  "root": "ف-ش-ل",
+  "locations": [
+   "8:43:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "لجبنتم، وترددتم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص637",
+    "text": "الفشل: ضعف مع جبن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-43-16",
+  "lafz": "سَلَّمَۚ",
+  "root": "س-ل-م",
+  "locations": [
+   "8:43:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "وقاكم من الفشل، ونجاكم من عاقبته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص421",
+    "text": "السلم والسلامة: التعري من الآفات الظاهرة والباطنة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-46-6",
+  "lafz": "فَتَفۡشَلُواْ",
+  "root": "ف-ش-ل",
+  "locations": [
+   "8:46:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "تضعفوا، وتجبنوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص637",
+    "text": "الفشل: ضعف مع جبن.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1859,6 +2699,76 @@
   ]
  },
  {
+  "id": "8-47-7",
+  "lafz": "بَطَرࣰا",
+  "root": "ب-ط-ر",
+  "locations": [
+   "8:47:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "كبرا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص129",
+    "text": "البطر: دهش يعتري الإنسان من سوء احتمال النعمة وقلة القيام بحقها، وصرفها إلى غير وجهها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-48-14",
+  "lafz": "جَارࣱ",
+  "root": "ج-و-ر",
+  "locations": [
+   "8:48:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "ناصركم، ومجيركم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَارࣱ لَّكُمۡۖ»."
+   }
+  ]
+ },
+ {
+  "id": "8-48-17",
+  "lafz": "تَرَآءَتِ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "8:48:17"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "تقابلت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "8-48-19",
   "lafz": "نَكَصَ",
   "root": "ن-ك-ص",
@@ -1901,6 +2811,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص177",
     "text": "أي رجع القهقرى.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "رجع مدبرا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2020,6 +2937,14 @@
     "text": "كعادتهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "كعادة، وسنة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَدَأۡبِ»."
    }
   ],
   "ishtiqaq": [
@@ -2100,6 +3025,35 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلَّذِينَ كَفَرُواْ»."
+   }
+  ]
+ },
+ {
+  "id": "8-57-2",
+  "lafz": "تَثۡقَفَنَّهُمۡ",
+  "root": "ث-ق-ف",
+  "locations": [
+   "8:57:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "تجدنهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص173",
+    "text": "الثقف: الحذق في إدراك الشيء وفعله",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -2207,6 +3161,14 @@
     "text": "طرد بهم من وراءهم من أعدائك أي افعل بهم فعلا من القتل يفرق بهم من وراءهم. ويقال: شرد بهم: سمع بهم بلغة قريش.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "أنزل بهم عذابا يخوف من وراءهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَشَرِّدۡ بِهِم مَّنۡ خَلۡفَهُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -2265,6 +3227,13 @@
     "text": "أي ألق عهدهم إليه، وآذنهم بالحرب ولا تأخذهم على غرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "فاطرح عهدهم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -2274,6 +3243,27 @@
     "text": "النبذ: إلقاء الشيء وطرحه لقلة الاعتداد به",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-58-9",
+  "lafz": "سَوَآءٍۚ",
+  "root": "س-و-ي",
+  "locations": [
+   "8:58:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "لتكونوا وإياهم مستوين في العلم بطرحه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَلَىٰ سَوَآءٍۚ»."
    }
   ]
  },
@@ -2315,6 +3305,35 @@
     "book": "raghib_mufradat",
     "loc": "ص231",
     "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-59-5",
+  "lafz": "سَبَقُوٓاْۚ",
+  "root": "س-ب-ق",
+  "locations": [
+   "8:59:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "فاتوا، ونجوا من عذاب الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص395",
+    "text": "أصل السبق: التقدم في السير، نحو: فالسابقات سبقا [النازعات/ 4]، والاستباق: التسابق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2479,6 +3498,14 @@
     "text": "مالوا إلى الصلح. والسلم، بسكون اللام وفتح السين وكسرها: الإسلام، والصلح. والسلم: الدلو العظيمة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص73",
+    "text": "مالوا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَنَحُواْ»."
    }
   ],
   "ishtiqaq": [
@@ -2486,6 +3513,64 @@
     "book": "raghib_mufradat",
     "loc": "ص206",
     "text": "الجناح: جناح الطائر، يقال: جنح الطائر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-61-4",
+  "lafz": "فَٱجۡنَحۡ",
+  "root": "ج-ن-ح",
+  "locations": [
+   "8:61:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "مل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص206",
+    "text": "الجناح: جناح الطائر، يقال: جنح الطائر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-62-6",
+  "lafz": "حَسۡبَكَ",
+  "root": "ح-س-ب",
+  "locations": [
+   "8:62:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "كافيك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
     "voice": "own",
     "verified": "auto"
    }
@@ -2542,6 +3627,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص177",
     "text": "حرض وحضض وحث بمعنى واحد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "حث.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2651,6 +3743,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص177",
     "text": "يغلب على كثير من الأرض، ويبالغ في قتل أعدائه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "يبالغ في القتل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2763,6 +3862,56 @@
     "book": "raghib_mufradat",
     "loc": "ص615",
     "text": "الغنم معروف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-71-9",
+  "lafz": "فَأَمۡكَنَ",
+  "root": "م-ك-ن",
+  "locations": [
+   "8:71:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "أقدرك عليهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَأَمۡكَنَ مِنۡهُمۡۗ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص772",
+    "text": "المكان عند أهل اللغة: الموضع الحاوي للشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "8-72-12",
+  "lafz": "ءَاوَواْ",
+  "root": "أ-و-ي",
+  "locations": [
+   "8:72:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "أنزلوا المهاجرين في دورهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2903,6 +4052,14 @@
     "text": "الواحد منه \"ذو\" من غير لفظه وهو و\"ذو\" واحد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص74",
+    "text": "ذوو القرابات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأُوْلُواْ ٱلۡأَرۡحَامِ»."
    }
   ],
   "ishtiqaq": [

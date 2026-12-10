@@ -31,6 +31,35 @@
   ]
  },
  {
+  "id": "96-2-4",
+  "lafz": "عَلَقٍ",
+  "root": "ع-ل-ق",
+  "locations": [
+   "96:2:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "قطعة دم غليظ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص579",
+    "text": "مضنة لما يتعلق به، والمعقل: جبل أو حصن يعتقل به، والعقال: داء يعرض في قوائم الخيل، والعقل: اصطكاك فيها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "96-4-2",
   "lafz": "عَلَّمَ",
   "root": "ع-ل-م",
@@ -60,6 +89,26 @@
   ]
  },
  {
+  "id": "96-6-1",
+  "lafz": "كَلَّآ",
+  "root": null,
+  "locations": [
+   "96:6:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "حقا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "96-6-3",
   "lafz": "ٱلۡإِنسَٰنَ لَيَطۡغَىٰٓ",
   "root": "أ-ن-س",
@@ -77,6 +126,14 @@
     "text": "أي يطغى أن رأى نفسه استغنى.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "ليتجاوز الحد في العصيان، والكبر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَيَطۡغَىٰٓ»."
    }
   ],
   "ishtiqaq": [
@@ -86,6 +143,28 @@
     "text": "والجن، وهم بالإضافة إلى الله تعالى منفعلة",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-7-2",
+  "lafz": "رَّءَاهُ ٱسۡتَغۡنَىٰٓ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "96:7:2",
+   "96:7:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "بسبب أن رأى نفسه مستغنيا بماله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن رَّءَاهُ ٱسۡتَغۡنَىٰٓ»."
    }
   ]
  },
@@ -113,6 +192,13 @@
     "text": "المرجع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "الرجوع، والمصير.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -120,6 +206,56 @@
     "book": "raghib_mufradat",
     "loc": "ص342",
     "text": "الرجوع: العود إلى ما كان منه البدء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-9-1",
+  "lafz": "أَرَءَيۡتَ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "96:9:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "ألا تعجب!!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَرَءَيۡتَ»."
+   }
+  ]
+ },
+ {
+  "id": "96-13-4",
+  "lafz": "وَتَوَلَّىٰٓ",
+  "root": "و-ل-ي",
+  "locations": [
+   "96:13:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "أعرض عن الإيمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
     "voice": "own",
     "verified": "auto"
    }
@@ -178,6 +314,14 @@
     "text": "نأخذن بناصيته إلى النار، يقال: سفعت بالشيء إذا أخذته وجذبته جذبا شديدا. [74/ ب] والناصية: شعر مقدم الرأس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "لناخذنه أخذا عنيفا فنطرحه في النار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَنَسۡفَعَۢا»."
    }
   ],
   "ishtiqaq": [
@@ -212,6 +356,55 @@
     "book": "samin_umda",
     "loc": "ج3/ص382",
     "text": "أي كاذب صاحبها خاطئ، فنسب الكذب إليها مبالغة نحو: نهاره صائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-16-3",
+  "lafz": "خَاطِئَةࣲ",
+  "root": "خ-ط-أ",
+  "locations": [
+   "96:16:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "آثمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص287",
+    "text": "الخطأ: العدول عن الجهة، وذلك أضرب: أحدها: أن تريد غير ما تحسن إرادته فتفعله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-17-1",
+  "lafz": "فَلۡيَدۡعُ",
+  "root": "د-ع-و",
+  "locations": [
+   "96:17:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "فليحضر، وليناد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -262,6 +455,13 @@
     "text": "مجلسه، والجمع النوادي، والمعنى فليدع أهل ناديه، كما قال جل وعز: وسئل القرية: أي أهل القرية.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "أهل مجلسه من قومه، وعشيرته.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -308,6 +508,62 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص348",
     "text": "واحدهم زبني، مأخوذ من الزبن، وهو الدفع كأنهم يدفعون أهل النار إليها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "ملائكة العذاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-19-1",
+  "lafz": "كَلَّا",
+  "root": null,
+  "locations": [
+   "96:19:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "ليس الأمر على ما يظن أبو جهل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "96-19-5",
+  "lafz": "وَٱقۡتَرِب۩",
+  "root": "ق-ر-ب",
+  "locations": [
+   "96:19:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص412",
+    "text": "ادن منه بالطاعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص663",
+    "text": "القرب والبعد يتقابلان.",
     "voice": "own",
     "verified": "auto"
    }

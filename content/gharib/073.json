@@ -51,6 +51,13 @@
     "text": "الملتف في ثيابه، وأصله المتزمل، فأدغمت التاء في الزاي.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أصلها: المتزمل، أي: المتلفف بثيابه.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -115,6 +122,14 @@
     "text": "الترتيل في القراءة: التبيين لها كأنه يفصل بين الحرف والحرف، ومنه قيل: ثغر رتل ورتل: إذا كان مفلجا لم يلصق بعض الأسنان على بعض، ولا يركب بعضها بعضا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "اقرا بتؤدة وتمهل؛ مبينا الحروف والوقوف.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَرَتِّلِ»."
    }
   ],
   "ishtiqaq": [
@@ -145,6 +160,14 @@
     "text": "أي ثقيل الفرائض والحدود.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "عظيما، مشتملا على الأوامر والنواهي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ثَقِيلًا»."
    }
   ]
  },
@@ -194,6 +217,14 @@
     "text": "ساعاته، من نشأت: أي ابتدأت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "العبادة التي تنشأ في جوف الليل بعد النوم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نَاشِئَةَ ٱلَّيۡلِ»."
    }
   ],
   "ishtiqaq": [
@@ -244,6 +275,14 @@
     "text": "أثبت قياما، يعني أن ناشئة الليل أوطأ للقيام وأسهل على المصلي من ساعات النهار لأن النهار خلق لتصرف العباد فيه، والليل خلق للنوم وللراحة والخلوة من العمل، فالعبادة فيه أسهل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أشد تاثيرا في القلب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «هِيَ أَشَدُّ وَطۡـࣰٔا»."
    }
   ]
  },
@@ -291,6 +330,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص326",
     "text": "أصح قولا لهدأة الناس وسكون الأصوات.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أبين قولا؛ لحضور القلب، وقلة الشواغل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -351,6 +397,14 @@
     "text": "أي متصرفا فيما تريد، أي لك في النهار ما يقضي حوائجك. وقرئت سبخا بالخاء المعجمة أي سعة، يقال: سبخي قطنك: أي وسعيه ونفشيه. والتسبيخ: التخفيف أيضا، يقال: اللهم سبخ عنه الحمى: أي خفف.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "تصرفا، وتقلبا في مصالحك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَبۡحࣰا»."
    }
   ],
   "ishtiqaq": [
@@ -408,6 +462,13 @@
     "text": "انقطع إليه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "انقطع لعبادته.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -415,6 +476,116 @@
     "book": "raghib_mufradat",
     "loc": "ص107",
     "text": "قال تعالى: وتبتل إليه تبتيلا [المزمل/ 8] أي: انقطع في العبادة وإخلاص النية انقطاعا يختص به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-9-9",
+  "lafz": "وَكِيلࣰا",
+  "root": "و-ك-ل",
+  "locations": [
+   "73:9:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "تفوض أمورك إليه، وتعتمد عليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص882",
+    "text": "التوكيل: أن تعتمد على غيرك وتجعله نائبا عنك، والوكيل فعيل بمعنى المفعول.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-10-6",
+  "lafz": "هَجۡرࣰا جَمِيلࣰا",
+  "root": "ه-ج-ر",
+  "locations": [
+   "73:10:6",
+   "73:10:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أعرض عنهم؛ تاركا الانتقام منهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص833",
+    "text": "الهجر والهجران: مفارقة الإنسان غيره، إما بالبدن، أو باللسان، أو بالقلب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-11-4",
+  "lafz": "ٱلنَّعۡمَةِ",
+  "root": "ن-ع-م",
+  "locations": [
+   "73:11:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أصحاب النعيم والترف.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُوْلِي ٱلنَّعۡمَةِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص814",
+    "text": "النعمة: الحالة الحسنة، وبناء النعمة بناء الحالة التي يكون عليها الإنسان كالجلسة والركبة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-11-5",
+  "lafz": "وَمَهِّلۡهُمۡ قَلِيلًا",
+  "root": "م-ه-ل",
+  "locations": [
+   "73:11:5",
+   "73:11:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "أجلهم زمنا قليلا بتاخير العذاب عنهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -463,6 +634,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص326",
     "text": "قيودا، ويقال: أغلالا، واحدها نكل.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "قيودا ثقيلة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -544,6 +722,63 @@
     "text": "أي تغص به الحلوق فلا يسوغ.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "ينشب في الحلوق، لا يستساغ؛ لكراهته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَا غُصَّةࣲ»."
+   }
+  ]
+ },
+ {
+  "id": "73-14-2",
+  "lafz": "تَرۡجُفُ",
+  "root": "ر-ج-ف",
+  "locations": [
+   "73:14:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "تضطرب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص344",
+    "text": "الرجف: الاضطراب الشديد، يقال: رجفت الأرض ورجف البحر، وبحر رجاف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-14-7",
+  "lafz": "كَثِيبࣰا",
+  "root": "ك-ث-ب",
+  "locations": [
+   "73:14:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص371",
+    "text": "رملا مجتمعا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -608,6 +843,13 @@
     "text": "رملا سائلا. يقال لكل ما أرسلته من يدك من رمل أو تراب أو نحو ذلك: هلته، يعني أن الجبال فتتت من زلزلتها حتى صارت كالرمل المذرى.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "سائلا متناثرا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -640,6 +882,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص327",
     "text": "أي شديدا، بلغة حمير متخما لا يستمرأ.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "شديدا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -736,6 +985,14 @@
     "text": "متشقق به، أي باليوم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "متصدعة في يوم القيامة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُنفَطِرُۢ بِهِۦۚ»."
    }
   ],
   "ishtiqaq": [
@@ -743,6 +1000,35 @@
     "book": "raghib_mufradat",
     "loc": "ص640",
     "text": "أصل الفطر: الشق طولا، يقال: فطر فلان كذا فطرا، وأفطر هو فطورا، وانفطر انفطارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-18-6",
+  "lafz": "مَفۡعُولًا",
+  "root": "ف-ع-ل",
+  "locations": [
+   "73:18:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "واقعا لا محالة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص640",
+    "text": "من الأفعال، فقوله: فطرت الله التي فطر الناس عليها [الروم/ 30]، فإشارة منه تعالى إلى ما فطر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -770,6 +1056,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًا»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "طريقا بالطاعة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَبِيلًا»."
    }
   ],
   "ishtiqaq": [
@@ -777,6 +1071,35 @@
     "book": "raghib_mufradat",
     "loc": "ص471",
     "text": "الشيء قيل: هو الذي يصح أن يعلم ويخبر عنه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-5",
+  "lafz": "تَقُومُ",
+  "root": "ق-و-م",
+  "locations": [
+   "73:20:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "تصلي متهجدا من الليل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص690",
+    "text": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
     "voice": "own",
     "verified": "auto"
    }
@@ -797,6 +1120,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص274",
     "text": "أقرب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "أقل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -822,6 +1152,14 @@
     "text": "لن تطيقوه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "لن يمكنكم قيام الليل كله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَّن تُحۡصُوهُ»."
    }
   ],
   "ishtiqaq": [
@@ -829,6 +1167,95 @@
     "book": "raghib_mufradat",
     "loc": "ص580",
     "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-24",
+  "lafz": "فَتَابَ",
+  "root": "ت-و-ب",
+  "locations": [
+   "73:20:24"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "خفف عليكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَتَابَ عَلَيۡكُمۡۖ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص169",
+    "text": "التوب: ترك الذنب على أجمل الوجوه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-40",
+  "lafz": "يَبۡتَغُونَ",
+  "root": "ب-غ-ي",
+  "locations": [
+   "73:20:40"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "يطلبون بالتنقل في الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص136",
+    "text": "البغي: طلب تجاوز الاقتصاد فيما يتحرى",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-42",
+  "lafz": "فَضۡلِ",
+  "root": "ف-ض-ل",
+  "locations": [
+   "73:20:42"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "رزق الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَضۡلِ ٱللَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص639",
+    "text": "الفضل: الزيادة عن الاقتصاد، وذلك ضربان: محمود: كفضل العلم والحلم، ومذموم: كفضل الغضب على ما يجب أن يكون عليه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -858,6 +1285,65 @@
     "book": "raghib_mufradat",
     "loc": "ص891",
     "text": "اليسر: ضد العسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-57",
+  "lafz": "وَأَقۡرِضُواْ",
+  "root": "ق-ر-ض",
+  "locations": [
+   "73:20:57"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "تصدقوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص666",
+    "text": "القرض: ضرب من القطع، وسمي قطع المكان وتجاوزه قرضا، كما سمي قطعا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "73-20-59",
+  "lafz": "قَرۡضًا حَسَنࣰاۚ",
+  "root": "ق-ر-ض",
+  "locations": [
+   "73:20:59",
+   "73:20:60"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص372",
+    "text": "صدقة باخلاص، وطيب نفس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص666",
+    "text": "القرض: ضرب من القطع، وسمي قطع المكان وتجاوزه قرضا، كما سمي قطعا.",
     "voice": "own",
     "verified": "auto"
    }

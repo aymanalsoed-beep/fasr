@@ -58,6 +58,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «إِذَا هَوَىٰ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "قسم بالثريا إذا غابت.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلنَّجۡمِ إِذَا هَوَىٰ»."
    }
   ],
   "ishtiqaq": [
@@ -67,6 +75,48 @@
     "text": "أصل النجم: الكوكب الطالع، وجمعه:",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-2-2",
+  "lafz": "ضَلَّ",
+  "root": "ض-ل-ل",
+  "locations": [
+   "53:2:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "ما حاد عن الحق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَا ضَلَّ»."
+   }
+  ]
+ },
+ {
+  "id": "53-2-5",
+  "lafz": "غَوَىٰ",
+  "root": "غ-و-ي",
+  "locations": [
+   "53:2:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "ما اعتقد باطلا قط.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَا غَوَىٰ»."
    }
   ]
  },
@@ -96,6 +146,27 @@
     "book": "raghib_mufradat",
     "loc": "ص811",
     "text": "[النطق في التعارف: الأصوات المقطعة التي يظهرها اللسان وتعيها الآذان].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-4-1",
+  "lafz": "إِنۡ هُوَ",
+  "root": null,
+  "locations": [
+   "53:4:1",
+   "53:4:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "أي: القرآن، والسنة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -146,6 +217,14 @@
     "text": "يعني به جبريل عليه السلام.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "ملك شديد القوة؛ وهو جبريل عليه السلام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «شَدِيدُ ٱلۡقُوَىٰ»."
    }
   ]
  },
@@ -202,6 +281,14 @@
     "text": "أي قوة. وأصل المرة الفتل. ويقال: إنه لذو مرة، إذا كان ذا رأي محكم. ويقال: فرس ممر: أي موثق الخلق. وحبل ممر: محكم الفتل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "صاحب قوة، ومنظر حسن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذُو مِرَّةࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -209,6 +296,47 @@
     "book": "raghib_mufradat",
     "loc": "ص763",
     "text": "المرور: المضي والاجتياز بالشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-6-3",
+  "lafz": "فَٱسۡتَوَىٰ",
+  "root": "س-و-ي",
+  "locations": [
+   "53:6:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "ظهر مستويا على صورته الحقيقية للرسول صلى الله عليه وسلم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-7-2",
+  "lafz": "بِٱلۡأُفُقِ ٱلۡأَعۡلَىٰ",
+  "root": "أ-ف-ق",
+  "locations": [
+   "53:7:2",
+   "53:7:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "أفق الشمس عند مطلعها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -232,6 +360,14 @@
     "text": "أي قدر قوسين عربيتين.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "اقترب جبريل عليه السلام من نبينا محمد صلى الله عليه وسلم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «دَنَا»."
    }
   ]
  },
@@ -272,6 +408,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص304",
     "text": "أي قدر قوسين عربيتين.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "كان دنوه مقدار قوسين.",
     "voice": "own",
     "verified": "auto"
    }
@@ -318,6 +461,14 @@
     "text": "عن الله عز وجل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "عبد الله؛ وهو نبينا محمد صلى الله عليه وسلم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَبۡدِهِۦ»."
    }
   ]
  },
@@ -393,6 +544,44 @@
     "text": "أتجادلونه. وتمرونه: تجحدونه وتستخرجون غضبه، من: مريت الناقة، إذا حلبتها واستخرجت لبنها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "أتكذبون محمدا صلى الله عليه وسلم؛ فتجادلونه؟!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَفَتُمَٰرُونَهُۥ»."
+   }
+  ]
+ },
+ {
+  "id": "53-13-3",
+  "lafz": "نَزۡلَةً أُخۡرَىٰ",
+  "root": "ن-ز-ل",
+  "locations": [
+   "53:13:3",
+   "53:13:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص311",
+    "text": "مرة أخرى في صورته الخلقية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص799",
+    "text": "النزول في الأصل هو انحطاط من علو.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -413,6 +602,14 @@
     "text": "أي التي تنتهي إليها أعمال العباد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "شجرة نبق في السماء السابعة، ينتهي إليها ما يعرج به من الأرض، وينتهي إليها ما يهبط به من فوقها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سِدۡرَةِ ٱلۡمُنتَهَىٰ»."
    }
   ]
  },
@@ -477,6 +674,14 @@
     "text": "أي لم ير إلى ما هو حق في نفسه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "ما مال بصره يمينا، ولا شمالا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَا زَاغَ ٱلۡبَصَرُ»."
    }
   ],
   "ishtiqaq": [
@@ -506,6 +711,35 @@
     "text": "ما زاد ولا جاوز.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "ما جاوز ما أمر برؤيته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَا طَغَىٰ»."
+   }
+  ]
+ },
+ {
+  "id": "53-18-2",
+  "lafz": "رَأَىٰ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "53:18:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "ليلة المعراج.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَقَدۡ رَأَىٰ»."
    }
   ]
  },
@@ -562,6 +796,14 @@
     "text": "أصنام من حجارة كانت في جوف الكعبة يعبدونها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "أسماء أصنام كانوا يعبدونها في الجاهلية.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱللَّٰتَ وَٱلۡعُزَّىٰ»."
    }
   ]
  },
@@ -582,6 +824,14 @@
     "text": "صنم .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "اسم صنم كانوا يعبدونه في الجاهلية.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَنَوٰةَ»."
    }
   ]
  },
@@ -668,6 +918,13 @@
     "text": "ناقصة، وقيل: جائرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "جائرة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -692,6 +949,14 @@
     "text": "أي حجة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "حجة تصدق دعواكم فيها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سُلۡطَٰنٍۚ»."
    }
   ],
   "ishtiqaq": [
@@ -720,6 +985,86 @@
     "book": "sijistani_nuzha",
     "loc": "ص491",
     "text": "هوى النفس: مقصور، يعني ما تحبه، وتميل إليه. والهواء، ممدود ما بين السماء والأرض، وكل منخرق ممدود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-26-7",
+  "lafz": "تُغۡنِي",
+  "root": "غ-ن-ي",
+  "locations": [
+   "53:26:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "لا تنفع.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا تُغۡنِي»."
+   }
+  ]
+ },
+ {
+  "id": "53-31-16",
+  "lafz": "بِٱلۡحُسۡنَى",
+  "root": "ح-س-ن",
+  "locations": [
+   "53:31:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "بالجنة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص235",
+    "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-32-5",
+  "lafz": "وَٱلۡفَوَٰحِشَ",
+  "root": "ف-ح-ش",
+  "locations": [
+   "53:32:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "ما عظم قبحه من الكبائر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱلۡفَوَٰحِشَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص626",
+    "text": "الفحش والفحشاء والفاحشة: ما عظم قبحه من الأفعال والأقوال",
     "voice": "own",
     "verified": "auto"
    }
@@ -770,6 +1115,13 @@
     "text": "هي صغار الذنوب. ويقال: اللمم: أن يلم بالذنب ثم لا يعود.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "الذنوب الصغار التي لا يصر صاحبها عليها، أو يلم بها العبد على وجه الندرة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -797,6 +1149,28 @@
     "text": "واحدها جنين .",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-32-26",
+  "lafz": "تُزَكُّوٓاْ أَنفُسَكُمۡۖ",
+  "root": "ز-ك-و",
+  "locations": [
+   "53:32:26",
+   "53:32:27"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "لا تمدحوها، وتصفوها بالتقوى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا تُزَكُّوٓاْ أَنفُسَكُمۡۖ»."
    }
   ]
  },
@@ -836,6 +1210,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص304–305",
     "text": "قطع عطيته ويئس من خيره، مأخوذ من كدية الركية",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "توقف عن العطاء، وقطع معروفه بخلا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -890,6 +1271,67 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص429",
     "text": "أي بلغ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-38-2",
+  "lafz": "تَزِرُ وَازِرَةࣱ",
+  "root": "و-ز-ر",
+  "locations": [
+   "53:38:2",
+   "53:38:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "أنه لا تحمل نفس آثمة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَلَّا تَزِرُ وَازِرَةࣱ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص867",
+    "text": "الوزر: الملجأ الذي يلتجأ إليه من الجبل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-38-4",
+  "lafz": "وِزۡرَ أُخۡرَىٰ",
+  "root": "و-ز-ر",
+  "locations": [
+   "53:38:4",
+   "53:38:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "إثم نفس أخرى.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص867",
+    "text": "الوزر: الملجأ الذي يلتجأ إليه من الجبل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -996,6 +1438,13 @@
     "text": "أي نهاية الأمور",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص312",
+    "text": "انتهاء جميع خلقه يوم القيامة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -1079,6 +1528,13 @@
     "text": "أي الخلق الثاني للبعث يوم القيامة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "إعادة خلقهم بعد فنائهم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1136,6 +1592,14 @@
     "text": "جعل لهم قنية: أي أصل مال.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "ملكهم الأموال، وأرضاهم بما أعطاهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَغۡنَىٰ وَأَقۡنَىٰ»."
    }
   ]
  },
@@ -1163,6 +1627,13 @@
     "text": "كوكب معروف كان الناس في الجاهلية يعبدونها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "نجم مضيء كان أهل الجاهلية يعبدونه من دون الله.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1172,6 +1643,57 @@
     "text": "الشعر معروف، وجمعه أشعار قال الله تعالى: ومن أصوافها وأوبارها وأشعارها [النحل/ 80]",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-50-3",
+  "lafz": "عَادًا ٱلۡأُولَىٰ",
+  "root": "ع-و-د",
+  "locations": [
+   "53:50:3",
+   "53:50:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "قوم هود عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص593",
+    "text": "العود: الرجوع إلى الشيء بعد الانصراف عنه إما انصرافا بالذات، أو بالقول والعزيمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-51-1",
+  "lafz": "وَثَمُودَاْ",
+  "root": null,
+  "locations": [
+   "53:51:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "قوم صالح عليه السلام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَثَمُودَاْ»."
    }
   ]
  },
@@ -1228,6 +1750,13 @@
     "text": "المؤتفكة: المخسوف بها. وأهوى: جعلها تهوي.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "مدائن قوم لوط عليه السلام، سميت بذلك؛ لأن الله قلبها على أهلها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1235,6 +1764,26 @@
     "book": "raghib_mufradat",
     "loc": "ص79",
     "text": "الإفك: كل مصروف عن وجهه الذي يحق أن يكون عليه، ومنه قيل للرياح العادلة عن المهاب: مؤتفكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-53-2",
+  "lafz": "أَهۡوَىٰ",
+  "root": "ه-و-ي",
+  "locations": [
+   "53:53:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "أسقطها إلى الأرض بعد رفعها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1255,6 +1804,55 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص430",
     "text": "من العذاب والحجارة؛ {ما غشى}",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "فألبسها من الحجارة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَغَشَّىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "53-55-2",
+  "lafz": "ءَالَآءِ رَبِّكَ",
+  "root": "أ-ل-و",
+  "locations": [
+   "53:55:2",
+   "53:55:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "نقم ربك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "53-55-4",
+  "lafz": "تَتَمَارَىٰ",
+  "root": "م-ر-ي",
+  "locations": [
+   "53:55:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "تتشكك أيها الإنسان المكذب.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1314,6 +1912,14 @@
     "text": "هو محمد صلى الله عليه وسلم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "محمد صلى الله عليه وسلم منذر بالحق كمن سبقه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «هَٰذَا نَذِيرࣱ»."
    }
   ],
   "ishtiqaq": [
@@ -1379,6 +1985,14 @@
     "text": "قربت القيامة، سميت بذلك لقربها، ي",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "قربت، ودنا وقتها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَزِفَتِ»."
    }
   ],
   "ishtiqaq": [
@@ -1420,6 +2034,13 @@
     "book": "samin_umda",
     "loc": "ج3/ص400",
     "text": "أي نفس كاشفة، وقيل: التاء للمبالغة كرواية.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "نفس تدفع أهوالها، وتطلع على وقت وقوعها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1479,6 +2100,14 @@
     "text": "لاهون. والسامد على خمسة أوجه: اللاهي، والمغني، والهائم، والساكت، والحزين الخاشع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص313",
+    "text": "لاهون، معرضون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَٰمِدُونَ»."
    }
   ],
   "ishtiqaq": [

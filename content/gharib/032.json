@@ -23,6 +23,34 @@
       "n": "الأخطل"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "اختلقه من عند نفسه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱفۡتَرَىٰهُۚ»."
+   }
+  ]
+ },
+ {
+  "id": "32-4-12",
+  "lafz": "ٱسۡتَوَىٰ",
+  "root": "س-و-ي",
+  "locations": [
+   "32:4:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "علا وارتفع؛ استواء يليق بجلاله وعظمته.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -114,6 +142,14 @@
     "text": "يصعد (زه) 2- عالم الغيب والشهادة [6]: أي السر والعلانية. وقيل: الآخرة والدنيا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "يصعد إليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَعۡرُجُ إِلَيۡهِ»."
    }
   ],
   "ishtiqaq": [
@@ -258,6 +294,56 @@
   ]
  },
  {
+  "id": "32-8-3",
+  "lafz": "نَسۡلَهُۥ",
+  "root": "ن-س-ل",
+  "locations": [
+   "32:8:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ذريته.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص802",
+    "text": "النسل: الانفصال عن الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-8-5",
+  "lafz": "سُلَٰلَةࣲ",
+  "root": "س-ل-ل",
+  "locations": [
+   "32:8:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "وهي النطفة؛ لأنها مستلة من جميع البدن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سُلَٰلَةࣲ»."
+   }
+  ]
+ },
+ {
   "id": "32-8-8",
   "lafz": "مَّهِينࣲ",
   "root": "م-ه-ن",
@@ -293,6 +379,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص264",
     "text": "أي ضعيف، ويقال: حقير، يعني النطفة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ضعيف، رقيق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -392,6 +485,14 @@
     "text": "بطلنا وصرنا ترابا فلم يوجد لنا لحم ولا دم ولا عظم. ويقرأ صللنا أي أنتنا وتغيرنا، من قولهم: صل اللحم وأصل وصن وأصن، إذا أنتن وتغير.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "تحولنا ترابا بعد الموت.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ضَلَلۡنَا فِي ٱلۡأَرۡضِ»."
    }
   ]
  },
@@ -502,6 +603,78 @@
   ]
  },
  {
+  "id": "32-12-5",
+  "lafz": "نَاكِسُواْ رُءُوسِهِمۡ",
+  "root": "ن-ك-س",
+  "locations": [
+   "32:12:5",
+   "32:12:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "قد خفضوها، وأطرقوا خزيا وندما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نَاكِسُواْ رُءُوسِهِمۡ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص824",
+    "text": "النكس: قلب الشيء على رأسه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-13-8",
+  "lafz": "حَقَّ ٱلۡقَوۡلُ",
+  "root": "ح-ق-ق",
+  "locations": [
+   "32:13:8",
+   "32:13:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ثبت وتحقق ووجب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-13-14",
+  "lafz": "ٱلۡجِنَّةِ",
+  "root": "ج-ن-ن",
+  "locations": [
+   "32:13:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "الجن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "32-14-8",
   "lafz": "نَسِينَٰكُمۡۖ",
   "root": "ن-س-ي",
@@ -580,6 +753,156 @@
     "text": "أي ترتفع وتنبو عن الفرش.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ترتفع، وتتنحى للعبادة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَتَجَافَىٰ»."
+   }
+  ]
+ },
+ {
+  "id": "32-16-4",
+  "lafz": "ٱلۡمَضَاجِعِ",
+  "root": "ض-ج-ع",
+  "locations": [
+   "32:16:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "فرش النوم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-17-5",
+  "lafz": "أُخۡفِيَ",
+  "root": "خ-ف-ي",
+  "locations": [
+   "32:17:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ما ادخر لهم من الجزاء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَّآ أُخۡفِيَ لَهُم»."
+   }
+  ]
+ },
+ {
+  "id": "32-17-8",
+  "lafz": "قُرَّةِ أَعۡيُنࣲ",
+  "root": "ق-ر-ر",
+  "locations": [
+   "32:17:8",
+   "32:17:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ما يفرح، ويسر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِّن قُرَّةِ أَعۡيُنࣲ»."
+   }
+  ]
+ },
+ {
+  "id": "32-19-8",
+  "lafz": "ٱلۡمَأۡوَىٰ",
+  "root": "أ-و-ي",
+  "locations": [
+   "32:19:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "التي يأوون إليها، ويقيمون بها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-19-9",
+  "lafz": "نُزُلَۢا",
+  "root": "ن-ز-ل",
+  "locations": [
+   "32:19:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص213",
+    "text": "ضيافة لهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص799",
+    "text": "النزول في الأصل هو انحطاط من علو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-21-3",
+  "lafz": "ٱلۡعَذَابِ ٱلۡأَدۡنَىٰ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "32:21:3",
+   "32:21:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "البلايا والمصائب في الدنيا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -600,6 +923,34 @@
     "text": "أي شك.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "شك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-23-10",
+  "lafz": "لِّقَآئِهِۦۖ",
+  "root": "ل-ق-ي",
+  "locations": [
+   "32:23:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "لقاء موسى عليه السلام ليلة الإسراء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِّن لِّقَآئِهِۦۖ»."
    }
   ]
  },
@@ -655,6 +1006,74 @@
     "text": "أي يبين لهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "أولم يتبين لهؤلاء المكذبين؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَوَلَمۡ يَهۡدِ لَهُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "32-26-5",
+  "lafz": "أَهۡلَكۡنَا",
+  "root": "ه-ل-ك",
+  "locations": [
+   "32:26:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "ما أكثر إهلاكنا!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَمۡ أَهۡلَكۡنَا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص843",
+    "text": "الهلاك على ثلاثة أوجه: افتقاد الشيء عنك، وهو عند غيرك موجود كقوله تعالى: هلك عني سلطانيه [الحاقة/ 29].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-26-9",
+  "lafz": "ٱلۡقُرُونِ",
+  "root": "ق-ر-ن",
+  "locations": [
+   "32:26:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "من الأمم السابقة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِّنَ ٱلۡقُرُونِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص667",
+    "text": "الاقتران كالازدواج في كونه اجتماع شيئين، أو أشياء في معنى من المعاني.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -694,6 +1113,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص264–265",
     "text": "تقدم تفسيرها في سورة الكهف.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "اليابسة، الغليظة التي لا نبات فيها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -745,6 +1171,13 @@
     "text": "الحكم والفتّاح الحاكم",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "يوم العذاب الذي تعدوننا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -789,6 +1222,35 @@
     "book": "raghib_mufradat",
     "loc": "ص621",
     "text": "الفتح: إزالة الإغلاق والإشكال",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "32-29-11",
+  "lafz": "يُنظَرُونَ",
+  "root": "ن-ظ-ر",
+  "locations": [
+   "32:29:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص214",
+    "text": "يمهلون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص812",
+    "text": "النظر: تقليب البصر والبصيرة لإدراك الشيء ورؤيته",
     "voice": "own",
     "verified": "auto"
    }

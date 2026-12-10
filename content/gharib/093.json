@@ -1,5 +1,25 @@
 [
  {
+  "id": "93-1-1",
+  "lafz": "وَٱلضُّحَىٰ",
+  "root": "ض-ح-و",
+  "locations": [
+   "93:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "قسم بأول النهار، أو كله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "93-2-3",
   "lafz": "سَجَىٰ",
   "root": "س-ج-و",
@@ -43,6 +63,13 @@
     "text": "سكن واستوت ظلمته، ومنه: بحر ساج وطرف ساج، أي ساكن.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "غطى الكون بظلامه، وسكن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -70,6 +97,14 @@
     "text": "تركك، ومنه قولهم: أستودعك الله غير مودع، أي غير متروك. وبهذا سمي الوداع لأنه فراق ومفارقة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "ما تركك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَا وَدَّعَكَ»."
    }
   ],
   "ishtiqaq": [
@@ -133,6 +168,34 @@
     "text": "أبغض.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "ما أبغضك عندما أبطأ عليك الوحي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَا قَلَىٰ»."
+   }
+  ]
+ },
+ {
+  "id": "93-6-4",
+  "lafz": "فَـَٔاوَىٰ",
+  "root": "أ-و-ي",
+  "locations": [
+   "93:6:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "فآواك، ورعاك.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -151,6 +214,13 @@
     "book": "samin_umda",
     "loc": "ج2/ص382",
     "text": "أي غير مهتد إلي ما سبق إليك من النبوة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "لا تدري الوحي، ولا تعلم القرآن.",
     "voice": "own",
     "verified": "auto"
    }
@@ -185,6 +255,13 @@
     "book": "samin_umda",
     "loc": "ج3/ص147",
     "text": "أي أزال عنك فقر النفس، وجعل لك الغنى الأكبر المعني بقوله عليه الصلاة والسلام: «إنما الغني غنى النفس».",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "فقيرا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -230,6 +307,14 @@
     "text": "أي لا تذله وتكسر خاطره، وغلب ازدواج هاتين الصفتين وهما الوحدانية والقهر",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "لا تسئ معاملته، وتاخذ ماله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا تَقۡهَرۡ»."
    }
   ],
   "ishtiqaq": [
@@ -237,6 +322,26 @@
     "book": "raghib_mufradat",
     "loc": "ص687",
     "text": "القهر: الغلبة والتذليل معا، ويستعمل في كل واحد منهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "93-10-2",
+  "lafz": "ٱلسَّآئِلَ",
+  "root": "س-أ-ل",
+  "locations": [
+   "93:10:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "الفقير الذي يسأل، وطالب العلم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -266,6 +371,14 @@
     "text": "تزجر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص409",
+    "text": "لا تزجر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا تَنۡهَرۡ»."
    }
   ],
   "ishtiqaq": [

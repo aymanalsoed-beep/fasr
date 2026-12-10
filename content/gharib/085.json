@@ -30,6 +30,14 @@
     "text": "بروج السماء: منازل الشمس والقمر، وهي اثنا عشر برجا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "ذات المنازل التي تمر بها الشمس، والقمر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَاتِ ٱلۡبُرُوجِ»."
    }
   ],
   "ishtiqaq": [
@@ -37,6 +45,36 @@
     "book": "raghib_mufradat",
     "loc": "ص115",
     "text": "البروج: القصور، الواحد: برج",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-2-1",
+  "lafz": "وَٱلۡيَوۡمِ ٱلۡمَوۡعُودِ",
+  "root": "ي-و-م",
+  "locations": [
+   "85:2:1",
+   "85:2:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "هو: يوم القيامة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص894",
+    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -88,6 +126,14 @@
     "text": "قيل: شاهد: يوم الجمعة، ومشهود: يوم عرفة. وقيل: شاهد: محمد- صلى الله عليه وسلم- كما قال تعالى: وجئنا بك على هؤلاء شهيدا، ومشهود: يوم القيامة كما قال: ذلك يوم مشهود.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "أقسم الله بكل شاهد يشهد، وبكل من يشهد عليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَشَاهِدࣲ وَمَشۡهُودࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -95,6 +141,35 @@
     "book": "raghib_mufradat",
     "loc": "ص465",
     "text": "الشهود والشهادة: الحضور مع المشاهدة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-4-1",
+  "lafz": "قُتِلَ",
+  "root": "ق-ت-ل",
+  "locations": [
+   "85:4:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "لعن، وعذب، وهلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -124,6 +199,14 @@
     "text": "شق في الأرض، وجمعه أخاديد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "الذين شقوا في الأرض شقا عظيما؛ لإحراق المؤمنين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَصۡحَٰبُ ٱلۡأُخۡدُودِ»."
    }
   ]
  },
@@ -144,6 +227,43 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص293–294",
     "text": "جرها على الأول.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "ما تشعل وتوقد به النار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡوَقُودِ»."
+   }
+  ]
+ },
+ {
+  "id": "85-7-6",
+  "lafz": "شُهُودࣱ",
+  "root": "ش-ه-د",
+  "locations": [
+   "85:7:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "حضور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص465",
+    "text": "الشهود والشهادة: الحضور مع المشاهدة",
     "voice": "own",
     "verified": "auto"
    }
@@ -167,6 +287,14 @@
     "text": "أي عذبوهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "حرقوا بالنار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَتَنُواْ»."
    }
   ],
   "ishtiqaq": [
@@ -174,6 +302,152 @@
     "book": "raghib_mufradat",
     "loc": "ص623",
     "text": "أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته، واستعمل في إدخال الإنسان النار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-10-13",
+  "lafz": "عَذَابُ ٱلۡحَرِيقِ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "85:10:13",
+   "85:10:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "العذاب المحرق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-12-2",
+  "lafz": "بَطۡشَ",
+  "root": "ب-ط-ش",
+  "locations": [
+   "85:12:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "انتقام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص129",
+    "text": "البطش: تناول الشيء بصولة، قال تعالى: وإذا بطشتم بطشتم جبارين [الشعراء/ 130]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-13-3",
+  "lafz": "يُبۡدِئُ",
+  "root": "ب-د-أ",
+  "locations": [
+   "85:13:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "يخلق الخلق ابتداء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص113",
+    "text": "يقال: بدأت بكذا وأبدأت وابتدأت، أي: قدمت، والبدء والابتداء: تقديم الشيء على غيره ضربا من التقديم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-13-4",
+  "lafz": "وَيُعِيدُ",
+  "root": "ع-و-د",
+  "locations": [
+   "85:13:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "يحييهم بعد موتهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص593",
+    "text": "العود: الرجوع إلى الشيء بعد الانصراف عنه إما انصرافا بالذات، أو بالقول والعزيمة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "85-14-3",
+  "lafz": "ٱلۡوَدُودُ",
+  "root": "و-د-د",
+  "locations": [
+   "85:14:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "المحب لأوليائه، المحبوب لهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص860",
+    "text": "الود: محبة الشيء، وتمني كونه",
     "voice": "own",
     "verified": "auto"
    }
@@ -194,6 +468,13 @@
     "book": "samin_umda",
     "loc": "ج4/ص72",
     "text": "أي الواسع الكرم والجلالة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص398",
+    "text": "العظيم.",
     "voice": "own",
     "verified": "auto"
    }

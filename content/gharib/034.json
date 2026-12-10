@@ -45,6 +45,14 @@
     "text": "يدخل فيها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "يدخل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَلِجُ»."
    }
   ],
   "ishtiqaq": [
@@ -72,6 +80,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص353",
     "text": "أي يصعد.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "يصعد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -132,6 +147,14 @@
     "text": "لا يبعد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "لا يغيب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَعۡزُبُ»."
    }
   ],
   "ishtiqaq": [
@@ -139,6 +162,36 @@
     "book": "raghib_mufradat",
     "loc": "ص564",
     "text": "العازب: المتباعد في طلب الكلإ عن أهله، يقال: عزب يعزب ويعزب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-3-16",
+  "lafz": "مِثۡقَالُ ذَرَّةࣲ",
+  "root": "ث-ق-ل",
+  "locations": [
+   "34:3:16",
+   "34:3:17"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "وزن نملة صغيرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص173",
+    "text": "الثقل والخفة متقابلان، فكل ما يترجح على ما يوزن به أو يقدر به يقال: هو ثقيل",
     "voice": "own",
     "verified": "auto"
    }
@@ -175,6 +228,14 @@
     "text": "أي مسابقين. يقال: ما أنت بمعاجزي، أي بمسابقي. وما أنت بمعجزي، أي سابقي وفائتي.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "مشاقين الله، مغالبين أمره.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُعَٰجِزِينَ»."
    }
   ],
   "ishtiqaq": [
@@ -182,6 +243,68 @@
     "book": "raghib_mufradat",
     "loc": "ص547",
     "text": "عجز الإنسان: مؤخره، وبه شبه مؤخر غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-5-8",
+  "lafz": "عَذَابࣱ مِّن رِّجۡزٍ أَلِيمࣱ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "34:5:8",
+   "34:5:9",
+   "34:5:10",
+   "34:5:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "أسوأ العذاب، وأشده ألما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-6-14",
+  "lafz": "صِرَٰطِ",
+  "root": "ص-ر-ط",
+  "locations": [
+   "34:6:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "طريق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «صِرَٰطِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص483",
+    "text": "الصراط: الطريق المستقيم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -204,6 +327,34 @@
     "book": "samin_umda",
     "loc": "ج4/ص87",
     "text": "أي فرقت أوصالكم وانقطعت أجسامكم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "متم، وتفرقت أجسادكم في الأرض.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُزِّقۡتُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "34-8-1",
+  "lafz": "أَفۡتَرَىٰ",
+  "root": "ف-ر-ي",
+  "locations": [
+   "34:8:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "أختلق؟",
     "voice": "own",
     "verified": "auto"
    }
@@ -231,6 +382,13 @@
     "book": "sijistani_nuzha",
     "loc": "ص181",
     "text": "جنة: ترس وما أشبهه مما يستر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "جنون.",
     "voice": "own",
     "verified": "auto"
    }
@@ -277,6 +435,36 @@
   ]
  },
  {
+  "id": "34-9-14",
+  "lafz": "نَخۡسِفۡ",
+  "root": "خ-س-ف",
+  "locations": [
+   "34:9:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "نغيبهم في الأرض.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نَخۡسِفۡ بِهِمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص282",
+    "text": "الخسوف للقمر، والكسوف للشمس، وقال بعضهم: الكسوف فيهما إذا زال بعض ضوئهما، والخسوف: إذا ذهب كله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "34-9-20",
   "lafz": "كِسَفࣰا مِّنَ ٱلسَّمَآءِۚ",
   "root": "ك-س-ف",
@@ -303,6 +491,14 @@
     "text": "قطعة. و \"كسفا\": قطعا؛ جمع كسفة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "قطعا من العذاب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كِسَفࣰا»."
    }
   ],
   "ishtiqaq": [
@@ -310,6 +506,35 @@
     "book": "raghib_mufradat",
     "loc": "ص711",
     "text": "كسوف الشمس والقمر: استتارهما بعارض مخصوص",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-9-29",
+  "lafz": "مُّنِيبࣲ",
+  "root": "ن-و-ب",
+  "locations": [
+   "34:9:29"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "راجع إلى ربه بالتوبة والطاعة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص827",
+    "text": "النوب: رجوع الشيء مرة بعد أخرى.",
     "voice": "own",
     "verified": "auto"
    }
@@ -330,6 +555,35 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص142",
     "text": "أي أعطينا..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-10-5",
+  "lafz": "فَضۡلࣰاۖ",
+  "root": "ف-ض-ل",
+  "locations": [
+   "34:10:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "نبوة، وعلما، وكتابا وملكا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص639",
+    "text": "الفضل: الزيادة عن الاقتصاد، وذلك ضربان: محمود: كفضل العلم والحلم، ومذموم: كفضل الغضب على ما يجب أن يكون عليه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -392,6 +646,14 @@
     "text": "سبحي. والتأويب: سير النهار، فكأن المعنى",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "سبحي معه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَوِّبِي مَعَهُۥ»."
    }
   ],
   "ishtiqaq": [
@@ -471,6 +733,14 @@
     "text": "أي دروعا واسعات طوالا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص223",
+    "text": "دروعا تامات واسعات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَٰبِغَٰتࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -549,6 +819,14 @@
     "text": "أي نسج حلق الدروع. ومنه قيل لصانع الدروع: السراد والزراد، تبدل من السين الزاي كما يقال: سراط وزراط.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "قدر المسامير في حلق الدروع بألا تكون الحلق صغيرة ضعيفة، ولا كبيرة ثقيلة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَقَدِّرۡ فِي ٱلسَّرۡدِۖ»."
    }
   ],
   "ishtiqaq": [
@@ -602,6 +880,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «غُدُوُّهَا شَهۡرࣱ وَرَوَاحُهَا شَهۡرࣱۖ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "جريانها من أول النهار إلى انتصافه مسيرة شهر بالسير المعتاد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «غُدُوُّهَا شَهۡرࣱ»."
    }
   ]
  },
@@ -665,6 +951,72 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «عَيۡنَ ٱلۡقِطۡرِۖ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "أذبنا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-12-9",
+  "lafz": "عَيۡنَ ٱلۡقِطۡرِۖ",
+  "root": "ع-ي-ن",
+  "locations": [
+   "34:12:9",
+   "34:12:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "عين النحاس، فيسيل له النحاس كالماء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص598",
+    "text": "العين الجارحة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-12-20",
+  "lafz": "يَزِغۡ",
+  "root": "ز-ي-غ",
+  "locations": [
+   "34:12:20"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "يعدل، ويمل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص387",
+    "text": "الزيغ: الميل عن الاستقامة",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -733,6 +1085,14 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "مساجد للعبادة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَّحَٰرِيبَ»."
    }
   ],
   "ishtiqaq": [
@@ -740,6 +1100,36 @@
     "book": "raghib_mufradat",
     "loc": "ص225",
     "text": "الحرب معروف، والحرب: السلب في الحرب ثم قد سمي كل سلب حربا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-13-7",
+  "lafz": "وَتَمَٰثِيلَ",
+  "root": "م-ث-ل",
+  "locations": [
+   "34:13:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "صور من نحاس وزجاج.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَتَمَٰثِيلَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص758",
+    "text": "أصل المثول: الانتصاب، والممثل: المصور على مثال غيره، يقال: مثل الشيء.",
     "voice": "own",
     "verified": "auto"
    }
@@ -797,6 +1187,14 @@
     "text": "أي كالحياض يجبى فيها الماء، أي يجمع، واحدتها جابية.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "قصاع كبيرة؛ كالأحواض التي يجتمع فيها الماء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَجِفَانࣲ كَٱلۡجَوَابِ»."
    }
   ]
  },
@@ -858,6 +1256,35 @@
     "text": "أي ثابتات في أماكنها لا تنزل لعظمها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "قدور ثابتات لا تتحرك من أماكنها لعظمها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَقُدُورࣲ رَّاسِيَٰتٍۚ»."
+   }
+  ]
+ },
+ {
+  "id": "34-14-10",
+  "lafz": "دَآبَّةُ ٱلۡأَرۡضِ",
+  "root": "د-ب-ب",
+  "locations": [
+   "34:14:10",
+   "34:14:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "الأرضة التي تأكل الخشب.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -883,6 +1310,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص268",
     "text": "هي بالهمز وتركه: العصا [زه] بلغة حضرموت وأنمار وخثعم وهي مفعلة من نسأت البعير إذا زجرته. وقيل: نسأته: ضربته بالمنسأة وهي العصا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "عصاه التي كان متكئا عليها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -929,6 +1363,13 @@
     "text": "سقط على وجهه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "وقع على الأرض ميتا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -971,6 +1412,36 @@
   ]
  },
  {
+  "id": "34-14-26",
+  "lafz": "ٱلۡعَذَابِ ٱلۡمُهِينِ",
+  "root": "ع-ذ-ب",
+  "locations": [
+   "34:14:26",
+   "34:14:27"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "العمل الشاق الذي كلفهم به سليمان عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص554",
+    "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "34-15-3",
   "lafz": "لِسَبَإࣲ فِي مَسۡكَنِهِمۡ",
   "root": "س-ب-أ",
@@ -987,6 +1458,84 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص146",
     "text": "ينون «سبأ» بعضهم لأنه يجعله اسم أب ويهمزه وبعضهم لا ينون فيه بجعله اسم أرض..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص224",
+    "text": "قبيلة باليمن سموا باسم جدهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِسَبَإࣲ»."
+   }
+  ]
+ },
+ {
+  "id": "34-15-6",
+  "lafz": "ءَايَةࣱۖ",
+  "root": "أ-ي-ي",
+  "locations": [
+   "34:15:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "دلالة على قدرتنا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-15-7",
+  "lafz": "جَنَّتَانِ",
+  "root": "ج-ن-ن",
+  "locations": [
+   "34:15:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "بستانان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-15-17",
+  "lafz": "بَلۡدَةࣱ طَيِّبَةࣱ",
+  "root": "ب-ل-د",
+  "locations": [
+   "34:15:17",
+   "34:15:18"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "كريمة التربة، طيبة الهواء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص142",
+    "text": "البلد: المكان المحيط المحدود المتأثر باجتماع قطانه وإقامتهم فيه",
     "voice": "own",
     "verified": "auto"
    }
@@ -1053,6 +1602,14 @@
     "text": "جمع عرمة، وهي سكر لأرض مرتفعة. وقيل",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "السيل الجارف الشديد الذي خرب السد، وأغرق البساتين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَيۡلَ ٱلۡعَرِمِ»."
    }
   ],
   "ishtiqaq": [
@@ -1060,6 +1617,26 @@
     "book": "raghib_mufradat",
     "loc": "ص562",
     "text": "العرامة: شراسة وصعوبة في الخلق",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-16-9",
+  "lafz": "ذَوَاتَيۡ",
+  "root": null,
+  "locations": [
+   "34:16:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "صاحبتي.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1126,6 +1703,14 @@
     "text": "قال أبو عبيدة: الخمط: كل شجر ذي شوك.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "ثمر مر، كريه الطعم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُكُلٍ خَمۡطࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -1155,6 +1740,78 @@
     "text": "شجر شبيه بالطرفاء، إلا أنه أعظم منه (زه).",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "شجر معروف شبيه بالطرفاء، لا ثمر له.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-16-15",
+  "lafz": "سِدۡرࣲ",
+  "root": "س-د-ر",
+  "locations": [
+   "34:16:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "شجر النبق، كثير الشوك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-18-4",
+  "lafz": "ٱلۡقُرَى ٱلَّتِي بَٰرَكۡنَا",
+  "root": "ق-ر-ي",
+  "locations": [
+   "34:18:4",
+   "34:18:5",
+   "34:18:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "قرى الشام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡقُرَى ٱلَّتِي بَٰرَكۡنَا»."
+   }
+  ]
+ },
+ {
+  "id": "34-18-8",
+  "lafz": "قُرࣰى ظَٰهِرَةࣰ",
+  "root": "ق-ر-ي",
+  "locations": [
+   "34:18:8",
+   "34:18:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "مدنا متصلة يرى بعضها من بعض.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قُرࣰى ظَٰهِرَةࣰ»."
    }
   ]
  },
@@ -1175,6 +1832,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص356",
     "text": "أي جعلنا ما بين القرية والقرية مقدارا واحدا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "جعلنا السير بينها على مراحل متقاربة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1244,6 +1908,14 @@
     "text": "أي أخبارا وسمرا يتحدثون بحديثهم ويتعجبون من أخبارهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "جعلناهم عبرا وأحاديث لمن يأتي بعدهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَجَعَلۡنَٰهُمۡ أَحَادِيثَ»."
    }
   ],
   "ishtiqaq": [
@@ -1294,6 +1966,14 @@
     "text": "فرقناهم في البلاد كل تفريق، أي غاية ما يكون من التفريق وتبديد الشمل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "فرقناهم في البلاد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَزَّقۡنَٰهُمۡ»."
    }
   ]
  },
@@ -1324,6 +2004,14 @@
     "text": "وذلك أنه قال: لأضلنهم ولأغوينهم [ولأمنينهم] ولآمرنهم بكذا؛ فلما اتبعوه [وأطاعوه] صدق ما ظنه؛ أي فيهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "حقق عليهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «صَدَّقَ عَلَيۡهِمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -1331,6 +2019,36 @@
     "book": "raghib_mufradat",
     "loc": "ص478",
     "text": "الصدق والكذب أصلهما في القول",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-21-6",
+  "lafz": "سُلۡطَٰنٍ",
+  "root": "س-ل-ط",
+  "locations": [
+   "34:21:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "قهر على الكفر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سُلۡطَٰنٍ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص420",
+    "text": "السلاطة: التمكن من القهر، يقال: سلطته فتسلط",
     "voice": "own",
     "verified": "auto"
    }
@@ -1369,6 +2087,36 @@
   ]
  },
  {
+  "id": "34-22-10",
+  "lafz": "مِثۡقَالَ ذَرَّةࣲ",
+  "root": "ث-ق-ل",
+  "locations": [
+   "34:22:10",
+   "34:22:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "وزن نملة صغيرة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص173",
+    "text": "الثقل والخفة متقابلان، فكل ما يترجح على ما يوزن به أو يقدر به يقال: هو ثقيل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "34-22-21",
   "lafz": "شِرۡكࣲ",
   "root": "ش-ر-ك",
@@ -1383,6 +2131,13 @@
     "book": "samin_umda",
     "loc": "ج2/ص267",
     "text": "أي من نصيب وقيل: من شريك شركه في خلقها قوله",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص225",
+    "text": "شراكة في الخلق.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1419,6 +2174,13 @@
     "book": "raghib_mufradat",
     "loc": "ص540",
     "text": "أي: معين",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "معين.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1483,6 +2245,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص268",
     "text": "جلي الفزع عن قلوبهم. وفزع عن قلوبهم: فزعت قلوبهم، من الفزع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "زال الفزع عن قلوبهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -1580,6 +2349,62 @@
     "text": "أي يحكم ويقضي، وعن ابن عباس: \"ما كنت أدري ما معنى الفتاح حتى اختصم إلي أعرابيان فقال أحدهما: افتح بيننا\" وهي الفتاحة: أي الحكومة؛",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "يقضي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص621",
+    "text": "الفتح: إزالة الإغلاق والإشكال",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-26-8",
+  "lafz": "بِٱلۡحَقِّ",
+  "root": "ح-ق-ق",
+  "locations": [
+   "34:26:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "بالعدل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-26-10",
+  "lafz": "ٱلۡفَتَّاحُ",
+  "root": "ف-ت-ح",
+  "locations": [
+   "34:26:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "الحاكم بين خلقه.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1644,6 +2469,14 @@
     "text": "أي: متقدما له من الإنجيل ونحوه",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "ولا بالذي تقدمه من التوراة والإنجيل والزبور.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا بِٱلَّذِي بَيۡنَ يَدَيۡهِۗ»."
    }
   ],
   "ishtiqaq": [
@@ -1651,6 +2484,55 @@
     "book": "raghib_mufradat",
     "loc": "ص156",
     "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-31-16",
+  "lafz": "مَوۡقُوفُونَ",
+  "root": "و-ق-ف",
+  "locations": [
+   "34:31:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "محبوسون في موقف الحساب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-31-19",
+  "lafz": "يَرۡجِعُ",
+  "root": "ر-ج-ع",
+  "locations": [
+   "34:31:19"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "يرد بعضهم على بعض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص342",
+    "text": "الرجوع: العود إلى ما كان منه البدء",
     "voice": "own",
     "verified": "auto"
    }
@@ -1720,6 +2602,14 @@
     "text": "أي مكر فيهما.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "بل تدبير الشر لنا بالليل والنهار هو الذي أهلكنا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَلۡ مَكۡرُ ٱلَّيۡلِ وَٱلنَّهَارِ»."
    }
   ],
   "ishtiqaq": [
@@ -1801,6 +2691,14 @@
     "text": "أظهروها، ويقال: كتموها، يقال: كتمها [58/ ب] العظماء عن السفلة الذين أضلوهم. وأسر من الأضداد.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "التحسر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلنَّدَامَةَ»."
    }
   ],
   "ishtiqaq": [
@@ -1889,6 +2787,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «قُلۡ إِنَّ رَبِّي يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ وَيَقۡدِرُ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "يوسع.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَبۡسُطُ»."
    }
   ]
  },
@@ -1924,6 +2830,13 @@
     "text": "أي قربى ومنزلة عندنا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "قربى.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -1956,6 +2869,14 @@
     "text": "لم يرد فيما يرى أهل النظر -والله أعلم- أنهم يجازون على الواحد بواحد مثله ولا اثنين. وكيف يكون هذا والله يقول: {من جاء بالحسنة فله عشر أمثالها} و {خير منها} ؟!!",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "الثواب المضاعف.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَزَآءُ ٱلضِّعۡفِ»."
    }
   ]
  },
@@ -1976,6 +2897,14 @@
     "text": "المنازل الرفيعة، واحدها غرفة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "المنازل الرفيعة في الجنة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡغُرُفَٰتِ»."
    }
   ],
   "ishtiqaq": [
@@ -1983,6 +2912,118 @@
     "book": "raghib_mufradat",
     "loc": "ص605",
     "text": "الغرف: رفع الشيء وتناوله، يقال: غرفت الماء والمرق، والغرفة: ما يغترف، والغرفة للمرة، والمغرفة: لما يتناول به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-38-2",
+  "lafz": "يَسۡعَوۡنَ فِيٓ ءَايَٰتِنَا",
+  "root": "س-ع-ي",
+  "locations": [
+   "34:38:2",
+   "34:38:3",
+   "34:38:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "يجهدون في إبطال حججنا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَسۡعَوۡنَ فِيٓ ءَايَٰتِنَا»."
+   }
+  ]
+ },
+ {
+  "id": "34-38-5",
+  "lafz": "مُعَٰجِزِينَ",
+  "root": "ع-ج-ز",
+  "locations": [
+   "34:38:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "مشاقين يظنون أنهم يفوتوننا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مُعَٰجِزِينَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص547",
+    "text": "عجز الإنسان: مؤخره، وبه شبه مؤخر غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-38-9",
+  "lafz": "مُحۡضَرُونَ",
+  "root": "ح-ض-ر",
+  "locations": [
+   "34:38:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص226",
+    "text": "تحضرهم الزبانية إلى جهنم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص241",
+    "text": "الحضر: خلاف البدو، والحضارة والحضارة: السكون بالحضر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-39-10",
+  "lafz": "وَيَقۡدِرُ",
+  "root": "ق-د-ر",
+  "locations": [
+   "34:39:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "يضيقه عليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَيَقۡدِرُ لَهُۥۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص657",
+    "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
     "voice": "own",
     "verified": "auto"
    }
@@ -2024,6 +3065,125 @@
     "book": "raghib_mufradat",
     "loc": "ص894",
     "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-41-2",
+  "lafz": "سُبۡحَٰنَكَ",
+  "root": "س-ب-ح",
+  "locations": [
+   "34:41:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "ننزهك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سُبۡحَٰنَكَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-41-4",
+  "lafz": "وَلِيُّنَا",
+  "root": "و-ل-ي",
+  "locations": [
+   "34:41:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "أنت الذي نواليه ونعبده.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَنتَ وَلِيُّنَا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-43-22",
+  "lafz": "إِفۡكࣱ مُّفۡتَرࣰىۚ",
+  "root": "أ-ف-ك",
+  "locations": [
+   "34:43:22",
+   "34:43:23"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "كذب مختلق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص79",
+    "text": "الإفك: كل مصروف عن وجهه الذي يحق أن يكون عليه، ومنه قيل للرياح العادلة عن المهاب: مؤتفكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-44-5",
+  "lafz": "يَدۡرُسُونَهَاۖ",
+  "root": "د-ر-س",
+  "locations": [
+   "34:44:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "يقرءونها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص311",
+    "text": "درس الدار معناه: بقي أثرها",
     "voice": "own",
     "verified": "auto"
    }
@@ -2074,6 +3234,14 @@
     "text": "أي عشر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "عشر ما أعطيناهم من القوة والنعم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِعۡشَارَ مَآ ءَاتَيۡنَٰهُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -2117,6 +3285,13 @@
     "text": "نكيري: إنكاري. {فكيف كان نكير} أي تغييري ما كان بهم من نعمة وتنكري لهم عما كنت عليه من الإحسان إليهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "إنكاري عليهم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -2124,6 +3299,36 @@
     "book": "raghib_mufradat",
     "loc": "ص823",
     "text": "الإنكار: ضد العرفان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-46-4",
+  "lafz": "بِوَٰحِدَةٍۖ",
+  "root": "و-ح-د",
+  "locations": [
+   "34:46:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "بخصلة واحدة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِوَٰحِدَةٍۖ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص857",
+    "text": "الوحدة: الانفراد، والواحد في الحقيقة هو الشيء الذي لا جزء له البتة",
     "voice": "own",
     "verified": "auto"
    }
@@ -2151,6 +3356,33 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص358",
     "text": "أي اثنين اثنين، {وفرادى} واحدا واحدا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "اثنين اثنين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-46-15",
+  "lafz": "جِنَّةٍۚ",
+  "root": "ج-ن-ن",
+  "locations": [
+   "34:46:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "جنون.",
     "voice": "own",
     "verified": "auto"
    }
@@ -2211,6 +3443,13 @@
     "text": "أي يلقيه إلى أنبيائه صلوات الله عليهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "يرمي بحجج الحق على الباطل؛ فيدمغه.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -2254,6 +3493,35 @@
   ]
  },
  {
+  "id": "34-51-4",
+  "lafz": "فَزِعُواْ",
+  "root": "ف-ز-ع",
+  "locations": [
+   "34:51:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "خافوا عند معاينة العذاب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص635",
+    "text": "الفزع: انقباض ونفار يعتري الإنسان من الشيء المخيف، وهو من جنس الجزع، ولا يقال: فزعت من الله، كما يقال: خفت منه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "34-51-6",
   "lafz": "فَوۡتَ",
   "root": "ف-و-ت",
@@ -2277,6 +3545,14 @@
     "text": "أي: لا يفوتون ما فزعوا منه، ويقال: هو مني فوت الرمح، أي: حيث لا يدركه الرمح، وجعل الله رزقه فوت فمه",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "فلا نجاة لهم، ولا مهرب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا فَوۡتَ»."
    }
   ],
   "ishtiqaq": [
@@ -2370,6 +3646,14 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "كيف لهم تناول الإيمان، وهم في الآخرة؟",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأَنَّىٰ لَهُمُ ٱلتَّنَاوُشُ»."
    }
   ],
   "ishtiqaq": [
@@ -2434,6 +3718,14 @@
     "text": "أي من حيث لا يدركونهم ببصرهم وبصيرتهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "يرمون بالظنون الكاذبة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَيَقۡذِفُونَ بِٱلۡغَيۡبِ»."
    }
   ],
   "ishtiqaq": [
@@ -2500,6 +3792,14 @@
     "text": "يقال: شيعة والجميع شيع ثم جمعوا شيعا فقالوا: أشياع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "أمثالهم من كفار الأمم السابقة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِأَشۡيَاعِهِم»."
    }
   ],
   "ishtiqaq": [
@@ -2507,6 +3807,35 @@
     "book": "raghib_mufradat",
     "loc": "ص640",
     "text": "من الأفعال، فقوله: فطرت الله التي فطر الناس عليها [الروم/ 30]، فإشارة منه تعالى إلى ما فطر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "34-54-15",
+  "lafz": "مُّرِيبِۭ",
+  "root": "ر-ي-ب",
+  "locations": [
+   "34:54:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص227",
+    "text": "محدث للريبة والقلق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص368",
+    "text": "يقال رابني كذا، وأرابني، فالريب: أن تتوهم بالشيء أمرا ما",
     "voice": "own",
     "verified": "auto"
    }

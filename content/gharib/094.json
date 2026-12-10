@@ -16,6 +16,14 @@
     "text": "نفتح.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "قد وسعنا بنور الإسلام بعد الحيرة والضيق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَلَمۡ نَشۡرَحۡ»."
    }
   ],
   "ishtiqaq": [
@@ -23,6 +31,26 @@
     "book": "raghib_mufradat",
     "loc": "ص449",
     "text": "أصل الشرح: بسط اللحم ونحوه، يقال: شرحت اللحم، وشرحته، ومنه: شرح الصدر أي: بسطه بنور إلهي وسكينة من جهة الله وروح منه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-2-1",
+  "lafz": "وَوَضَعۡنَا",
+  "root": "و-ض-ع",
+  "locations": [
+   "94:2:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "حططنا، وغفرنا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -57,6 +85,13 @@
     "book": "raghib_mufradat",
     "loc": "ص868",
     "text": "أي: ما كنت فيه من أمر الجاهلية، فأعفيت بما خصصت به عن تعاطي ما كان عليه قومك، والوزير: المتحمل ثقل أميره وشغله، والوزارة على بناء الصناعة",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "ذنبك.",
     "voice": "own",
     "verified": "auto"
    }
@@ -123,6 +158,13 @@
     "text": "أثقله حتى يسمع نقيضه، أي صوته، وهذا مثل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "أثقل.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -182,6 +224,13 @@
     "text": "من صلاتك: {فانصب} في الدعاء، وارغب إلى الله.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "من أشغال الدنيا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -189,6 +238,55 @@
     "book": "raghib_mufradat",
     "loc": "ص632",
     "text": "الفراغ: خلاف الشغل، وقد فرغ فراغا وفروغا، وهو فارغ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-7-3",
+  "lafz": "فَٱنصَبۡ",
+  "root": "ن-ص-ب",
+  "locations": [
+   "94:7:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "فجد في العبادة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص807",
+    "text": "نصب الشيء: وضعه وضعا ناتئا كنصب الرمح",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "94-8-3",
+  "lafz": "فَٱرۡغَب",
+  "root": "ر-غ-ب",
+  "locations": [
+   "94:8:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص410",
+    "text": "فتوجه، واطلب، وتضرع.",
     "voice": "own",
     "verified": "auto"
    }

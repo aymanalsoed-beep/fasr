@@ -23,6 +23,44 @@
     "text": "القيامة لأنها تغشاهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "القيامة تغشى الناس بأهوالها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡغَٰشِيَةِ»."
+   }
+  ]
+ },
+ {
+  "id": "88-2-3",
+  "lafz": "خَٰشِعَةٌ",
+  "root": "خ-ش-ع",
+  "locations": [
+   "88:2:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "ذليلة منكسرة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «خَٰشِعَةٌ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص283",
+    "text": "الخشوع: الضراعة، وأكثر ما يستعمل الخشوع فيما يوجد على الجوارح.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -43,6 +81,14 @@
     "text": "أي تعبانة مجتهدة في العبادة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "مجهدة بالعمل والتعب في النار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَامِلَةࣱ نَّاصِبَةࣱ»."
    }
   ],
   "ishtiqaq": [
@@ -50,6 +96,47 @@
     "book": "raghib_mufradat",
     "loc": "ص807",
     "text": "نصب الشيء: وضعه وضعا ناتئا كنصب الرمح",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "88-4-1",
+  "lafz": "تَصۡلَىٰ نَارًا",
+  "root": "ص-ل-ي",
+  "locations": [
+   "88:4:1",
+   "88:4:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "تدخل نارا، وتقاسي حرها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "88-4-3",
+  "lafz": "حَامِيَةࣰ",
+  "root": "ح-م-ي",
+  "locations": [
+   "88:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "شديدة التوهج.",
     "voice": "own",
     "verified": "auto"
    }
@@ -84,6 +171,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص342",
     "text": "أي قد انتهى حرها [زه] بلغة بربر.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "شديدة الحرارة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -127,6 +221,13 @@
     "text": "هو نبت [73/ ب] بالحجاز يقال لرطبه الشبرق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "نبت خبيث ذي شوك، لا ترعاه الدواب.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -134,6 +235,26 @@
     "book": "raghib_mufradat",
     "loc": "ص506",
     "text": "الضرع: ضرع الناقة، والشاة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "88-9-1",
+  "lafz": "لِّسَعۡيِهَا",
+  "root": "س-ع-ي",
+  "locations": [
+   "88:9:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "لعملها بالطاعة في الدنيا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -170,6 +291,43 @@
     "text": "لغو. ويقال: لاغية فاعلة لغوا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "لا كلمة لغو واحدة، ولا نفسا تلغو وتهذي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَٰغِيَةࣰ»."
+   }
+  ]
+ },
+ {
+  "id": "88-12-3",
+  "lafz": "جَارِيَةࣱ",
+  "root": "ج-ر-ي",
+  "locations": [
+   "88:12:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "متدفقة بالماء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص192",
+    "text": "م. والجرامة: رديء التمر المجروم",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -197,6 +355,26 @@
     "book": "raghib_mufradat",
     "loc": "ص728",
     "text": "الكوب: قدح لا عروة له، وجمعه أكواب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "88-14-2",
+  "lafz": "مَّوۡضُوعَةࣱ",
+  "root": "و-ض-ع",
+  "locations": [
+   "88:14:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "معدة للشاربين.",
     "voice": "own",
     "verified": "auto"
    }
@@ -238,6 +416,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص342",
     "text": "وسائد، واحدها نمرقة ونمرقة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "وسائد.",
     "voice": "own",
     "verified": "auto"
    }
@@ -304,6 +489,14 @@
     "text": "أي مفرقة كثيرة في كل مجالسهم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "بسط كثيرة مفروشة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَزَرَابِيُّ مَبۡثُوثَةٌ»."
    }
   ]
  },
@@ -375,6 +568,13 @@
     "text": "بسطت.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "بسطت، ومهدت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -425,6 +625,13 @@
     "text": "أي بمسلط. وقيل: نزلت الآية قبل أن يؤمر بالقتال ثم نسخه الأمر بالقتال.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "بمتسلط تكرههم على الإيمان.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -459,6 +666,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص343",
     "text": "رجوعهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص401",
+    "text": "مرجعهم بعد الموت.",
     "voice": "own",
     "verified": "auto"
    }

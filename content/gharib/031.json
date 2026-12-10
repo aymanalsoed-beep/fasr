@@ -32,6 +32,71 @@
     "text": "باطله، وما يشغل عن الخير. وقيل: هو الغناء (زه) 2- وقرا [7]: صمما.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "ما يلهي عن طاعة الله؛ كالغناء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-6-14",
+  "lafz": "هُزُوًاۚ",
+  "root": "ه-ز-أ",
+  "locations": [
+   "31:6:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "سخرية.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص841",
+    "text": "الهزء: مزح في خفية، وقد يقال لما هو كالمزح",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-7-13",
+  "lafz": "وَقۡرࣰاۖ",
+  "root": "و-ق-ر",
+  "locations": [
+   "31:7:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "صمما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص880",
+    "text": "الوقر: الثقل في الأذن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -55,6 +120,14 @@
     "text": "مجازه: وجعل فيها رواسى أي جبالا قد رست أي ثبتت..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "جبالا ثابتة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رَوَٰسِيَ»."
    }
   ]
  },
@@ -75,6 +148,14 @@
     "text": "أي أن تحرك بكم يمينا وشمالا..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "لئلا تضطرب وتتحرك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَن تَمِيدَ»."
    }
   ],
   "ishtiqaq": [
@@ -108,6 +189,44 @@
     "text": "أي فرق فى الأرض من الدواب وكل ما أكل وشرب فهو دابة..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "نشر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَبَثَّ»."
+   }
+  ]
+ },
+ {
+  "id": "31-10-26",
+  "lafz": "زَوۡجࣲ كَرِيمٍ",
+  "root": "ز-و-ج",
+  "locations": [
+   "31:10:26",
+   "31:10:27"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "صنف بهيج نافع حسن المنظر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص384",
+    "text": "يقال لكل واحد من القرينين من الذكر والأنثى في الحيوانات المتزاوجة زوج",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -138,6 +257,35 @@
     "book": "raghib_mufradat",
     "loc": "ص296",
     "text": "الخلق أصله: التقدير المستقيم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-12-4",
+  "lafz": "ٱلۡحِكۡمَةَ",
+  "root": "ح-ك-م",
+  "locations": [
+   "31:12:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "الفقه في الدين، والإصابة في القول.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص248",
+    "text": "حكم أصله: منع منعا لإصلاح",
     "voice": "own",
     "verified": "auto"
    }
@@ -197,6 +345,14 @@
     "text": "ضعفا على ضعف، أي كلما عظم خلقه في بطنها زادها ضعفا (زه). وفي الوهن ثلاث لغات: وهن يهن مثل وعد يعد، ووهن يوهن مثل وجل يوجل، ووهن يهن مثل ورث يرث.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "ضعفا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَهۡنًا»."
    }
   ],
   "ishtiqaq": [
@@ -247,6 +403,14 @@
     "text": "أي فطامه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "فطامه عن الرضاعة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَفِصَٰلُهُۥ»."
    }
   ],
   "ishtiqaq": [
@@ -279,6 +443,14 @@
     "text": "أي طريق من رجع وتاب إلى الله وهذا مما وصى الله به ثم رجع الخبر إلى لقمان فقال.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "طريق.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَبِيلَ»."
    }
   ],
   "ishtiqaq": [
@@ -313,6 +485,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «يَٰبُنَيَّ إِنَّهَآ إِن تَكُ مِثۡقَالَ حَبَّةࣲ مِّنۡ خَرۡدَلࣲ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "وزن، ومقدار.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِثۡقَالَ»."
    }
   ]
  },
@@ -331,6 +511,45 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص344",
     "text": "أي يظهرها الله ولا تخف عليه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "يأت بها يوم القيامة، ويحاسب عليها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَأۡتِ بِهَا ٱللَّهُۚ»."
+   }
+  ]
+ },
+ {
+  "id": "31-17-16",
+  "lafz": "عَزۡمِ ٱلۡأُمُورِ",
+  "root": "ع-ز-م",
+  "locations": [
+   "31:17:16",
+   "31:17:17"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص210",
+    "text": "من الأمور التي ينبغي الحرص عليها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِنۡ عَزۡمِ ٱلۡأُمُورِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص565",
+    "text": "العزم والعزيمة: عقد القلب على إمضاء الأمر، يقال: عزمت الأمر، وعزمت عليه، واعتزمت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -401,6 +620,14 @@
     "text": "لا تعرض بوجهك عنهم في ناحية من الكبر. والصعر: ميل في العنق. والصعر: داء يأخذ البعير في رأسه فيقلب رأسه في جانب، فشبه الذي يتكبر على الناس به (زه) وصعر وصاعر لغتان كضعف وضاعف.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "لا تمل وجهك كبرا وتعاظما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَلَا تُصَعِّرۡ خَدَّكَ»."
    }
   ],
   "ishtiqaq": [
@@ -437,6 +664,71 @@
     "text": "خيلاء وكبرياء.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "مختالا متبخترا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-18-15",
+  "lafz": "مُخۡتَالࣲ",
+  "root": "خ-ي-ل",
+  "locations": [
+   "31:18:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "متكبر بفعله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص304",
+    "text": "الخيال: أصله الصورة المجردة كالصورة المتصورة في المنام",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-18-16",
+  "lafz": "فَخُورࣲ",
+  "root": "ف-خ-ر",
+  "locations": [
+   "31:18:16"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "متكبر بقوله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص627",
+    "text": "الفخر: المباهاة في الأشياء الخارجة عن الإنسان كالمال والجاه، ويقال: له الفخر، ورجل فاخر، وفخور، وفخير، على التكثير.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -466,6 +758,14 @@
     "text": "أي اعدل فيه فلا تتكبر فيه، ولا تدب دبيبا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "تواضع، وكن بين المسرع، والمبطئ.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَٱقۡصِدۡ»."
    }
   ],
   "ishtiqaq": [
@@ -507,6 +807,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص263",
     "text": "انقص منه [زه] يقال: غض منه، إذا نقص منه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "اخفض.",
     "voice": "own",
     "verified": "auto"
    }
@@ -565,6 +872,13 @@
     "text": "أي أقبحها، وإنما يكره رفع الصوت في الخصومة والباطل. ورفع الصوت محمود في مواطن منها الأذان والتلبية.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "أقبح، وأبغض.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -572,6 +886,65 @@
     "book": "raghib_mufradat",
     "loc": "ص823",
     "text": "الإنكار: ضد العرفان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-20-5",
+  "lafz": "سَخَّرَ",
+  "root": "س-خ-ر",
+  "locations": [
+   "31:20:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "ذلل لكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَخَّرَ لَكُم»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص402",
+    "text": "التسخير: سياقة إلى الغرض المختص قهرا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-20-13",
+  "lafz": "وَأَسۡبَغَ",
+  "root": "س-ب-غ",
+  "locations": [
+   "31:20:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "عمكم بنعمه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص395",
+    "text": "درع سابغ: تام واسع.",
     "voice": "own",
     "verified": "auto"
    }
@@ -601,6 +974,145 @@
     "book": "raghib_mufradat",
     "loc": "ص699",
     "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-22-2",
+  "lafz": "يُسۡلِمۡ وَجۡهَهُۥٓ",
+  "root": "س-ل-م",
+  "locations": [
+   "31:22:2",
+   "31:22:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "يخلص عبادته وقصده إلى الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص421",
+    "text": "السلم والسلامة: التعري من الآفات الظاهرة والباطنة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-22-9",
+  "lafz": "ٱسۡتَمۡسَكَ",
+  "root": "م-س-ك",
+  "locations": [
+   "31:22:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "تعلق، واعتصم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص768",
+    "text": "إمساك الشيء: التعلق به وحفظه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-22-10",
+  "lafz": "بِٱلۡعُرۡوَةِ ٱلۡوُثۡقَىٰۗ",
+  "root": "ع-ر-و",
+  "locations": [
+   "31:22:10",
+   "31:22:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "أوثق سبب موصل إلى رضوان الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-22-14",
+  "lafz": "عَٰقِبَةُ",
+  "root": "ع-ق-ب",
+  "locations": [
+   "31:22:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "مآل، ومرجع.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَٰقِبَةُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص575",
+    "text": "العقب: مؤخر الرجل، وقيل: عقب، وجمعه: أعقاب، وروي: «ويل للأعقاب من النار» واستعير العقب للولد وولد الولد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-24-7",
+  "lafz": "غَلِيظࣲ",
+  "root": "غ-ل-ظ",
+  "locations": [
+   "31:24:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "فظيع ثقيل.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص612",
+    "text": "الغلظة ضد الرقة، ويقال: غلظة وغلظة، وأصله أن يستعمل في الأجسام لكن قد يستعار للمعاني كالكبير والكثير.",
     "voice": "own",
     "verified": "auto"
    }
@@ -718,6 +1230,115 @@
   ]
  },
  {
+  "id": "31-29-5",
+  "lafz": "يُولِجُ",
+  "root": "و-ل-ج",
+  "locations": [
+   "31:29:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "يدخل؛ بأن يأخذ من ساعات الليل فيطول النهار، والعكس.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُولِجُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص882",
+    "text": "الولوج: الدخول في مضيق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-31-4",
+  "lafz": "ٱلۡفُلۡكَ",
+  "root": "ف-ل-ك",
+  "locations": [
+   "31:31:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص211",
+    "text": "السفن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص645",
+    "text": "الفلك: السفينة، ويستعمل ذلك للواحد والجمع",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-31-8",
+  "lafz": "بِنِعۡمَتِ",
+  "root": "ن-ع-م",
+  "locations": [
+   "31:31:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "بأمر الله ورحمته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِنِعۡمَتِ ٱللَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص814",
+    "text": "النعمة: الحالة الحسنة، وبناء النعمة بناء الحالة التي يكون عليها الإنسان كالجلسة والركبة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-32-2",
+  "lafz": "غَشِيَهُم",
+  "root": "غ-ش-و",
+  "locations": [
+   "31:32:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "علاهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "31-32-4",
   "lafz": "كَٱلظُّلَلِ",
   "root": "ظ-ل-ل",
@@ -760,6 +1381,13 @@
     "text": "أي: كقطع السحاب",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "كالسحاب، أو الجبال المظلة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -767,6 +1395,35 @@
     "book": "raghib_mufradat",
     "loc": "ص535",
     "text": "الظل: ضد الضح، وهو أعم من الفيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-32-15",
+  "lafz": "مُّقۡتَصِدࣱۚ",
+  "root": "ق-ص-د",
+  "locations": [
+   "31:32:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "متوسط لم يقم بشكر الله على وجه الكمال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص672",
+    "text": "القصد: استقامة الطريق، يقال: قصدت قصده",
     "voice": "own",
     "verified": "auto"
    }
@@ -813,6 +1470,13 @@
     "text": "أي غدار. والختر: أقبح الغدر.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "غدار ناقض للعهد.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -820,6 +1484,35 @@
     "book": "raghib_mufradat",
     "loc": "ص274",
     "text": "الختر: غدر يختر فيه الإنسان، أي: يضعف ويكسر لاجتهاده فيه، قال الله تعالى: كل ختار كفور [لقمان/ 32].",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-32-22",
+  "lafz": "كَفُورࣲ",
+  "root": "ك-ف-ر",
+  "locations": [
+   "31:32:22"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "جحود لنعم الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص714",
+    "text": "الكفر في اللغة: ستر الشيء",
     "voice": "own",
     "verified": "auto"
    }
@@ -859,6 +1552,14 @@
     "text": "لا يغني عنه. ويجزي عنه بضم الياء يعني يكفي عنه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "لا يغني فيه والد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَّا يَجۡزِي وَالِدٌ»."
    }
   ]
  },
@@ -886,6 +1587,36 @@
     "book": "raghib_mufradat",
     "loc": "ص875",
     "text": "الوعد يكون في الخير والشر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "31-33-24",
+  "lafz": "تَغُرَّنَّكُمُ",
+  "root": "غ-ر-ر",
+  "locations": [
+   "31:33:24"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "فلا تخدعنكم، وتلهينكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَا تَغُرَّنَّكُمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص603",
+    "text": "يقال: غررت فلانا: أصبت غرته ونلت منه ما أريده",
     "voice": "own",
     "verified": "auto"
    }
@@ -927,6 +1658,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص263–264",
     "text": "الشيطان، وكل من غر فهو غرور. والغرور، بضم الغين: الباطل، مصدر غررت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص212",
+    "text": "ما يغر ويخدع من شيطان وغيره.",
     "voice": "own",
     "verified": "auto"
    }

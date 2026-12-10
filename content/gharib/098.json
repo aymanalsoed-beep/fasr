@@ -71,6 +71,13 @@
     "text": "زائلين.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "تاركين كفرهم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -78,6 +85,124 @@
     "book": "raghib_mufradat",
     "loc": "ص643",
     "text": "الفكك: التفريج، وفك الرهن: تخليصه، وفك الرقبة: عتقها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-1-12",
+  "lafz": "ٱلۡبَيِّنَةُ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "98:1:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "العلامة التي وعدوا بها في الكتب السابقة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-2-1",
+  "lafz": "رَسُولࣱ",
+  "root": "ر-س-ل",
+  "locations": [
+   "98:2:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "أي: والبينة رسول من الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رَسُولࣱ مِّنَ ٱللَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص352",
+    "text": "أصل الرسل: الانبعاث على التؤدة ويقال: ناقة رسلة: سهلة السير",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-2-4",
+  "lafz": "يَتۡلُواْ",
+  "root": "ت-ل-و",
+  "locations": [
+   "98:2:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "يقرأ.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَتۡلُواْ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص167",
+    "text": "تلاه: تبعه متابعة ليس بينهم ما ليس منها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-2-6",
+  "lafz": "مُّطَهَّرَةࣰ",
+  "root": "ط-ه-ر",
+  "locations": [
+   "98:2:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "منزهة من الباطل، محفوظة من الشياطين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص525",
+    "text": "يقال: طهرت المرأة طهرا وطهارة",
     "voice": "own",
     "verified": "auto"
    }
@@ -108,6 +233,13 @@
     "text": "عادلة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "أخبار صادقة، وأوامر عادلة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -115,6 +247,144 @@
     "book": "raghib_mufradat",
     "loc": "ص699",
     "text": "الكتب: ضم أديم إلى أديم بالخياطة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-4-2",
+  "lafz": "تَفَرَّقَ",
+  "root": "ف-ر-ق",
+  "locations": [
+   "98:4:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "اختلف.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص632",
+    "text": "الفرق يقارب الفلق لكن الفلق يقال اعتبارا بالانشقاق، والفرق يقال اعتبارا بالانفصال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-4-4",
+  "lafz": "أُوتُواْ ٱلۡكِتَٰبَ",
+  "root": "أ-ت-ي",
+  "locations": [
+   "98:4:4",
+   "98:4:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "اليهود والنصارى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُوتُواْ ٱلۡكِتَٰبَ»."
+   }
+  ]
+ },
+ {
+  "id": "98-4-11",
+  "lafz": "ٱلۡبَيِّنَةُ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "98:4:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "من بعد ما تبينوا أنه نبي حقا، تفرقوا، وكانوا مجتمعين على صحة نبوته قبل ذلك.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-5-6",
+  "lafz": "مُخۡلِصِينَ",
+  "root": "خ-ل-ص",
+  "locations": [
+   "98:5:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "قاصدين وجه الله وحده.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص292",
+    "text": "الخالص كالصافي إلا أن الخالص هو ما زال عنه شوبه بعد أن كان فيه",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-5-9",
+  "lafz": "حُنَفَآءَ",
+  "root": "ح-ن-ف",
+  "locations": [
+   "98:5:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "مائلين عن الشرك إلى الإيمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص260",
+    "text": "الحنف: هو ميل عن الضلال إلى الاستقامة",
     "voice": "own",
     "verified": "auto"
    }
@@ -138,6 +408,14 @@
     "text": "أضاف الدين إلى المؤنث.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "الاستقامة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱلۡقَيِّمَةِ»."
    }
   ],
   "ishtiqaq": [
@@ -174,6 +452,13 @@
     "text": "الخلق، مأخوذ من برأ الله الخلق، أي خلقهم فترك همزها ومنهم من يجعلها من البرى وهو التراب لخلق آدم عليه الصلاة والسلام من التراب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "الخليقة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -181,6 +466,26 @@
     "book": "raghib_mufradat",
     "loc": "ص121",
     "text": "أصل البرء والبراء والتبري: التقصي مما يكره مجاورته",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "98-8-5",
+  "lafz": "عَدۡنࣲ",
+  "root": null,
+  "locations": [
+   "98:8:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص414",
+    "text": "إقامة، واستقرار.",
     "voice": "own",
     "verified": "auto"
    }

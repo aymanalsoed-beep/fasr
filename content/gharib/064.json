@@ -1,5 +1,113 @@
 [
  {
+  "id": "64-1-1",
+  "lafz": "يُسَبِّحُ",
+  "root": "س-ب-ح",
+  "locations": [
+   "64:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "ينزه الله عما لا يليق به.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-3-9",
+  "lafz": "ٱلۡمَصِيرُ",
+  "root": "ص-ي-ر",
+  "locations": [
+   "64:3:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "المرجع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-5-9",
+  "lafz": "وَبَالَ أَمۡرِهِمۡ",
+  "root": "و-ب-ل",
+  "locations": [
+   "64:5:9",
+   "64:5:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "سوء عاقبة كفرهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص852",
+    "text": "الوبل والوابل: المطر الثقيل القطار.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-6-11",
+  "lafz": "وَتَوَلَّواْۖ",
+  "root": "و-ل-ي",
+  "locations": [
+   "64:6:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "أعرضوا عن الحق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "64-7-1",
   "lafz": "زَعَمَ",
   "root": "ز-ع-م",
@@ -29,6 +137,56 @@
   ]
  },
  {
+  "id": "64-8-4",
+  "lafz": "وَٱلنُّورِ",
+  "root": "ن-و-ر",
+  "locations": [
+   "64:8:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "القرآن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-9-3",
+  "lafz": "لِيَوۡمِ ٱلۡجَمۡعِۖ",
+  "root": "ي-و-م",
+  "locations": [
+   "64:9:3",
+   "64:9:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "يوم القيامة الذي يحشر فيه الأولون والآخرون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص894",
+    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "64-9-6",
   "lafz": "يَوۡمُ ٱلتَّغَابُنِۗ",
   "root": "ي-و-م",
@@ -51,6 +209,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص317",
     "text": "يوم يغبن فيه أهل الجنة أهل النار. وأصل الغبن",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "يظهر فيه خسارة الكفار، وغبنهم، بتركهم الإيمان.",
     "voice": "own",
     "verified": "auto"
    }
@@ -92,6 +257,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «وَمَن يُؤۡمِنۢ بِٱللَّهِ وَيَعۡمَلۡ صَٰلِحࣰا يُكَفِّرۡ عَنۡهُ سَيِّـَٔاتِهِۦ وَيُدۡخِلۡهُ جَنَّٰتࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "يمح.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُكَفِّرۡ»."
    }
   ],
   "ishtiqaq": [
@@ -99,6 +272,36 @@
     "book": "raghib_mufradat",
     "loc": "ص90",
     "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-11-6",
+  "lafz": "بِإِذۡنِ",
+  "root": "أ-ذ-ن",
+  "locations": [
+   "64:11:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "بقضائه، وقدره.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِإِذۡنِ ٱللَّهِۗ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص70",
+    "text": "الأذن: الجارحة، وشبه به من حيث الحلقة أذن القدر وغيرها",
     "voice": "own",
     "verified": "auto"
    }
@@ -124,6 +327,14 @@
     "text": "يقال: \"إذا ابتلي صبر، وإذا أنعم عليه شكر، وإذا ظلم غفر\".",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "يوفقه للتسليم بالقضاء، والصبر على المقدور.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَهۡدِ قَلۡبَهُۥۚ»."
    }
   ],
   "ishtiqaq": [
@@ -131,6 +342,163 @@
     "book": "raghib_mufradat",
     "loc": "ص90",
     "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-12-6",
+  "lafz": "تَوَلَّيۡتُمۡ",
+  "root": "و-ل-ي",
+  "locations": [
+   "64:12:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "أعرضتم عن طاعة الرسول ﷺ.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص885",
+    "text": "الولاء والتوالي: أن يحصل شيئان فصاعدا حصولا ليس بينهما ما ليس منهما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-13-8",
+  "lafz": "فَلۡيَتَوَكَّلِ",
+  "root": "و-ك-ل",
+  "locations": [
+   "64:13:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "فليعتمد، وليفوض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص882",
+    "text": "التوكيل: أن تعتمد على غيرك وتجعله نائبا عنك، والوكيل فعيل بمعنى المفعول.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-14-8",
+  "lafz": "عَدُوࣰّا",
+  "root": "ع-د-و",
+  "locations": [
+   "64:14:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "بصدكم عن سبيل الله، وتثبيطكم عن طاعة الله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَدُوࣰّا لَّكُمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "64-14-12",
+  "lafz": "تَعۡفُواْ",
+  "root": "ع-ف-و",
+  "locations": [
+   "64:14:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص347",
+    "text": "تتجاوزوا عن سيئاتهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-14-13",
+  "lafz": "وَتَصۡفَحُواْ",
+  "root": "ص-ف-ح",
+  "locations": [
+   "64:14:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص348",
+    "text": "تعرضوا عنها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص486",
+    "text": "صفح الشيء: عرضه وجانبه، كصفحة الوجه، وصفحة السيف، وصفحة الحجر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "64-14-14",
+  "lafz": "وَتَغۡفِرُواْ",
+  "root": "غ-ف-ر",
+  "locations": [
+   "64:14:14"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص348",
+    "text": "تستروها عليهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص609",
+    "text": "الغفر: إلباس ما يصونه عن الدنس",
     "voice": "own",
     "verified": "auto"
    }
@@ -155,6 +523,14 @@
     "text": "أي إغرام؛ كما يقال: فتن فلان بالمرأة وشغف بها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص348",
+    "text": "بلاء، واختبار لكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فِتۡنَةࣱۚ»."
    }
   ]
  },
@@ -177,6 +553,14 @@
     "text": "قال ابن عيينة: \"الشح: الظلم. وليس الشح أن تبخل بما في يدك؛ لأن الله تعالى يقول: {ومن يبخل فإنما يبخل عن نفسه}.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص348",
+    "text": "يكف بخلها الشديد، وطمعها بما في أيدي الناس.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَن يُوقَ شُحَّ نَفۡسِهِۦ»."
    }
   ]
  }

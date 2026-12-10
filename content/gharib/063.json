@@ -38,6 +38,102 @@
     "text": "أي استتروا بالحلف: كلما ظهر [النبي] على شيء منهم يوجب معاقبتهم، حلفوا كاذبين.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "وقاية وسترة لهم من المؤاخذة والعذاب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جُنَّةࣰ»."
+   }
+  ]
+ },
+ {
+  "id": "63-3-3",
+  "lafz": "ءَامَنُواْ",
+  "root": "أ-م-ن",
+  "locations": [
+   "63:3:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "أي: في الظاهر لا غير.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص90",
+    "text": "أصل الأمن: طمأنينة النفس وزوال الخوف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-3-6",
+  "lafz": "فَطُبِعَ",
+  "root": "ط-ب-ع",
+  "locations": [
+   "63:3:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "ختم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص515",
+    "text": "الطبع: أن تصور الشيء بصورة ما، كطبع السكة، وطبع الدراهم، وهو أعم من الختم وأخص من النقش، والطابع والخاتم: ما يطبع ويختم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-3-11",
+  "lafz": "يَفۡقَهُونَ",
+  "root": "ف-ق-ه",
+  "locations": [
+   "63:3:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "لا يفهمون ما فيه صلاحهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَفۡقَهُونَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص642",
+    "text": "الفقه: هو التوصل إلى علم غائب بعلم شاهد، فهو أخص من العلم.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -56,6 +152,36 @@
     "book": "samin_umda",
     "loc": "ج1/ص327",
     "text": "أي صورهم الظاهرة، تنبيها أنها أشباح ليس فيها معنى يعتد به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-4-7",
+  "lafz": "تَسۡمَعۡ لِقَوۡلِهِمۡۖ",
+  "root": "س-م-ع",
+  "locations": [
+   "63:4:7",
+   "63:4:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "تسمع لحديثهم؛ لفصاحتهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص425",
+    "text": "السمع: قوة في الأذن به يدرك الأصوات، وفعله يقال له السمع أيضا، وقد سمع سمعا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -114,6 +240,14 @@
     "voice": "own",
     "verified": "auto",
     "note": "تفسيرٌ لقوله: «مُّسَنَّدَةࣱۖ»."
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "كأنهم لخلو قلوبهم من الإيمان، وعقولهم من الفهم: أخشاب ملقاة على حائط.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَأَنَّهُمۡ خُشُبࣱ مُّسَنَّدَةࣱۖ»."
    }
   ]
  },
@@ -142,6 +276,14 @@
       "n": "الشاعر"
      }
     ]
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "يظنون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَحۡسَبُونَ»."
    }
   ],
   "ishtiqaq": [
@@ -176,6 +318,116 @@
   ]
  },
  {
+  "id": "63-4-19",
+  "lafz": "قَٰتَلَهُمُ",
+  "root": "ق-ت-ل",
+  "locations": [
+   "63:4:19"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "أخزاهم، وطردهم من رحمته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَٰتَلَهُمُ ٱللَّهُۖ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص655",
+    "text": "أصل القتل: إزالة الروح عن الجسد كالموت، لكن إذا اعتبر بفعل المتولي لذلك يقال: قتل، وإذا اعتبر بفوت الحياة يقال: موت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-4-22",
+  "lafz": "يُؤۡفَكُونَ",
+  "root": "أ-ف-ك",
+  "locations": [
+   "63:4:22"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "كيف يصرفون عن الإيمان بعد قيام البرهان؟!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أَنَّىٰ يُؤۡفَكُونَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص79",
+    "text": "الإفك: كل مصروف عن وجهه الذي يحق أن يكون عليه، ومنه قيل للرياح العادلة عن المهاب: مؤتفكة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-5-9",
+  "lafz": "لَوَّوۡاْ",
+  "root": "ل-و-ي",
+  "locations": [
+   "63:5:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "عطفوها إعراضا، واستهزاء.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَوَّوۡاْ»."
+   }
+  ]
+ },
+ {
+  "id": "63-5-12",
+  "lafz": "يَصُدُّونَ",
+  "root": "ص-د-د",
+  "locations": [
+   "63:5:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "يعرضون.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص477",
+    "text": "الصدود والصد قد يكون انصرافا عن الشيء وامتناعا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "63-7-12",
   "lafz": "يَنفَضُّواْۗ",
   "root": "ف-ض-ض",
@@ -199,6 +451,132 @@
     "text": "يتفرقوا .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "يتفرقوا عنه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-8-3",
+  "lafz": "رَّجَعۡنَآ",
+  "root": "ر-ج-ع",
+  "locations": [
+   "63:8:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص345",
+    "text": "من غزوة بني المصطلق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص342",
+    "text": "الرجوع: العود إلى ما كان منه البدء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-8-7",
+  "lafz": "ٱلۡأَعَزُّ",
+  "root": "ع-ز-ز",
+  "locations": [
+   "63:8:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "الأقوى؛ يعنون: أنفسهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-8-9",
+  "lafz": "ٱلۡأَذَلَّۚ",
+  "root": "ذ-ل-ل",
+  "locations": [
+   "63:8:9"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "الأضعف والأهون؛ يعنون: رسول الله ﷺ، ومن معه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-8-11",
+  "lafz": "ٱلۡعِزَّةُ",
+  "root": "ع-ز-ز",
+  "locations": [
+   "63:8:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "القوة، والغلبة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "63-9-5",
+  "lafz": "تُلۡهِكُمۡ",
+  "root": "ل-ه-و",
+  "locations": [
+   "63:9:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "لا تشغلكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا تُلۡهِكُمۡ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص748",
+    "text": "أَلْهاهُ كذا. أي: شغله عمّا هو أهمّ إليه",
+    "voice": "own",
+    "verified": true
    }
   ]
  },
@@ -255,6 +633,14 @@
     "text": "هلّا .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "هلا أمهلتني، وأخرت أجلي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَوۡلَآ أَخَّرۡتَنِيٓ»."
    }
   ],
   "ishtiqaq": [
@@ -321,6 +707,35 @@
       "n": "غير منسوب"
      }
     ]
+   }
+  ]
+ },
+ {
+  "id": "63-11-7",
+  "lafz": "أَجَلُهَاۚ",
+  "root": "أ-ج-ل",
+  "locations": [
+   "63:11:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص346",
+    "text": "وقت موتها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص65",
+    "text": "الأجل: المدة المضروبة للشيء، قال تعالى: لتبلغوا أجلا مسمى [غافر/ 67]، أيما الأجلين قضيت [القصص/ 28].",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  }

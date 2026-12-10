@@ -25,6 +25,36 @@
   ]
  },
  {
+  "id": "65-1-6",
+  "lafz": "فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ",
+  "root": "ط-ل-ق",
+  "locations": [
+   "65:1:6",
+   "65:1:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "مستقبلات لعدتهن، أي: في طهر لم يقع فيه جماع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص523",
+    "text": "أصل الطلاق: التخلية من الوثاق",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "65-1-8",
   "lafz": "وَأَحۡصُواْ ٱلۡعِدَّةَۖ",
   "root": "ح-ص-ي",
@@ -40,6 +70,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص470",
     "text": "يريد: الحيض. ويقال: الأطهار.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "احفظوها؛ لتعلموا وقت الرجعة إن أردتم المراجعة.",
     "voice": "own",
     "verified": "auto"
    }
@@ -71,6 +108,37 @@
     "book": "raghib_mufradat",
     "loc": "ص278",
     "text": "خرج خروجا: برز من مقره أو حاله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-1-22",
+  "lafz": "بِفَٰحِشَةࣲ مُّبَيِّنَةࣲۚ",
+  "root": "ف-ح-ش",
+  "locations": [
+   "65:1:22",
+   "65:1:23"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "بمعصية ظاهرة؛ كالزنى، والتطاول على الزوج باللسان.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِفَٰحِشَةࣲ مُّبَيِّنَةࣲۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص626",
+    "text": "الفحش والفحشاء والفاحشة: ما عظم قبحه من الأفعال والأقوال",
     "voice": "own",
     "verified": "auto"
    }
@@ -114,6 +182,13 @@
     "text": "أي منتهى العدة -: فإما أمسكتم عن الطلاق فكن أزواجا؛ أو فارقتم فراقا جميلا لا إضرار فيه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "قاربن أن ينتهين من عدتهن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -143,6 +218,14 @@
     "text": "أي: عدالة",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "صاحبي عدالة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذَوَيۡ عَدۡلࣲ»."
    }
   ],
   "ishtiqaq": [
@@ -150,6 +233,154 @@
     "book": "raghib_mufradat",
     "loc": "ص551",
     "text": "العدالة والمعادلة: لفظ يقتضي معنى المساواة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-2-13",
+  "lafz": "وَأَقِيمُواْ",
+  "root": "ق-و-م",
+  "locations": [
+   "65:2:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "أدوا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص690",
+    "text": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-2-30",
+  "lafz": "مَخۡرَجࣰا",
+  "root": "خ-ر-ج",
+  "locations": [
+   "65:2:30"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "فرجا من كل ضيق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص278",
+    "text": "خرج خروجا: برز من مقره أو حاله",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-3-5",
+  "lafz": "يَحۡتَسِبُۚ",
+  "root": "ح-س-ب",
+  "locations": [
+   "65:3:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "لا يخطر بباله، ولا يتوقع.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَحۡتَسِبُۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-3-11",
+  "lafz": "حَسۡبُهُۥٓۚ",
+  "root": "ح-س-ب",
+  "locations": [
+   "65:3:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "كافيه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص231",
+    "text": "ون الأحزاب لم يذهبوا وإن يأت الأحزاب يودوا لو أنهم بادون في الأعراب [الأحزاب/ 20]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-3-14",
+  "lafz": "بَٰلِغُ أَمۡرِهِۦۚ",
+  "root": "ب-ل-غ",
+  "locations": [
+   "65:3:14",
+   "65:3:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "منفذ حكمه؛ لا يفوته شيء، ولا يعجزه مطلوب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بَٰلِغُ أَمۡرِهِۦۚ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص144",
+    "text": "البلوغ والبلاغ: الانتهاء إلى أقصى المقصد والمنتهى",
     "voice": "own",
     "verified": "auto"
    }
@@ -181,6 +412,14 @@
     "text": "منتهى .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "أجلا ينتهي إليه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قَدۡرࣰا»."
    }
   ]
  },
@@ -199,6 +438,13 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص260",
     "text": "واحدها ذات..",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "انقطع رجاؤهن؛ لكبرهن.",
     "voice": "own",
     "verified": "auto"
    }
@@ -230,6 +476,13 @@
     "text": "أي شككتم.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "شككتم؛ فلم تدروا ما الحكم فيهن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -259,6 +512,14 @@
     "text": "واحدها ذات..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "صاحبات الحمل.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأُوْلَٰتُ ٱلۡأَحۡمَالِ»."
    }
   ],
   "ishtiqaq": [
@@ -266,6 +527,37 @@
     "book": "raghib_mufradat",
     "loc": "ص256",
     "text": "أسفارا [الجمعة/ 5]، وقال تعالى: كأنهم حمر مستنفرة [المدثر/ 50]",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-3",
+  "lafz": "حَيۡثُ سَكَنتُم",
+  "root": "ح-ي-ث",
+  "locations": [
+   "65:6:3",
+   "65:6:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص349",
+    "text": "قبل سكناكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِنۡ حَيۡثُ سَكَنتُم»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "حيث عبارة عن مكان مبهم يشرح بالجملة التي بعده، نحو قوله تعالى: وحيث ما كنتم [البقرة/ 144]، ومن حيث خرجت [البقرة/ 149].",
     "voice": "own",
     "verified": "auto"
    }
@@ -316,6 +608,14 @@
     "text": "سعتكم ومقدرتكم، من الجدة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "على قدر وسعكم، وطاقتكم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مِّن وُجۡدِكُمۡ»."
    }
   ],
   "ishtiqaq": [
@@ -345,6 +645,27 @@
     "text": "قد بيناه في سورة البقرة.",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-6-13",
+  "lafz": "أُوْلَٰتِ",
+  "root": null,
+  "locations": [
+   "65:6:13"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "ذوات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «أُوْلَٰتِ»."
    }
   ]
  },
@@ -381,6 +702,14 @@
     "text": "أي ليأمر بعضكم بعضا به.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "وليامر بعضكم بعضا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَأۡتَمِرُواْ»."
    }
   ],
   "ishtiqaq": [
@@ -422,6 +751,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص318",
     "text": "تضايقتم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "تشاححتم في الإرضاع فامتنع الأب من الأجرة، والأم من الرضاع.",
     "voice": "own",
     "verified": "auto"
    }
@@ -467,6 +803,13 @@
     "text": "أي ضيق عليه، ومنه اشتق الأقدر أي القصير العنق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "ضيق.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -474,6 +817,26 @@
     "book": "raghib_mufradat",
     "loc": "ص657",
     "text": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-8-1",
+  "lafz": "وَكَأَيِّن",
+  "root": null,
+  "locations": [
+   "65:8:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "كثير.",
     "voice": "own",
     "verified": "auto"
    }
@@ -519,6 +882,14 @@
     "text": "يعني عتا أهلها عن أمر ربهم، أي تكبروا وتجبروا، يقال لكل جبار: عات.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "عصت، وتجبرت.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عَتَتۡ»."
    }
   ],
   "ishtiqaq": [
@@ -579,6 +950,14 @@
     "text": "أي منكرا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "منكرا عظيما.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نُّكۡرࣰا»."
    }
   ],
   "ishtiqaq": [
@@ -586,6 +965,36 @@
     "book": "raghib_mufradat",
     "loc": "ص554",
     "text": "ماء عذب طيب بارد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "65-9-2",
+  "lafz": "وَبَالَ أَمۡرِهَا",
+  "root": "و-ب-ل",
+  "locations": [
+   "65:9:2",
+   "65:9:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص350",
+    "text": "سوء عاقبة عتوهم، وكفرهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص852",
+    "text": "الوبل والوابل: المطر الثقيل القطار.",
     "voice": "own",
     "verified": "auto"
    }

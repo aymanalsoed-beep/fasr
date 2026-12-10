@@ -17,6 +17,13 @@
     "text": "سأل سائل. أي دعا داع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "دعا داع.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -36,6 +43,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص485",
     "text": "يريد: معارج الملائكة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "بوقوع العذاب عليهم.",
     "voice": "own",
     "verified": "auto"
    }
@@ -80,6 +94,115 @@
   ]
  },
  {
+  "id": "70-3-4",
+  "lafz": "ٱلۡمَعَارِجِ",
+  "root": "ع-ر-ج",
+  "locations": [
+   "70:3:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "صاحب العلو والجلال.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ذِي ٱلۡمَعَارِجِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص557",
+    "text": "العروج: ذهاب في صعود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-4-1",
+  "lafz": "تَعۡرُجُ",
+  "root": "ع-ر-ج",
+  "locations": [
+   "70:4:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "تصعد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص557",
+    "text": "العروج: ذهاب في صعود.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-4-3",
+  "lafz": "وَٱلرُّوحُ",
+  "root": "ر-و-ح",
+  "locations": [
+   "70:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "جبريل عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-5-2",
+  "lafz": "صَبۡرࣰا جَمِيلًا",
+  "root": "ص-ب-ر",
+  "locations": [
+   "70:5:2",
+   "70:5:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "لا جزع فيه، ولا شكوى منه لغير الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص474",
+    "text": "الصبر: الإمساك في ضيق، يقال: صبرت الدابة: حبستها بلا علف",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "70-8-4",
   "lafz": "كَٱلۡمُهۡلِ",
   "root": "م-ه-ل",
@@ -94,6 +217,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص485",
     "text": "ما أذيب من الفضة والنحاس.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "مثل حثالة الزيت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -118,6 +248,14 @@
     "text": "أي كالصوف. وذلك: أنها تبس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "كالصوف المصبوغ المنفوش الذي ذرته الريح.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَٱلۡعِهۡنِ»."
    }
   ]
  },
@@ -144,6 +282,43 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص485",
     "text": "أي لا يسأل ذو قرابة عن قرابته؛ ولكنهم {يبصرونهم} أي يعرفونهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "قريب.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «حَمِيمٌ»."
+   }
+  ]
+ },
+ {
+  "id": "70-11-1",
+  "lafz": "يُبَصَّرُونَهُمۡۚ",
+  "root": "ب-ص-ر",
+  "locations": [
+   "70:11:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "يشاهد بعضهم بعضا، ويعرفه ولا يكلمه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص127",
+    "text": "البصر يقال للجارحة الناظرة",
     "voice": "own",
     "verified": "auto"
    }
@@ -230,6 +405,13 @@
     "text": "عشيرته الأدنون.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "عشيرته.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -239,6 +421,27 @@
     "text": "الفصل: إبانة أحد الشيئين من الآخر: حتى يكون بينهما فرجة",
     "voice": "own",
     "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-13-3",
+  "lafz": "تُـٔۡوِيهِ",
+  "root": "أ-و-ي",
+  "locations": [
+   "70:13:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "تضمه، وينتمي إليها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تُـٔۡوِيهِ»."
    }
   ]
  },
@@ -266,6 +469,46 @@
     "book": "raghib_mufradat",
     "loc": "ص73",
     "text": "الأرض: الجرم المقابل للسماء، وجمعه أرضون، ولا تجيء مجموعة في القرآن، ويعبر بها عن أسفل الشيء، كما يعبر بالسماء عن أعلاه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-15-1",
+  "lafz": "كَلَّآۖ",
+  "root": null,
+  "locations": [
+   "70:15:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "ليس الأمر كما تتمناه أيها الكافر من حصول الافتداء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-15-3",
+  "lafz": "لَظَىٰ",
+  "root": null,
+  "locations": [
+   "70:15:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "جهنم تتلهب نارها، وتتلظى.",
     "voice": "own",
     "verified": "auto"
    }
@@ -303,6 +546,13 @@
     "text": "جمع شواة، وهي فلقة الرأس [زه] أو هي جعله في الوعاء. يقال: أوعيت المتاع في الوعاء، إذا جعلته فيه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "تنزع بشدة حرها جلدة الراس، وسائر أطراف البدن.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -310,6 +560,26 @@
     "book": "raghib_mufradat",
     "loc": "ص798",
     "text": "نزع الشيء: جذبه من مقره كنزع القوس عن كبده، ويستعمل ذلك في الأعراض، ومنه: نزع العداوة والمحبة من القلب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-18-2",
+  "lafz": "فَأَوۡعَىٰٓ",
+  "root": "و-ع-ي",
+  "locations": [
+   "70:18:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص363",
+    "text": "أمسك ماله في وعاء، ولم يؤد حق الله فيه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -353,6 +623,13 @@
     "text": "هو كما فسر الله، عز وجل، وقيل: لا يصبر إذا مسه الخير ولا يصبر إذا مسه الشر. والهلوع: الضجور الجزوع. والهلع: أسوأ الجزع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "يجزع عند المصيبة، ويمنع إذا أصابه الخير، وتفسير الهلوع جاء في الآيتين بعدها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -387,6 +664,76 @@
   ]
  },
  {
+  "id": "70-20-4",
+  "lafz": "جَزُوعࣰا",
+  "root": "ج-ز-ع",
+  "locations": [
+   "70:20:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "كثير الأسى والحزن.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-21-3",
+  "lafz": "ٱلۡخَيۡرُ",
+  "root": "خ-ي-ر",
+  "locations": [
+   "70:21:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "المال، واليسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص300",
+    "text": "الخير: ما يرغب فيه الكل، كالعقل مثلا، والعدل، والفضل، والشيء النافع، وضده: الشر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-24-4",
+  "lafz": "حَقࣱّ مَّعۡلُومࣱ",
+  "root": "ح-ق-ق",
+  "locations": [
+   "70:24:4",
+   "70:24:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "نصيب معين فرضه الله عليهم؛ وهو الزكاة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "70-25-2",
   "lafz": "وَٱلۡمَحۡرُومِ",
   "root": "ح-ر-م",
@@ -403,6 +750,13 @@
     "text": "المحارف الذي ليس له في الإسلام نصيب ولا سهم .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "من يتعفف عن السؤال.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -410,6 +764,197 @@
     "book": "raghib_mufradat",
     "loc": "ص229",
     "text": "الحرام: الممنوع منه إما بتسخير إلهي وإما بشري",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-26-3",
+  "lafz": "بِيَوۡمِ ٱلدِّينِ",
+  "root": "ي-و-م",
+  "locations": [
+   "70:26:3",
+   "70:26:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "يوم الجزاء والحساب.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص894",
+    "text": "اليوم يعبر به عن وقت طلوع الشمس إلى غروبها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-28-4",
+  "lafz": "غَيۡرُ مَأۡمُونࣲ",
+  "root": "غ-ي-ر",
+  "locations": [
+   "70:28:4",
+   "70:28:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "لا ينبغي أن يامنه أحد.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص618",
+    "text": "غير يقال على أوجه: الأول: أن تكون للنفي المجرد من غير إثبات معنى به، نحو: مررت برجل غير قائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-30-6",
+  "lafz": "مَلَكَتۡ أَيۡمَٰنُهُمۡ",
+  "root": "م-ل-ك",
+  "locations": [
+   "70:30:6",
+   "70:30:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "إمائهم المملوكات لهم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «مَا مَلَكَتۡ أَيۡمَٰنُهُمۡ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص774",
+    "text": "الملك: هو المتصرف بالأمر والنهي في الجمهور",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-30-9",
+  "lafz": "غَيۡرُ مَلُومِينَ",
+  "root": "غ-ي-ر",
+  "locations": [
+   "70:30:9",
+   "70:30:10"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "غير مؤاخذين.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص618",
+    "text": "غير يقال على أوجه: الأول: أن تكون للنفي المجرد من غير إثبات معنى به، نحو: مررت برجل غير قائم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-31-7",
+  "lafz": "ٱلۡعَادُونَ",
+  "root": "ع-د-و",
+  "locations": [
+   "70:31:7"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "المتجاوزون الحلال إلى الحرام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-32-5",
+  "lafz": "رَٰعُونَ",
+  "root": "ر-ع-ي",
+  "locations": [
+   "70:32:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "حافظون.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رَٰعُونَ»."
+   }
+  ]
+ },
+ {
+  "id": "70-33-4",
+  "lafz": "قَآئِمُونَ",
+  "root": "ق-و-م",
+  "locations": [
+   "70:33:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "مؤدون للشهادة، دون تغيير، أو كتمان.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص690",
+    "text": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
     "voice": "own",
     "verified": "auto"
    }
@@ -439,6 +984,14 @@
     "text": "مسرعين .",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "مسرعين نحوك قد مدوا أعناقهم إليك، مقبلين عليك.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «قِبَلَكَ مُهۡطِعِينَ»."
    }
   ],
   "ishtiqaq": [
@@ -496,6 +1049,43 @@
     "text": "أي جماعات في تفرقة، واحدها: عزة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "جماعات متعددة ومتفرقة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-40-2",
+  "lafz": "أُقۡسِمُ",
+  "root": "ق-س-م",
+  "locations": [
+   "70:40:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "أقسم، و (لا): لتاكيد القسم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَآ أُقۡسِمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسم: إفراز النصيب، يقال: قسمت كذا قسما وقسمة",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -537,6 +1127,35 @@
   ]
  },
  {
+  "id": "70-41-8",
+  "lafz": "بِمَسۡبُوقِينَ",
+  "root": "س-ب-ق",
+  "locations": [
+   "70:41:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "لا أحد يفوتنا ويعجزنا إذا أردناه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص395",
+    "text": "أصل السبق: التقدم في السير، نحو: فالسابقات سبقا [النازعات/ 4]، والاستباق: التسابق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "70-42-1",
   "lafz": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ",
   "root": "و-ذ-ر",
@@ -553,6 +1172,55 @@
     "book": "abu_ubayda_majaz",
     "loc": "ج2/ص270",
     "text": "مجازه: الوعيد..",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-43-4",
+  "lafz": "ٱلۡأَجۡدَاثِ",
+  "root": "ج-د-ث",
+  "locations": [
+   "70:43:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص364",
+    "text": "القبور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-43-8",
+  "lafz": "نُصُبࣲ",
+  "root": "ن-ص-ب",
+  "locations": [
+   "70:43:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص365",
+    "text": "أحجار تعبد من دون الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص807",
+    "text": "نصب الشيء: وضعه وضعا ناتئا كنصب الرمح",
     "voice": "own",
     "verified": "auto"
    }
@@ -611,6 +1279,13 @@
     "text": "يسرعون.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص365",
+    "text": "يهرولون، ويسرعون.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -618,6 +1293,65 @@
     "book": "raghib_mufradat",
     "loc": "ص877",
     "text": "الإيفاض: الإسراع، وأصله أن يعدو من عليه الوفضة، وهي الكنانة تتخشخش عليه، وجمعها: الوفاض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-44-1",
+  "lafz": "خَٰشِعَةً",
+  "root": "خ-ش-ع",
+  "locations": [
+   "70:44:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص365",
+    "text": "ذليلة، منكسرة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «خَٰشِعَةً»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص283",
+    "text": "الخشوع: الضراعة، وأكثر ما يستعمل الخشوع فيما يوجد على الجوارح.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "70-44-3",
+  "lafz": "تَرۡهَقُهُمۡ",
+  "root": "ر-ه-ق",
+  "locations": [
+   "70:44:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص365",
+    "text": "تغشاهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص367",
+    "text": "رهقه الأمر: غشيه بقهر، يقال: رهقته وأرهقته",
     "voice": "own",
     "verified": "auto"
    }

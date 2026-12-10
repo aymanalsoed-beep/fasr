@@ -44,6 +44,13 @@
     "text": "ذهب ضوؤها. وقيل: لفت كما تلف العمامة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "لفت، وذهب ضوؤها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -101,6 +108,13 @@
     "text": "انتشرت وانصبت، ومثله قول العجاج",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "تناثرت، وذهب نورها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -108,6 +122,26 @@
     "book": "raghib_mufradat",
     "loc": "ص704",
     "text": "الكدر: ضد الصفاء، يقال: عيش كدر، والكدرة في اللون خاصة، والكدورة في الماء، وفي العيش، والانكدار: تغير من انتثار الشيء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-3-3",
+  "lafz": "سُيِّرَتۡ",
+  "root": "س-ي-ر",
+  "locations": [
+   "81:3:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "أزيلت عن وجه الأرض؛ فصارت هباء منثورا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -137,6 +171,13 @@
     "text": "من الإبل: الحوامل. واحدتها: \"عشراء\"؛ وهي: التي أتى عليها في الحمل عشرة أشهر؛ ثم لا يزال ذلك اسمها حتى تضع وبعد ما تضع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "النوق الحوامل.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -144,6 +185,64 @@
     "book": "raghib_mufradat",
     "loc": "ص567",
     "text": "العشرة والعشر والعشرون والعشر معروفة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-4-3",
+  "lafz": "عُطِّلَتۡ",
+  "root": "ع-ط-ل",
+  "locations": [
+   "81:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "أهملت، وتركت.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص572",
+    "text": "العطل: فقدان الزينة والشغل",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-5-3",
+  "lafz": "حُشِرَتۡ",
+  "root": "ح-ش-ر",
+  "locations": [
+   "81:5:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "جمعت، واختلطت؛ ليقتص لبعضها من بعض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص237",
+    "text": "الحشر: إخراج الجماعة عن مقرهم وإزعاجهم عنه إلى الحرب ونحوها",
     "voice": "own",
     "verified": "auto"
    }
@@ -178,6 +277,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص337",
     "text": "ملئت- أو جمعت، بلغة خثعم- ونفذ بعضها إلى بعض فصارت بحرا واحدا مملوءا. ويقال معنى سجرت: يقذف بالكواكب فيها ثم تضرم [72/ ب] فتصير نيرانا.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "ملئت حتى خاضت، فانفجرت، ثم اتقدت نيرانا.",
     "voice": "own",
     "verified": "auto"
    }
@@ -224,6 +330,14 @@
     "text": "جمع معها مقارنتها التي كانت على رأيها في الدنيا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "قرنت بأمثالها ونظائرها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «زُوِّجَتۡ»."
    }
   ],
   "ishtiqaq": [
@@ -299,6 +413,26 @@
   ]
  },
  {
+  "id": "81-10-2",
+  "lafz": "ٱلصُّحُفُ",
+  "root": "ص-ح-ف",
+  "locations": [
+   "81:10:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "صحف الأعمال.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "81-10-3",
   "lafz": "نُشِرَتۡ",
   "root": "ن-ش-ر",
@@ -313,6 +447,13 @@
     "book": "samin_umda",
     "loc": "ج4/ص176",
     "text": "أي بسطت ليظهر ما فيها من أعمال العباد لهم، من: نشرت الثوب.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "فتحت، وبسطت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -372,6 +513,13 @@
     "text": "نزعت فطويت كما يكشط الغطاء عن الشيء.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "قلعت، وأزيلت.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -404,6 +552,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص337",
     "text": "أوقدت.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "أوقدت، فأضرمت.",
     "voice": "own",
     "verified": "auto"
    }
@@ -456,6 +611,13 @@
     "text": "هزل: لعب.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "قربت من أهلها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -493,6 +655,65 @@
     "book": "raghib_mufradat",
     "loc": "ص580",
     "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-14-4",
+  "lafz": "أَحۡضَرَتۡ",
+  "root": "ح-ض-ر",
+  "locations": [
+   "81:14:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "قدمت من خير أو شر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص241",
+    "text": "الحضر: خلاف البدو، والحضارة والحضارة: السكون بالحضر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-15-2",
+  "lafz": "أُقۡسِمُ",
+  "root": "ق-س-م",
+  "locations": [
+   "81:15:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص391",
+    "text": "أقسم، و (لا): لتاكيد القسم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَآ أُقۡسِمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسم: إفراز النصيب، يقال: قسمت كذا قسما وقسمة",
     "voice": "own",
     "verified": "auto"
    }
@@ -543,6 +764,62 @@
     "text": "خمسة أنجم: زحل، والمشتري، والمريخ، والزهرة، وعطارد سميت بذلك لأنها تخنس في مجراها، أي ترجع وتكنس، أي تستتر كما تكنس الظباء في كنسها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "النجوم المختفية أنوارها نهارا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-16-1",
+  "lafz": "ٱلۡجَوَارِ",
+  "root": "ج-ر-ي",
+  "locations": [
+   "81:16:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "النجوم الجارية في أفلاكها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص192",
+    "text": "م. والجرامة: رديء التمر المجروم",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-16-2",
+  "lafz": "ٱلۡكُنَّسِ",
+  "root": "ك-ن-س",
+  "locations": [
+   "81:16:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "النجوم المستترة في أبراجها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -584,6 +861,13 @@
     "text": "يقال: عسعس الليل، إذا أقبل ظلامه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "أقبل بظلامه، وأدبر.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -615,6 +899,14 @@
     "text": "أي انتشر وتتابع ضوؤه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "ظهر ضياؤه، وامتد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَنَفَّسَ»."
    }
   ],
   "ishtiqaq": [
@@ -622,6 +914,36 @@
     "book": "raghib_mufradat",
     "loc": "ص473",
     "text": "الصبح والصباح، أول النهار، وهو وقت ما احمر الأفق بحاجب الشمس.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-19-3",
+  "lafz": "رَسُولࣲ كَرِيمࣲ",
+  "root": "ر-س-ل",
+  "locations": [
+   "81:19:3",
+   "81:19:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "هو: جبريل عليه السلام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص352",
+    "text": "أصل الرسل: الانبعاث على التؤدة ويقال: ناقة رسلة: سهلة السير",
     "voice": "own",
     "verified": "auto"
    }
@@ -644,6 +966,13 @@
     "text": "أي قوي متمكن عند اله.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "ذي مكانة رفيعة عند الله.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -651,6 +980,47 @@
     "book": "raghib_mufradat",
     "loc": "ص772",
     "text": "المكان عند أهل اللغة: الموضع الحاوي للشيء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-21-2",
+  "lafz": "ثَمَّ",
+  "root": null,
+  "locations": [
+   "81:21:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "هناك في السموات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-23-2",
+  "lafz": "رَءَاهُ بِٱلۡأُفُقِ",
+  "root": "ر-أ-ي",
+  "locations": [
+   "81:23:2",
+   "81:23:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "رأى نبينا محمد ﷺ جبريل عليه السلام في الأفق على صورته التي خلق عليها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -694,6 +1064,115 @@
     "text": "أي بخيل [زه] بلغة قريش. ومن قرأ بظنين فمعناه متهم، بلغة هذيل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "ببخيل في تبليغ الوحي، وفي قراءة: (بظنين)، أي: متهم على الوحي.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-25-5",
+  "lafz": "رَّجِيمࣲ",
+  "root": "ر-ج-م",
+  "locations": [
+   "81:25:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "مرجوم، مطرود من رحمة الله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص345",
+    "text": "الرجام: الحجارة، والرجم: الرمي بالرجام.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-27-1",
+  "lafz": "إِنۡ هُوَ",
+  "root": null,
+  "locations": [
+   "81:27:1",
+   "81:27:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "ما هو.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-27-5",
+  "lafz": "لِّلۡعَٰلَمِينَ",
+  "root": "ع-ل-م",
+  "locations": [
+   "81:27:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "الإنس، والجن.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِّلۡعَٰلَمِينَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص580",
+    "text": "... أن العليقات يلاقين الرقم والعلوق: الناقة التي ترأم ولدها فتعلق به",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "81-29-7",
+  "lafz": "رَبُّ ٱلۡعَٰلَمِينَ",
+  "root": "ر-ب-ب",
+  "locations": [
+   "81:29:7",
+   "81:29:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص392",
+    "text": "رب الخلائق أجمعين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «رَبُّ ٱلۡعَٰلَمِينَ»."
    }
   ]
  }

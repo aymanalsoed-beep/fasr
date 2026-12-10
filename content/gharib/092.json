@@ -1,5 +1,25 @@
 [
  {
+  "id": "92-1-3",
+  "lafz": "يَغۡشَىٰ",
+  "root": "غ-ش-و",
+  "locations": [
+   "92:1:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "يغطي بظلامه الأرض.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "92-2-3",
   "lafz": "تَجَلَّىٰ",
   "root": "ج-ل-و",
@@ -21,6 +41,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص346",
     "text": "ظهر وبان.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "انكشف بضيائه.",
     "voice": "own",
     "verified": "auto"
    }
@@ -95,6 +122,13 @@
     "text": "أي عملكم لمختلف.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "لمختلف.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -102,6 +136,55 @@
     "book": "raghib_mufradat",
     "loc": "ص445",
     "text": "الشت: تفريق الشعب، يقال: شت جمعهم شتا وشتاتا",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-5-3",
+  "lafz": "أَعۡطَىٰ",
+  "root": "ع-ط-و",
+  "locations": [
+   "92:5:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "بذل ماله متصدقا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-6-2",
+  "lafz": "بِٱلۡحُسۡنَىٰ",
+  "root": "ح-س-ن",
+  "locations": [
+   "92:6:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "بالثواب على أعماله.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص235",
+    "text": "الحسن: عبارة عن كل مبهج مرغوب فيه، وذلك ثلاثة أضرب: مستحسن من جهة العقل.",
     "voice": "own",
     "verified": "auto"
    }
@@ -139,6 +222,14 @@
     "text": "سنهيئه للعودة إلى العمل الصالح ونسهل ذلك عليه. ويقال: اليسرى: الجنة. والعسرى: النار.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "لكل خير، وسعادة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِلۡيُسۡرَىٰ»."
    }
   ],
   "ishtiqaq": [
@@ -173,6 +264,56 @@
   ]
  },
  {
+  "id": "92-10-2",
+  "lafz": "لِلۡعُسۡرَىٰ",
+  "root": "ع-س-ر",
+  "locations": [
+   "92:10:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "لكل عسر، وشقاوة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص566",
+    "text": "العسر: نقيض اليسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-11-2",
+  "lafz": "يُغۡنِي",
+  "root": "غ-ن-ي",
+  "locations": [
+   "92:11:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "لا ينفعه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَا يُغۡنِي»."
+   }
+  ]
+ },
+ {
   "id": "92-11-6",
   "lafz": "تَرَدَّىٰٓ",
   "root": "ر-د-ي",
@@ -203,6 +344,13 @@
     "text": "تفعل من الردى، وهو الهلاك. ويقال: تردى فلان من رأس الجبل، إذا سقط.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "وقع في النار.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -223,6 +371,14 @@
     "text": "أي الدلالة على الحق.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "علينا أن نبين طريق الهدى؛ فضلا منا ورحمة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «إِنَّ عَلَيۡنَا لَلۡهُدَىٰ»."
    }
   ]
  },
@@ -248,6 +404,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص346",
     "text": "تلهب، وأصله تتلظى فأسقطت إحدى التاءين استثقالا لهما في صدر الكلمة ومثله فأنت عنه تلهى وتنزل الملائكة وما أشبهه.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "تتوهج.",
     "voice": "own",
     "verified": "auto"
    }
@@ -281,6 +444,63 @@
     "book": "samin_umda",
     "loc": "ج2/ص352",
     "text": "أي لا يدخلها ويلاقي صلاها، وهو حرها وإيقادها.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "لا يدخلها، ويقاسي حرها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَا يَصۡلَىٰهَآ»."
+   }
+  ]
+ },
+ {
+  "id": "92-17-1",
+  "lafz": "وَسَيُجَنَّبُهَا",
+  "root": "ج-ن-ب",
+  "locations": [
+   "92:17:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "سيبعد عنها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص205",
+    "text": "أصل الجنب: الجارحة، وجمعه: جنوب",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "92-19-6",
+  "lafz": "تُجۡزَىٰٓ",
+  "root": "ج-ز-ي",
+  "locations": [
+   "92:19:6"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص408",
+    "text": "تكافأ؛ فليس إنفاقه مكافأة لمن أحسن إليه.",
     "voice": "own",
     "verified": "auto"
    }

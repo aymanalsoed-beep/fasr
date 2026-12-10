@@ -1,5 +1,25 @@
 [
  {
+  "id": "84-1-3",
+  "lafz": "ٱنشَقَّتۡ",
+  "root": "ش-ق-ق",
+  "locations": [
+   "84:1:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "تصدعت، وتفطرت بالغمام يوم القيامة.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "84-2-1",
   "lafz": "وَأَذِنَتۡ لِرَبِّهَا",
   "root": "أ-ذ-ن",
@@ -59,6 +79,13 @@
     "text": "سمعت لربها وحق لها أن تسمع.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "أطاعت لأمر ربها.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -66,6 +93,66 @@
     "book": "raghib_mufradat",
     "loc": "ص70",
     "text": "الأذن: الجارحة، وشبه به من حيث الحلقة أذن القدر وغيرها",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-2-3",
+  "lafz": "وَحُقَّتۡ",
+  "root": "ح-ق-ق",
+  "locations": [
+   "84:2:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "وحق لها أن تطيع.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-3-3",
+  "lafz": "مُدَّتۡ",
+  "root": "م-د-د",
+  "locations": [
+   "84:3:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "بسطت، ووسعت، ودكت جبالها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-4-1",
+  "lafz": "وَأَلۡقَتۡ",
+  "root": "ل-ق-ي",
+  "locations": [
+   "84:4:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "قذفت ما في بطنها من الأموات.",
     "voice": "own",
     "verified": "auto"
    }
@@ -143,6 +230,14 @@
     "text": "عامل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "ساع إلى الله، وعامل بالخير أو الشر.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَادِحٌ إِلَىٰ رَبِّكَ»."
    }
   ],
   "ishtiqaq": [
@@ -150,6 +245,36 @@
     "book": "raghib_mufradat",
     "loc": "ص704",
     "text": "الكدح: السعي والعناء.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-7-4",
+  "lafz": "كِتَٰبَهُۥ",
+  "root": "ك-ت-ب",
+  "locations": [
+   "84:7:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "صحيفة عمله.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كِتَٰبَهُۥ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص699",
+    "text": "الكتب: ضم أديم إلى أديم بالخياطة",
     "voice": "own",
     "verified": "auto"
    }
@@ -171,6 +296,35 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص521",
     "text": "أي بالثبور، وهو: الهلكة.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "يدعو بالهلاك قائلا: واثبوراه!",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَدۡعُواْ ثُبُورࣰا»."
+   }
+  ]
+ },
+ {
+  "id": "84-12-1",
+  "lafz": "وَيَصۡلَىٰ سَعِيرًا",
+  "root": "ص-ل-ي",
+  "locations": [
+   "84:12:1",
+   "84:12:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "يدخل النار يقاسي حرها.",
     "voice": "own",
     "verified": "auto"
    }
@@ -221,6 +375,14 @@
     "text": "يرجع، أي ظن أن لن يبعث.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "لن يرجع إلى الله ليحاسبه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لَّن يَحُورَ»."
    }
   ],
   "ishtiqaq": [
@@ -228,6 +390,36 @@
     "book": "raghib_mufradat",
     "loc": "ص262",
     "text": "الحور: التردد إما بالذات، وإما بالفكر",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "84-16-2",
+  "lafz": "أُقۡسِمُ",
+  "root": "ق-س-م",
+  "locations": [
+   "84:16:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "أقسم، و (لا): لتاكيد القسم.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَلَآ أُقۡسِمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص670",
+    "text": "القسم: إفراز النصيب، يقال: قسمت كذا قسما وقسمة",
     "voice": "own",
     "verified": "auto"
    }
@@ -262,6 +454,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص340",
     "text": "الحمرة بعد مغيب الشمس (زه) وقيل: البياض. وقيل",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "باحمرار الأفق عند الغروب.",
     "voice": "own",
     "verified": "auto"
    }
@@ -321,6 +520,13 @@
     "text": "أي وما جمع، وذلك أن الليل يضم كل شيء إلى ما وراءه فيقال فيه: والليل وما وسق. ويقال: استوسق الشيء إذا اجتمع وكمل.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "جمع.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -376,6 +582,13 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص340",
     "text": "أي تم وامتلأ في الليالي البيض. وي",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص396",
+    "text": "تكامل نوره، وأبدر.",
     "voice": "own",
     "verified": "auto"
    }
@@ -450,6 +663,13 @@
     "text": "أي حالا بعد حال.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص397",
+    "text": "أطوارا متعددة، وأحوالا متباينة: نطفة، ثم علقة، وهكذا.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -493,6 +713,13 @@
     "text": "يجمعون في صدورهم من التكذيب بالنبي صلى الله عليه وسلم، كما يوعى المتاع في الوعاء.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص397",
+    "text": "يكتمون في صدورهم من العناد، والتكذيب.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -519,6 +746,13 @@
     "book": "ibn_qutayba_gharib",
     "loc": "ص521–522",
     "text": "أي غير مقطوع.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص397",
+    "text": "غير مقطوع، ولا منقوص.",
     "voice": "own",
     "verified": "auto"
    }

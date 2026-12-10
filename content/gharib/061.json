@@ -1,5 +1,35 @@
 [
  {
+  "id": "61-1-1",
+  "lafz": "سَبَّحَ",
+  "root": "س-ب-ح",
+  "locations": [
+   "61:1:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "نزه الله عما لا يليق بجلاله سبحانه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَبَّحَ لِلَّهِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص392",
+    "text": "السبح: المر السريع في الماء",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "61-3-1",
   "lafz": "كَبُرَ",
   "root": "ك-ب-ر",
@@ -30,6 +60,14 @@
     "text": "عظم بغضا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "عظم بغضا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «كَبُرَ مَقۡتًا»."
    }
   ],
   "ishtiqaq": [
@@ -62,6 +100,14 @@
     "text": "يصفون..",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "صافين صفا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «صَفࣰّا»."
    }
   ],
   "ishtiqaq": [
@@ -119,6 +165,13 @@
     "text": "لاصق بعضه ببعض لا يغادر شيء منه شيئا.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "متراص محكم لا فرجة فيه، ولا ينفذ فيه العدو.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -153,6 +206,13 @@
     "text": "أي فلما مالوا عن الحق والطاعة، أمال الله قلوبهم عن الخير والإيمان.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "عدلوا عن الحق، مع علمهم به.",
+    "voice": "own",
+    "verified": "auto"
    }
   ],
   "ishtiqaq": [
@@ -160,6 +220,352 @@
     "book": "raghib_mufradat",
     "loc": "ص387",
     "text": "الزيغ: الميل عن الاستقامة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-5-16",
+  "lafz": "أَزَاغَ ٱللَّهُ قُلُوبَهُمۡۚ",
+  "root": "ز-ي-غ",
+  "locations": [
+   "61:5:16",
+   "61:5:17",
+   "61:5:18"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "صرفها عن قبول الحق؛ جزاء على زيغهم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص387",
+    "text": "الزيغ: الميل عن الاستقامة",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-6-14",
+  "lafz": "بَيۡنَ يَدَيَّ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "61:6:14",
+   "61:6:15"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "لما جاء قبلي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِّمَا بَيۡنَ يَدَيَّ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-6-27",
+  "lafz": "بِٱلۡبَيِّنَٰتِ",
+  "root": "ب-ي-ن",
+  "locations": [
+   "61:6:27"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "بالآيات الواضحات.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِٱلۡبَيِّنَٰتِ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص156",
+    "text": "بين موضوع للخلالة بين الشيئين ووسطهما.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-7-2",
+  "lafz": "أَظۡلَمُ",
+  "root": "ظ-ل-م",
+  "locations": [
+   "61:7:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "لا أحد أشد ظلما، وعدوانا.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَمَنۡ أَظۡلَمُ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص537",
+    "text": "الظلمة: عدم النور، وجمعها: ظلمات.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-7-4",
+  "lafz": "ٱفۡتَرَىٰ",
+  "root": "ف-ر-ي",
+  "locations": [
+   "61:7:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "اختلق.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-7-9",
+  "lafz": "يُدۡعَىٰٓ إِلَى ٱلۡإِسۡلَٰمِۚ",
+  "root": "د-ع-و",
+  "locations": [
+   "61:7:9",
+   "61:7:10",
+   "61:7:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "يدعى إلى الدخول في الإسلام.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يُدۡعَىٰٓ إِلَى ٱلۡإِسۡلَٰمِۚ»."
+   }
+  ]
+ },
+ {
+  "id": "61-8-3",
+  "lafz": "نُورَ",
+  "root": "ن-و-ر",
+  "locations": [
+   "61:8:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "الحق الذي جاء به الرسول ﷺ.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نُورَ ٱللَّهِ»."
+   }
+  ]
+ },
+ {
+  "id": "61-8-5",
+  "lafz": "بِأَفۡوَٰهِهِمۡ",
+  "root": "ف-و-ه",
+  "locations": [
+   "61:8:5"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "بأقوالهم الكاذبة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِأَفۡوَٰهِهِمۡ»."
+   }
+  ]
+ },
+ {
+  "id": "61-8-7",
+  "lafz": "مُتِمُّ نُورِهِۦ",
+  "root": "ت-م-م",
+  "locations": [
+   "61:8:7",
+   "61:8:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "مظهر الحق بإتمام دينه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-9-8",
+  "lafz": "لِيُظۡهِرَهُۥ",
+  "root": "ظ-ه-ر",
+  "locations": [
+   "61:9:8"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "ليعليه.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص540",
+    "text": "الظهر الجارحة، وجمعه ظهور.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-9-10",
+  "lafz": "ٱلدِّينِ كُلِّهِۦ",
+  "root": "د-ي-ن",
+  "locations": [
+   "61:9:10",
+   "61:9:11"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "الأديان المخالفة كلها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص323",
+    "text": "يقال: دنت الرجل: أخذت منه دينا، وأدنته: جعلته دائنا، وذلك بأن تعطيه دينا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-13-1",
+  "lafz": "وَأُخۡرَىٰ",
+  "root": "أ-خ-ر",
+  "locations": [
+   "61:13:1"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص341",
+    "text": "ونعمة أخرى لكم.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص68",
+    "text": "آخر يقابل به الأول، وآخر يقابل به الواحد",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
+  "id": "61-14-12",
+  "lafz": "لِلۡحَوَارِيِّـۧنَ",
+  "root": "ح-و-ر",
+  "locations": [
+   "61:14:12"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص342",
+    "text": "أصفياء عيسى عليه السلام، وخواصه.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «لِلۡحَوَارِيِّـۧنَ»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص262",
+    "text": "الحور: التردد إما بالذات، وإما بالفكر",
     "voice": "own",
     "verified": "auto"
    }
@@ -238,6 +644,26 @@
   ]
  },
  {
+  "id": "61-14-29",
+  "lafz": "فَأَيَّدۡنَا",
+  "root": "أ-ي-د",
+  "locations": [
+   "61:14:29"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص342",
+    "text": "قوينا، ونصرنا.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "61-14-34",
   "lafz": "فَأَصۡبَحُواْ ظَٰهِرِينَ",
   "root": "ص-ب-ح",
@@ -255,6 +681,14 @@
     "text": "غالبين عالين عليهم. من قولك: ظهرت على فلان؛ إذا علوته. وظهرت على السطح: إذا صرت فوقه.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص342",
+    "text": "غالبين.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ظَٰهِرِينَ»."
    }
   ],
   "ishtiqaq": [

@@ -23,6 +23,14 @@
     "text": "أي ضوءها ونورها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "قسم بإشراق الشمس ضحى.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «وَضُحَىٰهَا»."
    }
   ]
  },
@@ -45,6 +53,14 @@
     "text": "أي تبع الشمس.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "تبع الشمس في الطلوع والأفول.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «تَلَىٰهَا»."
    }
   ],
   "ishtiqaq": [
@@ -81,6 +97,35 @@
     "text": "أي جلى الشمس لأنها تبين إذا انبسط النهار.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "كشف ظلمة الليل وأزالها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «جَلَّىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "91-4-3",
+  "lafz": "يَغۡشَىٰهَا",
+  "root": "غ-ش-و",
+  "locations": [
+   "91:4:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "يغطي الأرض بظلمته.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «يَغۡشَىٰهَا»."
    }
   ]
  },
@@ -129,6 +174,35 @@
     "text": "بسطها ووسعها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "بسطها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «طَحَىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "91-7-3",
+  "lafz": "سَوَّىٰهَا",
+  "root": "س-و-ي",
+  "locations": [
+   "91:7:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "أكمل خلقها؛ لأداء مهمتها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «سَوَّىٰهَا»."
    }
   ]
  },
@@ -157,6 +231,14 @@
     "text": "أي عرفها في الفطرة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "بين لها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَأَلۡهَمَهَا»."
    }
   ],
   "ishtiqaq": [
@@ -206,6 +288,47 @@
   ]
  },
  {
+  "id": "91-9-4",
+  "lafz": "زَكَّىٰهَا",
+  "root": "ز-ك-و",
+  "locations": [
+   "91:9:4"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "طهرها ونماها بالطاعة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «زَكَّىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "91-10-2",
+  "lafz": "خَابَ",
+  "root": "خ-ي-ب",
+  "locations": [
+   "91:10:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "خسر.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ]
+ },
+ {
   "id": "91-10-4",
   "lafz": "دَسَّىٰهَا",
   "root": "د-س-و",
@@ -243,6 +366,14 @@
     "text": "دساها: [أي] دسى نفسه، أي أخفاها بالفجور والمعصية. والأصل دسسها، فقلبت إحدى السينين ياء، كما قالوا: تظنيت [والأصل تظننت]، وتقضى البازي والأصل تقضض.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "أخفى نفسه، ونقصها بالمعاصي.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «دَسَّىٰهَا»."
    }
   ]
  },
@@ -270,6 +401,14 @@
     "text": "أي بطغيانها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "بسبب طغيانها، وتجاوزها الحد في العصيان.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «بِطَغۡوَىٰهَآ»."
    }
   ]
  },
@@ -312,6 +451,14 @@
     "text": "هو قدار بن سالف عاقر الناقة.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "نهض مسرعا؛ لعقر الناقة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «ٱنۢبَعَثَ»."
    }
   ],
   "ishtiqaq": [
@@ -349,6 +496,43 @@
     "text": "سقياها: شربها [وهو حظها من الشرب].",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص406",
+    "text": "احذروا ناقة الله أن تمسوها بسوء، وأن تعتدوا على سقيها.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «نَاقَةَ ٱللَّهِ وَسُقۡيَٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "91-14-2",
+  "lafz": "فَعَقَرُوهَا",
+  "root": "ع-ق-ر",
+  "locations": [
+   "91:14:2"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص407",
+    "text": "فنحروها.",
+    "voice": "own",
+    "verified": "auto"
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص577",
+    "text": "عقر الحوض والدار وغيرهما: أصلها ويقال: له: عقر، وقيل: (ما غزي قوم في عقر دارهم قط إلا ذلوا)، وقيل للقصر: عقرة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -383,6 +567,13 @@
     "text": "أرجف بهم الأرض، أي حركها.",
     "voice": "own",
     "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص407",
+    "text": "فأطبق عليهم العقوبة.",
+    "voice": "own",
+    "verified": "auto"
    }
   ]
  },
@@ -401,6 +592,44 @@
     "book": "ibn_haim_tibyan",
     "loc": "ص346",
     "text": "فسواها عليهم. ويقال: فسوى الأمة بإنزال العذاب بصغيرها وكبيرها بمعنى: سوى بينهم.",
+    "voice": "own",
+    "verified": "auto"
+   },
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص407",
+    "text": "عمهم بالعقوبة؛ فلم يفلت منهم أحد.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «فَسَوَّىٰهَا»."
+   }
+  ]
+ },
+ {
+  "id": "91-15-3",
+  "lafz": "عُقۡبَٰهَا",
+  "root": "ع-ق-ب",
+  "locations": [
+   "91:15:3"
+  ],
+  "degree": 0,
+  "status": "draft",
+  "auto": true,
+  "nuqul": [
+   {
+    "book": "khudayri_siraj",
+    "loc": "ص407",
+    "text": "عاقبة ما نزل بهم من العقوبة.",
+    "voice": "own",
+    "verified": "auto",
+    "note": "تفسيرٌ لقوله: «عُقۡبَٰهَا»."
+   }
+  ],
+  "ishtiqaq": [
+   {
+    "book": "raghib_mufradat",
+    "loc": "ص575",
+    "text": "العقب: مؤخر الرجل، وقيل: عقب، وجمعه: أعقاب، وروي: «ويل للأعقاب من النار» واستعير العقب للولد وولد الولد.",
     "voice": "own",
     "verified": "auto"
    }
