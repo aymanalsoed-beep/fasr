@@ -5,7 +5,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import Naql from '../../components/Naql.astro';
 import Balagha from '../../components/Balagha.astro';
 import {
-  words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByWord, irabFunctions,
+  words, wordById, ayahById, surahByNum, wordsByRoot, gharibByWord, lexiconByRoot, irabByAyah, workVisible,
   deathOf, balaghaForWord, books, hasStaticPage, url, ar, rootDisplay, counted, TIMES,
 } from '../../lib/data';
 export function getStaticPaths() {
@@ -26,7 +26,7 @@ const ishtiqaq = gh.flatMap((g) => g.ishtiqaq ?? []).sort(byDeath);
 const shawahid = allNuqul.flatMap((n) => (n.shahid ?? []).map((sh) => ({ ...sh, book: n.book })));
 const rootWords = w.root ? wordsByRoot.get(w.root) ?? [] : [];
 const lex = w.root ? lexiconByRoot.get(w.root) : undefined;
-const irab = irabByWord.get(id)?.i3rab ?? [];
+const tafseel = workVisible('tafseel') ? irabByAyah.get(`${s}:${a}`)?.tafseel ?? null : null;
 const balagha = balaghaForWord(id);
 const idx = ayah.words.indexOf(id);
 const prevId = ayah.words[idx - 1], nextId = ayah.words[idx + 1];
@@ -100,10 +100,10 @@ const POS: Record<string, string> = { N: 'اسم', V: 'فعل', P: 'حرف' };
         </dl>
       </details>
 
-      <details class="card" open={irab.length > 0}>
-        <summary><h3>الإعراب</h3>{!irab.length && <span class="meta">لم يُدخل بعد</span>}</summary>
-        {irab.length ? irab.map((x) => <p style="margin-top:0">{x.text} <span class="tag muted">{irabFunctions.get(x.fn) ?? x.fn}</span></p>) : <p class="card-empty">الإعراب المعتمد في سطر، ثم الأوجه الأخرى بقائليها.</p>}
-        <p><a href={url.ayah(s, a)}>إعراب الآية كاملة</a></p>
+      <details class="card">
+        <summary><h3>الإعراب</h3><span class="meta">(الإعراب المعتمد: التفصيل في إعراب آيات التنزيل)</span></summary>
+        {tafseel ? <div style="white-space:pre-wrap;line-height:2">{tafseel.text}</div> : <p class="card-empty">لم يُدخل إعراب هذه الآية بعد.</p>}
+        <p><a href={url.ayah(s, a)}>صفحة الآية</a></p>
       </details>
 
       <details class="card" open={shawahid.length > 0}>

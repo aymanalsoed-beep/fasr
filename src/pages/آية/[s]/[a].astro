@@ -13,13 +13,11 @@ export function getStaticPaths() {
 const s = Number(Astro.params.s), n = Number(Astro.params.a);
 const ayah = ayahById.get(`${s}:${n}`)!;
 const surah = surahByNum.get(s)!;
-const wordIrab = ayah.words.some((id) => irabByWord.get(id)?.i3rab?.length);
 const irab = irabByAyah.get(ayah.id);
 const prev = ayahById.get(`${s}:${n - 1}`) ?? null;
 const next = ayahById.get(`${s}:${n + 1}`) ?? null;
 const gharibHere = ayah.words.flatMap((id) => (gharibByWord.get(id) ?? []).map((g) => ({ id, g })));
 const quotes = (irab?.quotes ?? []).filter((q) => workVisible(q.work));
-const hasFasr = !!(irab?.sentences?.length || irab?.readings?.length);
 const tafseel = irab?.tafseel && workVisible('tafseel') ? irab.tafseel : null;
 const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[0])}–${ar(p[1])}`;
 ---
@@ -38,17 +36,15 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
       <details class="card" open={ayah.words.length <= 15}>
         <summary><h3>كلمات الآية</h3><span class="meta">{ar(ayah.words.length)} كلمات</span></summary>
         <table class="t">
-          <thead><tr><th>الكلمة</th><th>الجذر</th><th>الصرف</th>{wordIrab && <th>الإعراب</th>}</tr></thead>
+          <thead><tr><th>الكلمة</th><th>الجذر</th><th>الصرف</th></tr></thead>
           <tbody>
             {ayah.words.map((id) => {
               const w = wordById.get(id)!;
-              const ir = irabByWord.get(id)?.i3rab?.[0];
               return (
                 <tr>
                   <td><a class="ayah" style="font-size:22px;line-height:1.6;text-decoration:none" href={url.word(id)}>{w.t}</a></td>
                   <td style="white-space:nowrap">{w.root ? <a href={url.root(w.root)}>{rootDisplay(w.root)}</a> : <span class="meta">—</span>}</td>
                   <td class="meta">{w.sarf}</td>
-                  {wordIrab && <td>{ir ? ir.text : <span class="meta">لم يُدخل بعد</span>}</td>}
                 </tr>
               );
             })}
@@ -57,33 +53,19 @@ const pg = (p: [number, number]) => p[0] === p[1] ? `ص${ar(p[0])}` : `ص${ar(p[
       </details>
 
       <details class="card" open>
-        <summary><h3>الإعراب</h3>{!hasFasr && <span class="meta">{tafseel ? 'إعراب فسر لم يُدخل بعد، وينظر نص التفصيل أدناه' : 'لم يُدخل لهذه الآية بعد'}</span>}</summary>
-        {irab && hasFasr ? (
+        <summary><h3>الإعراب</h3><span class="meta">(الإعراب المعتمد: التفصيل في إعراب آيات التنزيل{tafseel ? ` · ${pg(tafseel.pages)}` : ''})</span></summary>
+        {tafseel ? (
           <>
-            {irab.sentences?.length ? <><p class="meta" style="margin-top:0">الجمل</p><ul>{irab.sentences.map((x) => <li>{x.text} <span class="tag muted">{irabFunctions.get(x.fn) ?? x.fn}</span></li>)}</ul></> : null}
-            {irab.readings?.length ? <><p class="meta">الأوجه</p>{irab.readings.map((r) => (
-              <div class="naql">
-                <div class="naql-head"><b>{r.label}</b>{r.preferred && <span class="tag">المختار</span>}{r.by && <span class="meta">قال به: {r.by.filter(workVisible).map((b) => bookLabel(b).author).join('، ')}</span>}</div>
-                <p style="margin:var(--space-1) 0">{r.text}</p>
-              </div>
-            ))}</> : null}
+            <div style="white-space:pre-wrap;line-height:2">{tafseel.text}</div>
+            {tafseel.footnotes?.length ? <div class="meta" style="margin-top:var(--space-2)"><p style="margin:0">الحواشي:</p>{tafseel.footnotes.map((f) => <p style="margin:0">[{ar(f.n)}] {f.text}</p>)}</div> : null}
           </>
-        ) : <p class="card-empty">يُبنى الإعراب على ثلاث طبقات: البيانات الصرفية، ثم الإعراب المعتمد بصياغة فسر، ثم أقوال المعربين بنصوصها.</p>}
+        ) : <p class="card-empty">لم يُدخل إعراب هذه الآية بعد.</p>}
       </details>
 
       <details class="card" open={!!irab?.balagha?.length}>
         <summary><h3>البلاغة</h3><span class="meta">{irab?.balagha?.length ? `${ar(irab.balagha.length)} نكات` : 'لم تُدخل لهذه الآية بعد'}</span></summary>
         {irab?.balagha?.length ? <Balagha notes={irab.balagha} /> : <p class="card-empty">الأساليب البلاغية في الآية، كل أسلوب بنطاقه وشرحه ونصوص المفسرين فيه.</p>}
       </details>
-
-      {tafseel && (
-        <details class="card" open={!hasFasr}>
-          <summary><h3>التفصيل في إعراب آيات التنزيل</h3><span class="meta">{bookLabel('tafseel').author} · {pg(tafseel.pages)}</span></summary>
-          <div style="white-space:pre-wrap;line-height:2">{tafseel.text}</div>
-          {tafseel.footnotes?.length ? <div class="meta" style="margin-top:var(--space-2)"><p style="margin:0">الحواشي:</p>{tafseel.footnotes.map((f) => <p style="margin:0">[{ar(f.n)}] {f.text}</p>)}</div> : null}
-          <p class="meta" style="margin-bottom:0">النص منقول من تفريغ آلي للطبعة المطبوعة (الكويت ٢٠١٥)، ويُدقَّق تباعًا.</p>
-        </details>
-      )}
 
       {quotes.length > 0 && (
         <details class="card">
