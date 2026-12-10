@@ -11,7 +11,7 @@ const max = mushafPages.length;
 const right = p % 2 ? p : p - 1;
 const pair = [right, right + 1].filter((x) => x >= 1 && x <= max);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const fontCss = pair.map((x) => `@font-face{font-family:'pg${x}';src:url('${base}/fonts/pages/p${x}.ttf');font-display:block}`).join('');
+const fontCss = pair.map((x) => `@font-face{font-family:'pg${x}';src:url('${base}/fonts/pages/p${x}.woff2') format('woff2');font-display:block}`).join('');
 const surahOfPage = (() => { let s = 1; for (const x of surahs) if (surahStart[x.n] <= p) s = x.n; return s; })();
 ---
 <Base title={`المصحف · الصفحة ${ar(p)}`} section="mushaf" wide>

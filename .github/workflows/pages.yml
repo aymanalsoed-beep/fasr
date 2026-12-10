@@ -22,13 +22,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
-      - name: خطوط صفحات المصحف (QPC V2) من مستودع مرقوم
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: خطوط صفحات المصحف (QPC V2) من مستودع مرقوم، محوّلة إلى woff2
         run: |
           git clone --depth 1 --filter=blob:none --sparse https://github.com/aymanalsoed-beep/marqum.git /tmp/marqum
           git -C /tmp/marqum sparse-checkout set data/mushaf-data/qul/fonts/page-fonts/qpc-v2-1421-604-pages
-          mkdir -p public/fonts/pages
-          cp /tmp/marqum/data/mushaf-data/qul/fonts/page-fonts/qpc-v2-1421-604-pages/p*.ttf public/fonts/pages/
-          ls public/fonts/pages | wc -l
+          pip install --quiet fonttools brotli
+          python3 scripts/fonts_woff2.py /tmp/marqum/data/mushaf-data/qul/fonts/page-fonts/qpc-v2-1421-604-pages public/fonts/pages
+          ls public/fonts/pages | wc -l && du -sh public/fonts/pages
       - run: npm run build
         env:
           BASE: /fasr/
