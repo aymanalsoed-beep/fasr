@@ -8,6 +8,11 @@
  },
  "categories": [
   {
+   "id": "muyassar_mukhtasar",
+   "label": "الميسر والمختصر",
+   "note": "التفسير الميسر، ثم المختصر في التفسير"
+  },
+  {
    "id": "ummahat",
    "label": "الأمهات",
    "note": "أصول كتب التفسير التي يرجع إليها من بعدها"
@@ -522,7 +527,7 @@
   },
   {
    "slug": "ar-tafsir-muyassar",
-   "cat": "muasira",
+   "cat": "muyassar_mukhtasar",
    "title": "التفسير الميسر",
    "author": "مجمع الملك فهد",
    "cover": 6236,
@@ -530,7 +535,7 @@
   },
   {
    "slug": "ar-tafsir-al-mukhtasar",
-   "cat": "muasira",
+   "cat": "muyassar_mukhtasar",
    "title": "المختصر في التفسير",
    "author": "مركز تفسير للدراسات القرآنية",
    "cover": 6236,

@@ -46,9 +46,12 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
     const raw = JSON.parse(root.dataset.cfg!) as { s: number; a: number; n: number; u: string; sp: Record<string, [number, number]>; x: number[]; pg: Record<string, [number, number, number, number]> };
     const cfg = { s: raw.s, a: raw.a, ayahCount: raw.n, ayahUrl: raw.u, version: META.source.version,
       books: (META.books as Omit<Book, 'span' | 'none'>[]).map((b, i) => ({ ...b, span: raw.sp[b.slug] ?? [raw.a, raw.a], none: raw.x.includes(i), pg: raw.pg[i] })) as Book[] };
+    // ترتيب العرض مستقل عن ترتيب الفهرس، لأن مواضع الصفحات والغياب تعتمد على أرقام الكتب.
+    const categoryOrder = new Map(META.categories.map((c, i) => [c.id, i]));
+    const displayBooks = [...cfg.books].sort((a, b) => (categoryOrder.get(a.cat) ?? 999) - (categoryOrder.get(b.cat) ?? 999));
     const bySlug = new Map(cfg.books.map((b) => [b.slug, b]));
     const sel = root.querySelector<HTMLSelectElement>('.ku-sel')!;
-    const inCat = (c: string) => cfg.books.filter((b) => b.cat === c);
+    const inCat = (c: string) => displayBooks.filter((b) => b.cat === c);
     const dth = (b: Book) => (b.death ? ` (${AR(b.death)}هـ)` : '');
     sel.innerHTML = META.categories.map((c) => `<optgroup label="${c.label}">${inCat(c.id).map((b) => `<option value="${b.slug}">${esc(b.author)}${dth(b)}: ${esc(b.title)}${b.none ? ' (لا كلام له على الآية)' : ''}</option>`).join('')}</optgroup>`).join('');
     root.querySelector<HTMLElement>('.ku-books')!.innerHTML = META.categories.map((c) =>
@@ -60,7 +63,7 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
     const params = new URLSearchParams(location.search);
     const saved = JSON.parse(localStorage.getItem('fasr-kutub') || '{}');
     const st = {
-      book: bySlug.has(params.get('k') ?? '') ? params.get('k')! : bySlug.has(saved.book) ? saved.book : 'ar-tafsir-ibn-kathir',
+      book: bySlug.has(params.get('k') ?? '') ? params.get('k')! : bySlug.has(saved.book) ? saved.book : 'ar-tafsir-muyassar',
       book2: bySlug.has(params.get('k2') ?? '') ? params.get('k2')! : null as string | null,
       tashkil: saved.tashkil ?? true,
       size: saved.size ?? 19,
@@ -134,9 +137,9 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
     }
 
     function nextWith(from: string, dir: 1 | -1): Book | null {
-      const i = cfg.books.findIndex((b) => b.slug === from);
-      for (let k = 1; k < cfg.books.length; k++) {
-        const b = cfg.books[(i + dir * k + cfg.books.length * 2) % cfg.books.length];
+      const i = displayBooks.findIndex((b) => b.slug === from);
+      for (let k = 1; k < displayBooks.length; k++) {
+        const b = displayBooks[(i + dir * k + displayBooks.length * 2) % displayBooks.length];
         if (!b.none) return b;
       }
       return null;
@@ -167,7 +170,7 @@ const cfg = { s, a, n: ayahCount, u: url.ayah(0, 0).replace(/0\/0\/$/, ''), sp, 
     }
 
     function drawAll() {
-      allBox.innerHTML = cfg.books.map((b) =>
+      allBox.innerHTML = displayBooks.map((b) =>
         `<details class="ku-acc${b.none ? ' none' : ''}" data-slug="${b.slug}"><summary><b>${esc(b.author)}</b><span class="meta"> · ${esc(b.title)}${b.death ? ` · ${AR(b.death)}هـ` : ''}${b.span[0] !== b.span[1] ? ` · الآيات ${AR(b.span[0])}–${AR(b.span[1])}` : ''}${b.pg ? ` · ${loc(b)}` : ''}</span></summary><div class="ku-body"></div></details>`).join('');
       for (const d of allBox.querySelectorAll<HTMLDetailsElement>('details')) {
         d.addEventListener('toggle', async () => {
